@@ -3,6 +3,7 @@ image: node:12.8.1
 pages:
   script:
     - yarn install
+    - yarn test
     - yarn build
     - cp -r build/* public/
   artifacts:
