@@ -1,4 +1,6 @@
 image: node:12.8.1-alpine
+variables:
+  DOCKER_DRIVER: overlay2
 cache:
   key: hardcoded-key-so-we-use-the-same-cache-for-everything
   paths:
