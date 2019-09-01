@@ -1,9 +1,11 @@
+import {Classes} from '@blueprintjs/core'
 import React from 'react'
-import './App.css'
+import './App.scss'
 
 function App() {
+  // RUNNING_TEXT must be nested within DARK for theme to work
   return (
-    <div>
+    <div className={Classes.RUNNING_TEXT}>
       <ul>
         <li>one</li>
         <li>two</li>
