@@ -11,6 +11,9 @@
     "react-scripts": "3.1.1",
     "typescript": "^3.6.2"
   },
+  "devDependencies": {
+    "@types/jest": "^24.0.18"
+  },
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
