@@ -1,8 +1,12 @@
 image: node:12.8.1
-
+cache:
+  key: hardcoded-key-so-we-use-the-same-cache-for-everything
+  paths:
+    - node_modules/
+before_script:
+  - yarn install
 pages:
   script:
-    - yarn install
     - yarn test
     - yarn build
     - cp -r build/* public/
