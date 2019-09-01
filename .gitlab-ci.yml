@@ -1,4 +1,4 @@
-image: node:12.8.1
+image: node:12.8.1-alpine
 cache:
   key: hardcoded-key-so-we-use-the-same-cache-for-everything
   paths:
