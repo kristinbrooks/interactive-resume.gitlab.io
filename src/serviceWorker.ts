@@ -21,7 +21,7 @@ const isLocalhost = Boolean(
 )
 
 // noinspection JSUnusedGlobalSymbols
-export function register(config) {
+export function register(config: any) {
   // noinspection ES6ModulesDependencies,JSUnresolvedVariable
   if (process.env.NODE_ENV === 'production' && 'serviceWorker' in navigator) {
     // The URL constructor is available in all browsers that support SW.
@@ -58,7 +58,7 @@ export function register(config) {
   }
 }
 
-function registerValidSW(swUrl, config) {
+function registerValidSW(swUrl: any, config: any) {
   navigator.serviceWorker
     .register(swUrl)
     .then(registration => {
@@ -102,7 +102,7 @@ function registerValidSW(swUrl, config) {
     })
 }
 
-function checkValidServiceWorker(swUrl, config) {
+function checkValidServiceWorker(swUrl: any, config: any) {
   // Check if the service worker can be found. If it can't reload the page.
   fetch(swUrl)
     .then(response => {
