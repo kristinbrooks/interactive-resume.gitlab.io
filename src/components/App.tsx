@@ -2,7 +2,7 @@ import {Classes} from '@blueprintjs/core'
 import React from 'react'
 import './App.scss'
 
-export const App = () => {
+const App = () => {
   return (
     <div className={Classes.RUNNING_TEXT}>
       <ul>
@@ -13,3 +13,5 @@ export const App = () => {
     </div>
   )
 }
+
+export default App
