@@ -1,5 +1,5 @@
 export interface IrState {
-  list: String[]
+  list: string[]
 }
 
 export const defaultState: IrState = {
