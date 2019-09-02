@@ -15,10 +15,13 @@ function List(props: ListProps) {
   return (
     <div>
       <ul>
+        <li key="item-uno">
+          <span data-testid="item-uno">uno</span>
+        </li>
         {
           props.ir.list.map((item) =>
             <li key={item}>
-              <span>{item}</span>
+              <span data-testid={`item-${item}`}>{item}</span>
             </li>
           )
         }
