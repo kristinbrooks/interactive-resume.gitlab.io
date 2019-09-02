@@ -12,6 +12,7 @@ type ListDispatchProps = ReturnType<typeof mapDispatchToProps>
 type ListProps = ListStateProps & ListDispatchProps
 
 function List(props: ListProps) {
+  console.log(props)
   return (
     <div>
       <ul>
@@ -19,7 +20,7 @@ function List(props: ListProps) {
           <span data-testid="item-uno">uno</span>
         </li>
         {
-          props.ir.list.map((item) =>
+          props.ir.dummyList.map((item) =>
             <li key={item}>
               <span data-testid={`item-${item}`}>{item}</span>
             </li>

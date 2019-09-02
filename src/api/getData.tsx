@@ -6,7 +6,9 @@ export async function getData(): Promise<{}> {
   axios.defaults.headers.common['Content-Type'] = 'application/json'
 
   const {data} = await axios.get('interactive-resume-data-chad-woolley.yml')
+  console.log(data)
   const list = parseData(data)
+  console.log(list)
   return list
 }
 

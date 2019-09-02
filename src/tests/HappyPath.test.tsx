@@ -1,12 +1,14 @@
 import '@testing-library/jest-dom'
 import '@testing-library/jest-dom/extend-expect'
 import {render} from '@testing-library/react'
+import axios from 'axios'
 import React from 'react'
 import {connect, Provider} from 'react-redux'
 import App from '../components/App'
 import {configureStore} from '../store/configureStore'
+import MockAdapter from 'axios-mock-adapter'
 
-const ConnectedApp = connect(state => ({}))(App)
+const ConnectedApp = connect(state => ({ir: {dummyList: ['one']}}))(App)
 
 function renderWithRedux(
   ui: any,
@@ -21,7 +23,17 @@ function renderWithRedux(
   }
 }
 
-test('can render with redux with custom initial state', () => {
+test('happy path', () => {
+  const mockAxios = new MockAdapter(axios);
+  const yamlData = `
+---
+dummyList:
+- one
+- two
+- three
+`.trim()
+  mockAxios.onGet().reply(200, yamlData);
+
   const {getByTestId, getByText, unmount, container} = renderWithRedux(
     <ConnectedApp/>
   )
