@@ -4,7 +4,9 @@ import {defaultState} from './state'
 
 export const irReducer = createReducer(defaultState, handleAction => [
   handleAction(DataFetch.complete, (state, {payload}) => {
-    console.log(payload)
-    return ({...state, dummyList: payload.dummyList})
+    if (state.version === payload.version) {
+      return state
+    }
+    return ({...state, version: payload.version, dummyList: payload.dummyList})
   }),
 ])

@@ -1,5 +1,5 @@
 import yaml from 'js-yaml'
+
 export default function parseData(yamlString: string): String[] {
-  const parsedData = yaml.safeLoad(yamlString)
-  return parsedData
+  return yaml.safeLoad(yamlString)
 }

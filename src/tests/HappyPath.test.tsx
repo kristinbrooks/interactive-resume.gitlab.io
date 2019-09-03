@@ -1,14 +1,26 @@
 import '@testing-library/jest-dom'
 import '@testing-library/jest-dom/extend-expect'
-import {render} from '@testing-library/react'
+import {render, waitForElement} from '@testing-library/react'
 import axios from 'axios'
+import MockAdapter from 'axios-mock-adapter'
 import React from 'react'
 import {connect, Provider} from 'react-redux'
 import App from '../components/App'
 import {configureStore} from '../store/configureStore'
-import MockAdapter from 'axios-mock-adapter'
+import {defaultState} from '../store/ir/state'
 
-const ConnectedApp = connect(state => ({ir: {dummyList: ['one']}}))(App)
+const mockAxios = new MockAdapter(axios)
+const yamlData = `
+---
+version: "1"
+dummyList:
+- one
+- two
+- three
+`.trim()
+mockAxios.onGet().reply(200, yamlData)
+
+const ConnectedApp = connect(_ => ({ir: defaultState}))(App)
 
 function renderWithRedux(
   ui: any,
@@ -23,20 +35,16 @@ function renderWithRedux(
   }
 }
 
-test('happy path', () => {
-  const mockAxios = new MockAdapter(axios);
-  const yamlData = `
----
-dummyList:
-- one
-- two
-- three
-`.trim()
-  mockAxios.onGet().reply(200, yamlData);
+test('happy path', async () => {
 
-  const {getByTestId, getByText, unmount, container} = renderWithRedux(
+  const {getByTestId} = renderWithRedux(
     <ConnectedApp/>
   )
   expect(getByTestId('item-uno')).toBeVisible()
-  expect(getByTestId('item-one')).toBeVisible()
+
+  const itemElement = await waitForElement(
+    () => getByTestId('item-one')
+  )
+
+  expect(itemElement).toBeVisible()
 })

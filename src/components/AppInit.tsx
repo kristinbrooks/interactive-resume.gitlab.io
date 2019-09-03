@@ -15,12 +15,12 @@ type AppInitDispatchProps = ReturnType<typeof mapDispatchToProps>
 type AppInitProps = AppInitStateProps & AppInitDispatchProps
 
 function AppInit(props: AppInitProps) {
-  const {dummyList} = props.ir
+  const {ir} = props
   const dataFetchClientAction = props.DataFetchClientAction
   useEffect(() => {
       dataFetchClientAction()
     },
-    [dummyList, dataFetchClientAction])
+    [ir, dataFetchClientAction])
   return (<div/>)
 }
 

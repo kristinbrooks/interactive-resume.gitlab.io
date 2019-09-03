@@ -1,8 +1,10 @@
 export interface IrState {
-  dummyList: string[]
+  version: string
+  dummyList: string[],
 }
 
 export const defaultState: IrState = {
+  version: '',
   dummyList: [],
 }
 
