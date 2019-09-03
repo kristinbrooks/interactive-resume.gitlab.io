@@ -14,9 +14,9 @@ const yamlData = `
 ---
 version: "1"
 dummyList:
-- one
-- two
-- three
+- value: one 
+- value: two
+- value: three
 `.trim()
 mockAxios.onGet().reply(200, yamlData)
 
