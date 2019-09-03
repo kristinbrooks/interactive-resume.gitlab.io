@@ -15,9 +15,6 @@ function List(props: ListProps) {
   return (
     <div>
       <ul>
-        <li key="item-uno">
-          <span data-testid="item-uno">uno</span>
-        </li>
         {
           props.ir.dummyList.map((item) => {
               const span = <span data-testid={`item-${item}`}>{item}</span>

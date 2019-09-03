@@ -36,11 +36,9 @@ function renderWithRedux(
 }
 
 test('happy path', async () => {
-
   const {getByTestId} = renderWithRedux(
     <ConnectedApp/>
   )
-  expect(getByTestId('item-uno')).toBeVisible()
 
   const itemElement = await waitForElement(
     () => getByTestId('item-one')
