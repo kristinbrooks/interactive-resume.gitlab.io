@@ -7,6 +7,6 @@ export const irReducer = createReducer(defaultState, handleAction => [
     if (state.version === payload.version) {
       return state
     }
-    return ({...state, version: payload.version, dummyList: payload.dummyList})
+    return ({...state, ...payload})
   }),
 ])
