@@ -3,8 +3,8 @@ import {useEffect} from 'react'
 import {connect} from 'react-redux'
 import {bindActionCreators} from 'redux'
 import {DataFetch} from '../store/actions/DataFetch'
-import {IrState} from '../store/state'
 import {RootState} from '../store/root'
+import {IrState} from '../store/state'
 
 type AppInitStateProps = {
   ir: IrState,
@@ -15,7 +15,6 @@ type AppInitDispatchProps = ReturnType<typeof mapDispatchToProps>
 type AppInitProps = AppInitStateProps & AppInitDispatchProps
 
 function AppInit(props: AppInitProps) {
-  const {ir} = props
   const dataFetchClientAction = props.DataFetchClientAction
   useEffect(() => {
       dataFetchClientAction()

@@ -3,12 +3,10 @@ export interface Item {
 }
 
 export interface IrState {
-  version: string
   dummyList: Item[],
 }
 
 export const defaultState: IrState = {
-  version: '',
   dummyList: [],
 }
 

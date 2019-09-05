@@ -1,8 +1,8 @@
 import * as React from 'react'
 import {connect} from 'react-redux'
 import {bindActionCreators} from 'redux'
-import {IrState, Item} from '../store/state'
 import {RootState} from '../store/root'
+import {IrState, Item} from '../store/state'
 
 type ListStateProps = {
   ir: IrState,
@@ -17,9 +17,9 @@ function List(props: ListProps) {
       <ul>
         {
           props.ir.dummyList.map((item: Item) => {
-            const itemValue = item.value
-            const span = <span data-testid={`item-${itemValue}`}>{itemValue}</span>
-            return <li key={itemValue}>
+              const itemValue = item.value
+              const span = <span data-testid={`item-${itemValue}`}>{itemValue}</span>
+              return <li key={itemValue}>
                 {span}
               </li>
             }
