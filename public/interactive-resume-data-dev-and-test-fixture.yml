@@ -1,8 +1,8 @@
 ---
-dummyList:
-  - name: one
-    desc: Item One
-  - name: two
-    desc: Item Two
-  - name: three
-    desc: Item Three
+skillsList:
+  - name: nunchuck
+    desc: Nunchuck skills
+  - name: bow hunting
+    desc: Bow hunting skills
+  - name: computer hacking
+    desc: Computer hacking skills

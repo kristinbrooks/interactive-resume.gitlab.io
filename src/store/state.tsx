@@ -6,14 +6,14 @@ export interface Item {
 export interface Items extends Array<Item> {
 }
 
-export interface DummyList {
-  dummyList: Items,
+export interface SkillsList {
+  skillsList: Items,
 }
 
-export interface State extends DummyList {
+export interface State extends SkillsList {
 }
 
 export const defaultState: State = {
-  dummyList: [],
+  skillsList: [],
 }
 

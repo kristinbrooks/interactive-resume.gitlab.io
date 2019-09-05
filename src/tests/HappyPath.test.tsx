@@ -31,8 +31,8 @@ test('happy path', async () => {
   )
 
   const itemElement = await waitForElement(
-    () => getByTestId('one')
+    () => getByTestId('bow hunting')
   )
 
-  expect(itemElement).toContainHTML('Item One')
+  expect(itemElement).toContainHTML('Bow hunting skills')
 })

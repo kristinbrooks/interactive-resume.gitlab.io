@@ -8,6 +8,7 @@ const App = () => {
   return (
     <div className={Classes.RUNNING_TEXT}>
       <AppInit/>
+      <h1>Skills</h1>
       <List/>
     </div>
   )
