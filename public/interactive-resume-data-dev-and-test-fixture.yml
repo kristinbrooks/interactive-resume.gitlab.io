@@ -1,5 +1,8 @@
 ---
 dummyList:
-  - value: one
-  - value: two
-  - value: three
+  - name: one
+    desc: Item One
+  - name: two
+    desc: Item Two
+  - name: three
+    desc: Item Three

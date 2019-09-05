@@ -12,7 +12,7 @@ type ListProps = ListStateProps & ListDispatchProps
 
 function List(props: ListProps) {
   const options = {
-    keys: ['value']
+    keys: ['name']
   }
   const fuse = new Fuse(props.dummyList, options)
   console.log(fuse.search('two'))
@@ -22,9 +22,8 @@ function List(props: ListProps) {
       <ul>
         {
           props.dummyList.map((item: Item) => {
-              const itemValue = item.value
-              const span = <span data-testid={`item-${itemValue}`}>{itemValue}</span>
-              return <li key={itemValue}>
+              const span = <span data-testid={`item-${item.name}`}>{item.desc}</span>
+              return <li key={item.name}>
                 {span}
               </li>
             }

@@ -1,5 +1,6 @@
 export interface Item {
-  value: string
+  name: string
+  desc: string
 }
 
 export interface Items extends Array<Item> {
