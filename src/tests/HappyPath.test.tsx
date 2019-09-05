@@ -7,7 +7,7 @@ import React from 'react'
 import {connect, Provider} from 'react-redux'
 import App from '../components/App'
 import {configureStore} from '../store/configureStore'
-import {defaultState} from '../store/ir/state'
+import {defaultState} from '../store/state'
 
 const mockAxios = new MockAdapter(axios)
 const yamlData = `

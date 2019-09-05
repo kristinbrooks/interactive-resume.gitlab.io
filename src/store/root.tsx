@@ -1,5 +1,5 @@
 import {ActionCreator, AnyAction} from 'deox'
-import {rootReducer} from './ir/reducers'
+import {rootReducer} from './reducers'
 
 
 // This COULD validate the allowed string patterns.  See https://medium.com/@dhruvrajvanshi/advanced-typescript-patterns-6cf8826c7944

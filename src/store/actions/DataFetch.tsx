@@ -1,8 +1,8 @@
 import {createActionCreator} from 'deox'
 import {Dispatch} from 'redux'
-import {getData} from '../../../api/getData'
+import {getData} from '../../api/getData'
 
-import {ActionLifecycleMap} from '../../root'
+import {ActionLifecycleMap} from '../root'
 
 function dataFetchThunk() {
   return async (dispatch: Dispatch) => {

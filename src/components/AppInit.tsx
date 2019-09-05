@@ -2,8 +2,8 @@ import * as React from 'react'
 import {useEffect} from 'react'
 import {connect} from 'react-redux'
 import {bindActionCreators} from 'redux'
-import {DataFetch} from '../store/ir/actions/DataFetch'
-import {IrState} from '../store/ir/state'
+import {DataFetch} from '../store/actions/DataFetch'
+import {IrState} from '../store/state'
 import {RootState} from '../store/root'
 
 type AppInitStateProps = {

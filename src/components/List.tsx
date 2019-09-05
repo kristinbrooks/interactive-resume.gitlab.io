@@ -1,7 +1,7 @@
 import * as React from 'react'
 import {connect} from 'react-redux'
 import {bindActionCreators} from 'redux'
-import {IrState, Item} from '../store/ir/state'
+import {IrState, Item} from '../store/state'
 import {RootState} from '../store/root'
 
 type ListStateProps = {
