@@ -20,7 +20,7 @@ function AppInit(props: AppInitProps) {
   useEffect(() => {
       dataFetchClientAction()
     },
-    [ir, dataFetchClientAction])
+    ['only-run-once-upon-mount'])
   return (<div/>)
 }
 

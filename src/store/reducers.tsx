@@ -5,9 +5,6 @@ import {combineReducers} from 'redux'
 
 const reducer = createReducer(defaultState, handleAction => [
   handleAction(DataFetch.complete, (state, {payload}) => {
-    if (state.version === payload.version) {
-      return state
-    }
     return ({...state, ...payload})
   }),
 ])

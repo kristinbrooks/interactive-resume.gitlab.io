@@ -12,7 +12,6 @@ import {defaultState} from '../store/state'
 const mockAxios = new MockAdapter(axios)
 const yamlData = `
 ---
-version: "1"
 dummyList:
 - value: one 
 - value: two
