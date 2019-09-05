@@ -2,6 +2,7 @@ import {Classes} from '@blueprintjs/core'
 import React from 'react'
 import './App.scss'
 import AppInit from './AppInit'
+import FuzzySearchBox from './FuzzySearchBox'
 import List from './List'
 
 const App = () => {
@@ -10,6 +11,7 @@ const App = () => {
       <AppInit/>
       <h1>Skills</h1>
       <List/>
+      <FuzzySearchBox/>
     </div>
   )
 }

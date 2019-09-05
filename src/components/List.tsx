@@ -1,4 +1,3 @@
-import Fuse from 'fuse.js'
 import * as React from 'react'
 import {connect} from 'react-redux'
 import {bindActionCreators} from 'redux'
@@ -11,14 +10,9 @@ type ListDispatchProps = ReturnType<typeof mapDispatchToProps>
 type ListProps = ListStateProps & ListDispatchProps
 
 function List(props: ListProps) {
-  const options = {
-    keys: ['name']
-  }
-  const fuse = new Fuse(props.skillsList, options)
-  console.log(fuse.search('two'))
-
   return (
     <div>
+      <p>Items</p>
       <ul>
         {
           props.skillsList.map((item: Item) => {
