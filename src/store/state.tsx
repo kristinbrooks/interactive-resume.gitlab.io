@@ -9,10 +9,10 @@ export interface DummyList {
   dummyList: Items,
 }
 
-export interface IrState extends DummyList {
+export interface State extends DummyList {
 }
 
-export const defaultState: IrState = {
+export const defaultState: State = {
   dummyList: [],
 }
 

@@ -37,7 +37,6 @@ function mapDispatchToProps(dispatch: any) {
   )
 }
 
-
 export default connect<ListStateProps,
   ListDispatchProps,
   {},
