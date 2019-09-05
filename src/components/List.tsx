@@ -22,7 +22,7 @@ function List(props: ListProps) {
       <ul>
         {
           props.dummyList.map((item: Item) => {
-              const span = <span data-testid={`item-${item.name}`}>{item.desc}</span>
+              const span = <span data-testid={`${item.name}`}>{item.desc}</span>
               return <li key={item.name}>
                 {span}
               </li>

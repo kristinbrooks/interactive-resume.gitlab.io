@@ -21,11 +21,7 @@ function renderWithRedux(
 ) {
   const store = configureStore()
   return {
-    ...render(<Provider store={store}>{ui}</Provider>),
-    // adding `store` to the returned utilities to allow us
-    // to reference it in our tests (just try to avoid using
-    // this to test implementation details).
-    store,
+    ...render(<Provider store={store}>{ui}</Provider>)
   }
 }
 
@@ -35,8 +31,8 @@ test('happy path', async () => {
   )
 
   const itemElement = await waitForElement(
-    () => getByTestId('item-one')
+    () => getByTestId('one')
   )
 
-  expect(itemElement).toBeVisible()
+  expect(itemElement).toContainHTML('Item One')
 })
