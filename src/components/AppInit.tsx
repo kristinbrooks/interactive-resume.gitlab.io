@@ -4,28 +4,21 @@ import {connect} from 'react-redux'
 import {bindActionCreators} from 'redux'
 import {DataFetch} from '../store/actions/DataFetch'
 import {RootState} from '../store/root'
-import {IrState} from '../store/state'
-
-type AppInitStateProps = {
-  ir: IrState,
-}
 
 type AppInitDispatchProps = ReturnType<typeof mapDispatchToProps>
 
-type AppInitProps = AppInitStateProps & AppInitDispatchProps
+type AppInitProps = AppInitDispatchProps
 
 function AppInit(props: AppInitProps) {
   const dataFetchClientAction = props.DataFetchClientAction
   useEffect(() => {
       dataFetchClientAction()
     },
-    ['only-run-once-upon-mount'])
+    [dataFetchClientAction])
   return (<div/>)
 }
 
-const mapStateToProps = (state: RootState) => ({
-  ir: state.ir,
-})
+const mapStateToProps = (_: RootState) => ({})
 
 function mapDispatchToProps(dispatch: any) {
   return bindActionCreators(
@@ -36,7 +29,7 @@ function mapDispatchToProps(dispatch: any) {
   )
 }
 
-export default connect<AppInitStateProps,
+export default connect<{},
   AppInitDispatchProps,
   {},
   RootState>(

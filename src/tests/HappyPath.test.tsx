@@ -19,7 +19,7 @@ dummyList:
 `.trim()
 mockAxios.onGet().reply(200, yamlData)
 
-const ConnectedApp = connect(_ => ({ir: defaultState}))(App)
+const ConnectedApp = connect(_ => (defaultState))(App)
 
 function renderWithRedux(
   ui: any,
