@@ -1,6 +1,5 @@
 import {ActionCreator, AnyAction} from 'deox'
-import {combineReducers} from 'redux'
-import {irReducer as ir} from './ir/reducers'
+import {rootReducer} from './ir/reducers'
 
 
 // This COULD validate the allowed string patterns.  See https://medium.com/@dhruvrajvanshi/advanced-typescript-patterns-6cf8826c7944
@@ -13,9 +12,4 @@ export type ActionLifecycleMap = {
   clientError?: any
 }
 
-
 export type RootState = ReturnType<typeof rootReducer>
-
-export const rootReducer = combineReducers({
-  ir,
-})

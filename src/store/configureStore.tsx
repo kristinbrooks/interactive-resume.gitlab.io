@@ -1,7 +1,7 @@
 import {applyMiddleware, createStore} from 'redux'
 import {composeWithDevTools} from 'redux-devtools-extension'
 import thunk from 'redux-thunk'
-import {rootReducer} from './root'
+import {rootReducer} from './ir/reducers'
 
 export function configureStore() {
   const middlewares = [thunk]

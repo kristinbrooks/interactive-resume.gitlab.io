@@ -1,8 +1,9 @@
 import {createReducer} from 'deox'
 import {DataFetch} from './actions/DataFetch'
 import {defaultState} from './state'
+import {combineReducers} from 'redux'
 
-export const irReducer = createReducer(defaultState, handleAction => [
+const reducer = createReducer(defaultState, handleAction => [
   handleAction(DataFetch.complete, (state, {payload}) => {
     if (state.version === payload.version) {
       return state
@@ -10,3 +11,9 @@ export const irReducer = createReducer(defaultState, handleAction => [
     return ({...state, ...payload})
   }),
 ])
+
+export const rootReducer = combineReducers({
+  ir: reducer,
+})
+
+
