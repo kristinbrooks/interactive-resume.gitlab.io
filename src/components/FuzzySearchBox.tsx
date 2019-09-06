@@ -1,9 +1,9 @@
-import Fuse from 'fuse.js'
 import * as React from 'react'
 import {connect} from 'react-redux'
 import {bindActionCreators} from 'redux'
 import {RootState} from '../store/root'
-import {Item, SkillsList} from '../store/state'
+import {Item, Items, SkillsList} from '../store/state'
+import search from '../util/search'
 
 type FuzzySearchBoxStateProps = SkillsList
 type FuzzySearchBoxDispatchProps = ReturnType<typeof mapDispatchToProps>
@@ -11,19 +11,16 @@ type FuzzySearchBoxDispatchProps = ReturnType<typeof mapDispatchToProps>
 type FuzzySearchBoxProps = FuzzySearchBoxStateProps & FuzzySearchBoxDispatchProps
 
 function FuzzySearchBox(props: FuzzySearchBoxProps) {
-  const options = {
-    keys: ['name']
-  }
-  const fuse = new Fuse(props.skillsList, options)
-  const searchResults = fuse.search('hacking')
-  console.log(searchResults)
+  const items: Items = props.skillsList
+  const pattern = 'hacking skillz'
+  const matchingItems = search(['name', 'desc'], items, pattern)
 
   return (
     <div>
       <p>Search Results</p>
       <ul>
         {
-          searchResults.map((item: Item) => {
+          matchingItems.map((item: Item) => {
               const span = <span data-testid={`${item.name}`}>{item.desc}</span>
               return <li key={item.name}>
                 {span}
