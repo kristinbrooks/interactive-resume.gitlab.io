@@ -19,7 +19,7 @@ function dataFetchThunk() {
 
 export const DataFetch: ActionLifecycleMap = {
   started: createActionCreator('DataFetch:Started'),
-  clientAction: dataFetchThunk,
+  action: dataFetchThunk,
   complete: createActionCreator(
     'DataFetch:Complete',
     resolve => (payload: {}) => resolve(payload)

@@ -10,11 +10,11 @@ type AppInitDispatchProps = ReturnType<typeof mapDispatchToProps>
 type AppInitProps = AppInitDispatchProps
 
 function AppInit(props: AppInitProps) {
-  const dataFetchClientAction = props.DataFetchClientAction
+  const dataFetchAction = props.DataFetchAction
   useEffect(() => {
-      dataFetchClientAction()
+      dataFetchAction()
     },
-    [dataFetchClientAction])
+    [dataFetchAction])
   return (<div/>)
 }
 
@@ -23,7 +23,7 @@ const mapStateToProps = (_: RootState) => ({})
 function mapDispatchToProps(dispatch: any) {
   return bindActionCreators(
     {
-      DataFetchClientAction: DataFetch.clientAction,
+      DataFetchAction: DataFetch.action,
     },
     dispatch
   )
