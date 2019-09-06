@@ -10,10 +10,15 @@ export interface SkillsList {
   skillsList: Items,
 }
 
-export interface State extends SkillsList {
+export interface SkillsSearchText {
+  skillsSearchText: string,
+}
+
+export interface State extends SkillsList, SkillsSearchText {
 }
 
 export const defaultState: State = {
   skillsList: [],
+  skillsSearchText: '',
 }
 

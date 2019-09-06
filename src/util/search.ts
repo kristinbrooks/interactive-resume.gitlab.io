@@ -19,6 +19,5 @@ export default function search(keys: string[], items: Items, pattern: string) {
     // @ts-ignore
     return R.includes(item.name, foundIds)
   }
-  const matchingItems = R.filter(inFoundIds, items)
-  return matchingItems
+  return R.filter(inFoundIds, items)
 }

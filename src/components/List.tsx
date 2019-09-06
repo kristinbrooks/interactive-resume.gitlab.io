@@ -2,7 +2,7 @@ import * as React from 'react'
 import {connect} from 'react-redux'
 import {bindActionCreators} from 'redux'
 import {RootState} from '../store/root'
-import {SkillsList, Item} from '../store/state'
+import {Item, SkillsList} from '../store/state'
 
 type ListStateProps = SkillsList
 type ListDispatchProps = ReturnType<typeof mapDispatchToProps>
