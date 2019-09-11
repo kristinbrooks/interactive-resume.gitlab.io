@@ -1,9 +1,11 @@
-import {createActionCreator} from 'deox'
+import {ActionCreator, createActionCreator} from 'deox'
 
-export const SkillsSearch = {
-  action: createActionCreator(
-    'SkillsSearch:Action',
-    resolve => (skillsSearchText: string) => resolve({skillsSearchText}),
-  ),
-}
-
+// TODO: how to avoid having to specify 'ActionCreator<any>'?
+export const SkillsSearch: ActionCreator<any> = createActionCreator(
+  'SkillsSearch:Action',
+  resolve => {
+    return (payload: string) => {
+      return resolve(payload)
+    }
+  }
+)

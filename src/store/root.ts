@@ -4,12 +4,11 @@ import {rootReducer} from './reducers'
 
 // This COULD validate the allowed string patterns.  See https://medium.com/@dhruvrajvanshi/advanced-typescript-patterns-6cf8826c7944
 // Could also validate action to be a thunk
-// Maybe validate that if there is a client/server action, there must also be client/server error?
-export type ActionLifecycleMap = {
+export type AsyncActionLifecycleMap = {
   started: ActionCreator<AnyAction>
-  action?: any
+  action: any
   complete: ActionCreator<any>
-  clientError?: any
+  error: any
 }
 
 export type RootState = ReturnType<typeof rootReducer>

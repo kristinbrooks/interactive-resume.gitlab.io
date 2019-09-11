@@ -2,7 +2,7 @@ import {createActionCreator} from 'deox'
 import {Dispatch} from 'redux'
 import {getData} from '../../api/getData'
 
-import {ActionLifecycleMap} from '../root'
+import {AsyncActionLifecycleMap} from '../root'
 
 function dataFetchThunk() {
   return async (dispatch: Dispatch) => {
@@ -12,19 +12,19 @@ function dataFetchThunk() {
       const data = await getData()
       dispatch(DataFetch.complete(data))
     } catch (error) {
-      dispatch(DataFetch.clientError(error))
+      dispatch(DataFetch.error(error))
     }
   }
 }
 
-export const DataFetch: ActionLifecycleMap = {
+export const DataFetch: AsyncActionLifecycleMap = {
   started: createActionCreator('DataFetch:Started'),
   action: dataFetchThunk,
   complete: createActionCreator(
     'DataFetch:Complete',
     resolve => (payload: {}) => resolve(payload)
   ),
-  clientError: createActionCreator('DataFetch:ClientError', resolve => (error: any) =>
+  error: createActionCreator('DataFetch:Error', resolve => (error: any) =>
     resolve(error)
   ),
 }
