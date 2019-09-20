@@ -1,7 +1,7 @@
 <template>
   <div class="container">
     <div>
-      <h1>Skills:</h1>
+      <h1>Skills</h1>
       <skills-list :skills="skills" />
     </div>
   </div>

@@ -1,9 +1,9 @@
 export function dataUrl() {
   switch (process.env.NODE_ENV) {
     case 'production':
-      return 'not implemented'
+      return 'https://interactive-resume-data-chad-woolley.gitlab.io/interactive-resume-data-chad-woolley.yml'
     case 'development':
-      return 'http://localhost:3000/data-fixture.yml'
+      return 'http://localhost:3000/interactive-resume-data-dev-and-test-fixture.yml'
     case 'test':
       return 'mocked anyway'
     default:

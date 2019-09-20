@@ -1,11 +1,14 @@
 <template>
-  <ul class="item-list">
-    <SkillLineItem
-      v-for="skill in skills"
-      :key="skill.id"
-      :skill="skill"
-    ></SkillLineItem>
-  </ul>
+  <div>
+    <h2>Items</h2>
+    <ul class="item-list">
+      <SkillLineItem
+        v-for="skill in skills"
+        :key="skill.id"
+        :skill="skill"
+      ></SkillLineItem>
+    </ul>
+  </div>
 </template>
 
 <script>
