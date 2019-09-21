@@ -4,7 +4,7 @@
     <input
       :value="skillsSearchText"
       placeholder="search..."
-      @change="skillsSearch"
+      @input="skillsSearch"
     />
   </div>
 </template>
