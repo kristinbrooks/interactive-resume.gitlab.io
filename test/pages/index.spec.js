@@ -6,7 +6,10 @@ import flushPromises from 'flush-promises'
 import index from '~/pages/index'
 
 const mockAxios = new MockAdapter(axios)
-const yamlData = readFileSync('static/data-fixture.yml', 'utf8')
+const yamlData = readFileSync(
+  'static/interactive-resume-data-dev-and-test-fixture.yml',
+  'utf8'
+)
 
 describe('index', () => {
   test('works', async () => {

@@ -1,6 +1,5 @@
 <template>
   <div>
-    <h2>Items</h2>
     <ul class="item-list">
       <SkillLineItem
         v-for="skill in skills"
@@ -15,14 +14,14 @@
 import SkillLineItem from './SkillLineItem'
 export default {
   components: {
-    SkillLineItem
+    SkillLineItem,
   },
   props: {
     skills: {
       type: Array,
-      required: true
-    }
-  }
+      required: true,
+    },
+  },
 }
 </script>
 

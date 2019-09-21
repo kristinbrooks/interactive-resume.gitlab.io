@@ -5,8 +5,13 @@ export default {
     state.isLoading = true
   },
   [types.LOAD_DATA_SUCCESS](state, data) {
-    // Do any needed data transformation to the received payload here
     state.skills = data
     state.isLoading = false
-  }
+  },
+  [types.UPDATE_SKILLS_SEARCH_TEXT](state, data) {
+    state.skillsSearchText = data
+  },
+  [types.SEARCH_SKILLS_SUCCESS](state, data) {
+    state.filteredSkillsList = data
+  },
 }
