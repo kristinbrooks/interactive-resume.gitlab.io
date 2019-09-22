@@ -11,6 +11,7 @@
   </div>
 </template>
 
+<!--suppress JSUnusedGlobalSymbols -->
 <script>
 import { mapActions, mapState } from 'vuex'
 import FuzzySearchBox from '../components/FuzzySearchBox'
