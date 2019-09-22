@@ -1,7 +1,9 @@
 <template>
   <div>
     <p>Search Results</p>
+    <label for="skillsSearchText" />
     <input
+      id="skillsSearchText"
       :value="skillsSearchText"
       placeholder="search..."
       @input="skillsSearch"
