@@ -1,20 +1,20 @@
 <template>
   <div>
     <ul class="item-list">
-      <SkillLineItem
+      <ItemLineItem
         v-for="skill in skills"
         :key="skill.id"
         :skill="skill"
-      ></SkillLineItem>
+      ></ItemLineItem>
     </ul>
   </div>
 </template>
 
 <script>
-import SkillLineItem from './SkillLineItem'
+import ItemLineItem from './ItemLineItem'
 export default {
   components: {
-    SkillLineItem,
+    ItemLineItem,
   },
   props: {
     skills: {

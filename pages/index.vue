@@ -4,7 +4,7 @@
       <h1>Skills</h1>
       <h2>Items</h2>
       <fuzzy-search-box />
-      <items-list :skills="displayedSkills" />
+      <ItemsList :skills="displayedSkills" />
     </div>
   </div>
 </template>
