@@ -15,13 +15,20 @@ describe('index', () => {
   test('happy path', async () => {
     mockAxios.onGet().reply(200, yamlData)
 
+    // display everything by default
     const wrapper = mount(index, {})
     await flushPromises()
     expect(wrapper.text()).toMatch('Nunchuck')
+
+    // test search filtering
     const skillsSearchTextInput = wrapper.find('#skillsSearchText')
     skillsSearchTextInput.setValue('bow')
     expect(wrapper.text()).toMatch('Bow hunting')
     expect(wrapper.text()).not.toMatch('Nunchuck')
+
+    // test display everything again if filter is cleared
+    skillsSearchTextInput.setValue('')
+    expect(wrapper.text()).toMatch('Nunchuck')
   })
 
   test('error path', async () => {
