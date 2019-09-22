@@ -3,7 +3,7 @@
     <div>
       <h1>Skills</h1>
       <h2>Items</h2>
-      <fuzzy-search-box />
+      <FuzzySearchBox />
       <ItemsList :skills="displayedSkills" />
     </div>
   </div>
