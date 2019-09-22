@@ -13,7 +13,7 @@ export const fetchData = ({ dispatch }) => {
   getData()
     .then((response) => {
       const parsedData = parseData(response.data)
-      const skills = parsedData.skillsList
+      const skills = parsedData.itemsList
       dispatch('loadDataSuccess', skills)
     })
     .catch((error) => {
@@ -28,13 +28,13 @@ export const searchSkillsSuccess = ({ commit }, data) =>
   commit(types.SEARCH_SKILLS_SUCCESS, data)
 
 export const searchSkills = ({ state, dispatch, _ }) => {
-  let filteredSkillsList = []
+  let filteredItemsList = []
   if (state.skillsSearchText !== '') {
-    filteredSkillsList = search(
+    filteredItemsList = search(
       ['desc', 'id'],
       state.skills,
       state.skillsSearchText
     )
-    dispatch('searchSkillsSuccess', filteredSkillsList)
+    dispatch('searchSkillsSuccess', filteredItemsList)
   }
 }
