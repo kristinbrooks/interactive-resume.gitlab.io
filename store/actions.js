@@ -28,13 +28,13 @@ export const searchSkillsSuccess = ({ commit }, data) =>
   commit(types.SEARCH_SKILLS_SUCCESS, data)
 
 export const searchSkills = ({ state, dispatch, _ }) => {
-  let filteredItemsList = []
+  let filteredSkills = []
   if (state.skillsSearchText !== '') {
-    filteredItemsList = search(
+    filteredSkills = search(
       ['desc', 'id'],
       state.skills,
       state.skillsSearchText
     )
-    dispatch('searchSkillsSuccess', filteredItemsList)
+    dispatch('searchSkillsSuccess', filteredSkills)
   }
 }

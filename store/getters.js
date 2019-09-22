@@ -1,5 +1,5 @@
 export default {
   displayedSkills(state) {
-    return state.skillsSearchText ? state.filteredItemsList : state.skills
+    return state.skillsSearchText ? state.filteredSkills : state.skills
   },
 }

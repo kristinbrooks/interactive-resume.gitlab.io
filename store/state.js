@@ -1,5 +1,5 @@
 export default () => ({
-  filteredItemsList: [],
+  filteredSkills: [],
   skillsSearchText: '',
   isLoading: false,
   skills: [],
