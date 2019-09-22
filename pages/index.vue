@@ -3,17 +3,15 @@
     <div>
       <h1>Skills</h1>
       <h2>Items</h2>
-      <skills-list :skills="skills" />
-      <h2>Filtered Items</h2>
       <fuzzy-search-box />
-      <skills-list :skills="filteredSkillsList" />
+      <skills-list :skills="displayedSkills" />
     </div>
   </div>
 </template>
 
 <!--suppress JSUnusedGlobalSymbols -->
 <script>
-import { mapActions, mapState } from 'vuex'
+import { mapActions, mapGetters, mapState } from 'vuex'
 import FuzzySearchBox from '../components/FuzzySearchBox'
 import SkillsList from '../components/SkillsList'
 import store from '../store'
@@ -25,7 +23,8 @@ export default {
     FuzzySearchBox,
   },
   computed: {
-    ...mapState(['isLoading', 'skills', 'filteredSkillsList']),
+    ...mapState(['isLoading']),
+    ...mapGetters(['displayedSkills']),
   },
   created() {
     this.fetchData({})
