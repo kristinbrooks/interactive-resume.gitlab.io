@@ -27,7 +27,7 @@ export default {
     ...mapState(['isLoading', 'skills', 'filteredSkillsList']),
   },
   created() {
-    this.fetchData()
+    this.fetchData({})
   },
   methods: {
     ...mapActions(['fetchData']),
