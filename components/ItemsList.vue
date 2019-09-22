@@ -12,6 +12,7 @@
 
 <script>
 import ItemLineItem from './ItemLineItem'
+
 export default {
   components: {
     ItemLineItem,

@@ -3,8 +3,8 @@
     <label for="skillsSearchText" />
     <input
       id="skillsSearchText"
-      :value="skillsSearchText"
       placeholder="search..."
+      :value="skillsSearchText"
       @input="skillsSearch"
     />
   </div>

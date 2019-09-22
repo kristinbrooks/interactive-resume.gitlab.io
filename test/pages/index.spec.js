@@ -1,7 +1,7 @@
 import { readFileSync } from 'fs'
 import { mount } from '@vue/test-utils'
-import axios from 'axios'
 import MockAdapter from 'axios-mock-adapter'
+import axios from 'axios'
 import flushPromises from 'flush-promises'
 import index from '~/pages/index'
 
