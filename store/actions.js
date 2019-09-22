@@ -27,7 +27,7 @@ export const updateSkillsSearchText = ({ commit }, data) =>
 export const searchSkillsSuccess = ({ commit }, data) =>
   commit(types.SEARCH_SKILLS_SUCCESS, data)
 
-export const searchSkills = ({ state, dispatch, getters }) => {
+export const searchSkills = ({ state, dispatch, _ }) => {
   let filteredSkillsList = []
   if (state.skillsSearchText !== '') {
     filteredSkillsList = search(
