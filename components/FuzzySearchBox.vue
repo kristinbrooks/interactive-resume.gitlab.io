@@ -1,10 +1,10 @@
 <template>
   <div>
-    <label for="skillsSearchText" />
+    <label for="searchText" />
     <input
-      id="skillsSearchText"
+      id="searchText"
       placeholder="search..."
-      :value="skillsSearchText"
+      :value="searchText"
       @input="skillsSearch"
     />
   </div>
@@ -16,16 +16,16 @@ import { mapActions, mapState } from 'vuex'
 export default {
   computed: {
     ...mapState({
-      skillsSearchText: (state) => {
-        return state.skillsSearchText
+      searchText: (state) => {
+        return state.searchText
       },
     }),
   },
   methods: {
-    ...mapActions(['updateSkillsSearchText', 'searchSkills']),
+    ...mapActions(['updateSearchText', 'searchItemLists']),
     skillsSearch(e) {
-      this.updateSkillsSearchText(e.target.value)
-      this.searchSkills(this.skillsSearchText)
+      this.updateSearchText(e.target.value)
+      this.searchItemLists(this.searchText)
     },
   },
 }

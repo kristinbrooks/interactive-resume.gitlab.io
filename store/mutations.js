@@ -12,10 +12,10 @@ export default {
     state.skills = data
     state.isLoading = false
   },
-  [types.UPDATE_SKILLS_SEARCH_TEXT](state, data) {
-    state.skillsSearchText = data
+  [types.UPDATE_SEARCH_TEXT](state, data) {
+    state.searchText = data
   },
-  [types.SEARCH_SKILLS_SUCCESS](state, data) {
+  [types.SEARCH_SUCCESS](state, data) {
     state.filteredSkills = data
   },
 }

@@ -21,13 +21,13 @@ describe('index', () => {
     expect(wrapper.text()).toMatch('Nunchuck')
 
     // test search filtering
-    const skillsSearchTextInput = wrapper.find('#skillsSearchText')
-    skillsSearchTextInput.setValue('bow')
+    const searchTextInput = wrapper.find('#searchText')
+    searchTextInput.setValue('bow')
     expect(wrapper.text()).toMatch('Bow hunting')
     expect(wrapper.text()).not.toMatch('Nunchuck')
 
     // test display everything again if filter is cleared
-    skillsSearchTextInput.setValue('')
+    searchTextInput.setValue('')
     expect(wrapper.text()).toMatch('Nunchuck')
   })
 

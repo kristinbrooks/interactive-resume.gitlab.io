@@ -23,19 +23,16 @@ export const fetchData = ({ dispatch }) => {
     })
 }
 
-export const updateSkillsSearchText = ({ commit }, data) =>
-  commit(types.UPDATE_SKILLS_SEARCH_TEXT, data)
-export const searchSkillsSuccess = ({ commit }, data) =>
-  commit(types.SEARCH_SKILLS_SUCCESS, data)
+export const updateSearchText = ({ commit }, data) =>
+  commit(types.UPDATE_SEARCH_TEXT, data)
+export const searchSuccess = ({ commit }, data) =>
+  commit(types.SEARCH_SUCCESS, data)
 
-export const searchSkills = ({ state, dispatch, _ }) => {
-  let filteredSkills = []
-  if (state.skillsSearchText !== '') {
-    filteredSkills = search(
-      ['desc', 'id'],
-      state.skills,
-      state.skillsSearchText
-    )
-    dispatch('searchSkillsSuccess', filteredSkills)
+export const searchItemLists = ({ state, dispatch, _ }) => {
+  let filteredItems = []
+  if (state.searchText !== '') {
+    const items = state.skills
+    filteredItems = search(['desc', 'id'], items, state.searchText)
+    dispatch('searchSuccess', filteredItems)
   }
 }
