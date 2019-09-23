@@ -18,4 +18,5 @@ module.exports = {
     '<rootDir>/store/**/*',
     '<rootDir>/util/**/*',
   ],
+  coverageReporters: ['json', 'lcov', 'text', 'clover', 'text-summary'],
 }
