@@ -9,7 +9,7 @@ export default {
     state.isLoading = false
   },
   [types.LOAD_DATA_FAILURE](state, data) {
-    state.skills = data
+    state.error = data
     state.isLoading = false
   },
   [types.UPDATE_SEARCH_TEXT](state, data) {

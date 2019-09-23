@@ -31,11 +31,19 @@ describe('index', () => {
     expect(wrapper.text()).toMatch('Nunchuck')
   })
 
-  test('error path', async () => {
+  test('error path with response', async () => {
     mockAxios.onGet().reply(500, { error: 'errortext' })
 
     const wrapper = mount(index, {})
     await flushPromises()
     expect(wrapper.text()).toMatch(/error.*errortext/)
+  })
+
+  test('error path without response', async () => {
+    mockAxios.onGet().reply(200, null)
+
+    const wrapper = mount(index, {})
+    await flushPromises()
+    expect(wrapper.text()).toMatch(/TypeError.*null/)
   })
 })

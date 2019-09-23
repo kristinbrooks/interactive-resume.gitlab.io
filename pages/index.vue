@@ -1,5 +1,8 @@
 <template>
   <div class="container">
+    <div v-if="error !== ''" class="error">
+      <h1>{{ error }}</h1>
+    </div>
     <div>
       <h1>Skills</h1>
       <h2>Items</h2>
@@ -23,7 +26,7 @@ export default {
     FuzzySearchBox,
   },
   computed: {
-    ...mapState(['isLoading']),
+    ...mapState(['error', 'isLoading']),
     ...mapGetters(['displayedSkills']),
   },
   created() {
@@ -36,9 +39,15 @@ export default {
 </script>
 
 <style>
+.error {
+  background-color: darkred;
+  color: white;
+}
+
 .container {
   margin: 10px;
   min-height: 100vh;
   display: flex;
+  flex-direction: column;
 }
 </style>

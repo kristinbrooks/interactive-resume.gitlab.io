@@ -18,8 +18,11 @@ export const fetchData = ({ dispatch }) => {
       dispatch('loadDataSuccess', parsedData)
     })
     .catch((error) => {
-      // just display the error in the list
-      dispatch('loadDataFailure', [{ id: 'error', desc: error.response.data }])
+      const errorResponseData = error.response ? error.response.data : ''
+      dispatch(
+        'loadDataFailure',
+        `${error} ${JSON.stringify(errorResponseData)}`
+      )
     })
 }
 
