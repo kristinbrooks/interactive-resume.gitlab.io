@@ -1,9 +1,9 @@
 import { mount } from '@vue/test-utils'
-import ItemsList from '~/components/ItemsList'
+import ItemList from '~/components/ItemList'
 
-describe('ItemsList', () => {
+describe('ItemList', () => {
   test('works', () => {
-    const wrapper = mount(ItemsList, {
+    const wrapper = mount(ItemList, {
       propsData: { skills: [{ desc: 'skill-desc' }] },
     })
     expect(wrapper.text()).toMatch('skill-desc')

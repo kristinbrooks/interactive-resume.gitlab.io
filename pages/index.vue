@@ -4,7 +4,7 @@
       <h1>Skills</h1>
       <h2>Items</h2>
       <FuzzySearchBox />
-      <ItemsList :skills="displayedSkills" />
+      <ItemList :skills="displayedSkills" />
     </div>
   </div>
 </template>
@@ -13,13 +13,13 @@
 <script>
 import { mapActions, mapGetters, mapState } from 'vuex'
 import FuzzySearchBox from '../components/FuzzySearchBox'
-import ItemsList from '../components/ItemsList'
+import ItemList from '../components/ItemList'
 import store from '../store'
 
 export default {
   store,
   components: {
-    ItemsList,
+    ItemList,
     FuzzySearchBox,
   },
   computed: {
