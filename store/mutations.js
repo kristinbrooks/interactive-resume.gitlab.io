@@ -5,6 +5,10 @@ export default {
     state.isLoading = true
   },
   [types.LOAD_DATA_SUCCESS](state, data) {
+    state.skills = data.skills
+    state.isLoading = false
+  },
+  [types.LOAD_DATA_FAILURE](state, data) {
     state.skills = data
     state.isLoading = false
   },

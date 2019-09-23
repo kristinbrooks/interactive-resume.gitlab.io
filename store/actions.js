@@ -6,6 +6,8 @@ import * as types from './mutation_types'
 export const loadData = ({ commit }) => commit(types.LOAD_DATA)
 export const loadDataSuccess = ({ commit }, data) =>
   commit(types.LOAD_DATA_SUCCESS, data)
+export const loadDataFailure = ({ commit }, data) =>
+  commit(types.LOAD_DATA_FAILURE, data)
 
 export const fetchData = ({ dispatch }) => {
   dispatch('loadData')
@@ -13,12 +15,11 @@ export const fetchData = ({ dispatch }) => {
   getData()
     .then((response) => {
       const parsedData = parseData(response.data)
-      const skills = parsedData.itemsList
-      dispatch('loadDataSuccess', skills)
+      dispatch('loadDataSuccess', parsedData)
     })
     .catch((error) => {
       // just display the error in the list
-      dispatch('loadDataSuccess', [{ id: 'error', desc: error.response.data }])
+      dispatch('loadDataFailure', [{ id: 'error', desc: error.response.data }])
     })
 }
 
