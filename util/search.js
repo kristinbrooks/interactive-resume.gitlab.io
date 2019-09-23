@@ -23,5 +23,8 @@ export default function search(keys, items, pattern) {
 
   const fuse = new Fuse(plainObjectItems, options)
   const foundIds = fuse.search(pattern)
-  return R.map((id) => R.find(R.propEq('id', id))(items), foundIds)
+  return R.filter(
+    (item) => R.find((foundId) => foundId === item.id)(foundIds),
+    items
+  )
 }
