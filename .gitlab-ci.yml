@@ -9,9 +9,10 @@ before_script:
   - yarn install
 pages:
   script:
+    - yarn lint
     - yarn test
     - yarn build
-    - cp -r build/* public/
+    - cp -a dist public
   artifacts:
     paths:
       - public
