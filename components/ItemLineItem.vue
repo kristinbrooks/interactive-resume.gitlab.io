@@ -1,5 +1,8 @@
 <template>
-  <li>{{ skill.desc }}</li>
+  <li>
+    <span class="item-id">{{ skill.id }}</span>
+    : {{ skill.desc }}
+  </li>
 </template>
 
 <script>
@@ -12,3 +15,9 @@ export default {
   },
 }
 </script>
+
+<style>
+.item-id {
+  font-weight: bold;
+}
+</style>
