@@ -17,6 +17,7 @@ export default {
     state.searchText = data
   },
   [types.SEARCH_SUCCESS](state, data) {
-    state.filteredSkills = data
+    state.filteredSkills = data[0]
+    state.filteredJobs = data[1]
   },
 }
