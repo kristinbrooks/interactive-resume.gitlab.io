@@ -1,5 +1,372 @@
 ---
-skills:
+header:
+  name: Napoleon Dynamite
+list one:
+  - id: nunchuck 1
+    desc: Nunchuck skillz. I'm voting for Pedro Sanchez, who do you think? It took me like three hours to finish the shading on your upper lip. Heck yes I did! Are you guys having a killer time? It took me like three hours to finish the shading on your upper lip.
+  - id: bow hunting 1
+    desc: Bow hunting skills. Well, you have a sweet bike. Ugh! Gross! Freakin' idiot! Girls only want boyfriends who have great skills. Hold on, I forgot to put in the crystals, I see you're drinking one percent.
+  - id: computer hacking 1
+    desc: Computer hacking skills. Tina, come get some ham. Ugh! Gross! Freakin' idiot! You wanna play me? I told you! I spent it with my uncle in Alaska hunting wolverines! But my lips hurt real bad! A liger.
+  - id: wolverine hunter 1
+    desc: Hunted wolverines with my uncle in Alaska. Too bad, she said she doesn't want you here when she gets back because you've been ruining everybody's lives and eating all our steak, a liger, it took me like three hours to finish the shading on your upper lip. Uncle Rico.
+  - id: chicken farm 1
+    desc: Worked for Future Farmers of America on a chicken farm putting chickens in cages. Pedro, you guys are retarded! But my lips hurt real bad! Pedro, do the chickens have large talons? I told you! I spent it with my uncle in Alaska hunting wolverines!
+  - id: secret service captain 1
+    desc: Secret Service Captain for Pedro Sanchez' presidential campaign. Gosh! I see you're drinking one percent, whatever I feel like I wanna do, gosh! Grandma just called and said you're supposed to go home. Kip, what!? Pedro, it's probably the best drawing I've ever done. But my lips hurt real bad! Tina, come get some ham. Ugh! Gross! Freakin' idiot! Kip, what!? It's like a lion and a tiger mixed... bred for its skills in magic.
+  - id: nunchuck 2
+    desc: Nunchuck skillz. I'm voting for Pedro Sanchez, who do you think? It took me like three hours to finish the shading on your upper lip. Heck yes I did! Are you guys having a killer time? It took me like three hours to finish the shading on your upper lip.
+  - id: bow hunting 2
+    desc: Bow hunting skills. Well, you have a sweet bike. Ugh! Gross! Freakin' idiot! Girls only want boyfriends who have great skills. Hold on, I forgot to put in the crystals, I see you're drinking one percent.
+  - id: computer hacking 2
+    desc: Computer hacking skills. Tina, come get some ham. Ugh! Gross! Freakin' idiot! You wanna play me? I told you! I spent it with my uncle in Alaska hunting wolverines! But my lips hurt real bad! A liger.
+  - id: wolverine hunter 2
+    desc: Hunted wolverines with my uncle in Alaska. Too bad, she said she doesn't want you here when she gets back because you've been ruining everybody's lives and eating all our steak, a liger, it took me like three hours to finish the shading on your upper lip. Uncle Rico.
+  - id: chicken farm 2
+    desc: Worked for Future Farmers of America on a chicken farm putting chickens in cages. Pedro, you guys are retarded! But my lips hurt real bad! Pedro, do the chickens have large talons? I told you! I spent it with my uncle in Alaska hunting wolverines!
+  - id: secret service captain 2
+    desc: Secret Service Captain for Pedro Sanchez' presidential campaign. Gosh! I see you're drinking one percent, whatever I feel like I wanna do, gosh! Grandma just called and said you're supposed to go home. Kip, what!? Pedro, it's probably the best drawing I've ever done. But my lips hurt real bad! Tina, come get some ham. Ugh! Gross! Freakin' idiot! Kip, what!? It's like a lion and a tiger mixed... bred for its skills in magic.
+  - id: nunchuck 3
+    desc: Nunchuck skillz. I'm voting for Pedro Sanchez, who do you think? It took me like three hours to finish the shading on your upper lip. Heck yes I did! Are you guys having a killer time? It took me like three hours to finish the shading on your upper lip.
+  - id: bow hunting 3
+    desc: Bow hunting skills. Well, you have a sweet bike. Ugh! Gross! Freakin' idiot! Girls only want boyfriends who have great skills. Hold on, I forgot to put in the crystals, I see you're drinking one percent.
+  - id: computer hacking 3
+    desc: Computer hacking skills. Tina, come get some ham. Ugh! Gross! Freakin' idiot! You wanna play me? I told you! I spent it with my uncle in Alaska hunting wolverines! But my lips hurt real bad! A liger.
+  - id: wolverine hunter 3
+    desc: Hunted wolverines with my uncle in Alaska. Too bad, she said she doesn't want you here when she gets back because you've been ruining everybody's lives and eating all our steak, a liger, it took me like three hours to finish the shading on your upper lip. Uncle Rico.
+  - id: chicken farm 3
+    desc: Worked for Future Farmers of America on a chicken farm putting chickens in cages. Pedro, you guys are retarded! But my lips hurt real bad! Pedro, do the chickens have large talons? I told you! I spent it with my uncle in Alaska hunting wolverines!
+  - id: secret service captain 3
+    desc: Secret Service Captain for Pedro Sanchez' presidential campaign. Gosh! I see you're drinking one percent, whatever I feel like I wanna do, gosh! Grandma just called and said you're supposed to go home. Kip, what!? Pedro, it's probably the best drawing I've ever done. But my lips hurt real bad! Tina, come get some ham. Ugh! Gross! Freakin' idiot! Kip, what!? It's like a lion and a tiger mixed... bred for its skills in magic.
+  - id: nunchuck 4
+    desc: Nunchuck skillz. I'm voting for Pedro Sanchez, who do you think? It took me like three hours to finish the shading on your upper lip. Heck yes I did! Are you guys having a killer time? It took me like three hours to finish the shading on your upper lip.
+  - id: bow hunting 4
+    desc: Bow hunting skills. Well, you have a sweet bike. Ugh! Gross! Freakin' idiot! Girls only want boyfriends who have great skills. Hold on, I forgot to put in the crystals, I see you're drinking one percent.
+  - id: computer hacking 4
+    desc: Computer hacking skills. Tina, come get some ham. Ugh! Gross! Freakin' idiot! You wanna play me? I told you! I spent it with my uncle in Alaska hunting wolverines! But my lips hurt real bad! A liger.
+  - id: wolverine hunter 4
+    desc: Hunted wolverines with my uncle in Alaska. Too bad, she said she doesn't want you here when she gets back because you've been ruining everybody's lives and eating all our steak, a liger, it took me like three hours to finish the shading on your upper lip. Uncle Rico.
+  - id: chicken farm 4
+    desc: Worked for Future Farmers of America on a chicken farm putting chickens in cages. Pedro, you guys are retarded! But my lips hurt real bad! Pedro, do the chickens have large talons? I told you! I spent it with my uncle in Alaska hunting wolverines!
+  - id: secret service captain 4
+    desc: Secret Service Captain for Pedro Sanchez' presidential campaign. Gosh! I see you're drinking one percent, whatever I feel like I wanna do, gosh! Grandma just called and said you're supposed to go home. Kip, what!? Pedro, it's probably the best drawing I've ever done. But my lips hurt real bad! Tina, come get some ham. Ugh! Gross! Freakin' idiot! Kip, what!? It's like a lion and a tiger mixed... bred for its skills in magic.
+  - id: nunchuck 5
+    desc: Nunchuck skillz. I'm voting for Pedro Sanchez, who do you think? It took me like three hours to finish the shading on your upper lip. Heck yes I did! Are you guys having a killer time? It took me like three hours to finish the shading on your upper lip.
+  - id: bow hunting 5
+    desc: Bow hunting skills. Well, you have a sweet bike. Ugh! Gross! Freakin' idiot! Girls only want boyfriends who have great skills. Hold on, I forgot to put in the crystals, I see you're drinking one percent.
+  - id: computer hacking 5
+    desc: Computer hacking skills. Tina, come get some ham. Ugh! Gross! Freakin' idiot! You wanna play me? I told you! I spent it with my uncle in Alaska hunting wolverines! But my lips hurt real bad! A liger.
+  - id: wolverine hunter 5
+    desc: Hunted wolverines with my uncle in Alaska. Too bad, she said she doesn't want you here when she gets back because you've been ruining everybody's lives and eating all our steak, a liger, it took me like three hours to finish the shading on your upper lip. Uncle Rico.
+  - id: chicken farm 5
+    desc: Worked for Future Farmers of America on a chicken farm putting chickens in cages. Pedro, you guys are retarded! But my lips hurt real bad! Pedro, do the chickens have large talons? I told you! I spent it with my uncle in Alaska hunting wolverines!
+  - id: secret service captain 5
+    desc: Secret Service Captain for Pedro Sanchez' presidential campaign. Gosh! I see you're drinking one percent, whatever I feel like I wanna do, gosh! Grandma just called and said you're supposed to go home. Kip, what!? Pedro, it's probably the best drawing I've ever done. But my lips hurt real bad! Tina, come get some ham. Ugh! Gross! Freakin' idiot! Kip, what!? It's like a lion and a tiger mixed... bred for its skills in magic.
+  - id: nunchuck 6
+    desc: Nunchuck skillz. I'm voting for Pedro Sanchez, who do you think? It took me like three hours to finish the shading on your upper lip. Heck yes I did! Are you guys having a killer time? It took me like three hours to finish the shading on your upper lip.
+  - id: bow hunting 6
+    desc: Bow hunting skills. Well, you have a sweet bike. Ugh! Gross! Freakin' idiot! Girls only want boyfriends who have great skills. Hold on, I forgot to put in the crystals, I see you're drinking one percent.
+  - id: computer hacking 6
+    desc: Computer hacking skills. Tina, come get some ham. Ugh! Gross! Freakin' idiot! You wanna play me? I told you! I spent it with my uncle in Alaska hunting wolverines! But my lips hurt real bad! A liger.
+  - id: wolverine hunter 6
+    desc: Hunted wolverines with my uncle in Alaska. Too bad, she said she doesn't want you here when she gets back because you've been ruining everybody's lives and eating all our steak, a liger, it took me like three hours to finish the shading on your upper lip. Uncle Rico.
+  - id: chicken farm 6
+    desc: Worked for Future Farmers of America on a chicken farm putting chickens in cages. Pedro, you guys are retarded! But my lips hurt real bad! Pedro, do the chickens have large talons? I told you! I spent it with my uncle in Alaska hunting wolverines!
+  - id: secret service captain 6
+    desc: Secret Service Captain for Pedro Sanchez' presidential campaign. Gosh! I see you're drinking one percent, whatever I feel like I wanna do, gosh! Grandma just called and said you're supposed to go home. Kip, what!? Pedro, it's probably the best drawing I've ever done. But my lips hurt real bad! Tina, come get some ham. Ugh! Gross! Freakin' idiot! Kip, what!? It's like a lion and a tiger mixed... bred for its skills in magic.
+list two:
+  - id: nunchuck 1
+    desc: Nunchuck skillz. I'm voting for Pedro Sanchez, who do you think? It took me like three hours to finish the shading on your upper lip. Heck yes I did! Are you guys having a killer time? It took me like three hours to finish the shading on your upper lip.
+  - id: bow hunting 1
+    desc: Bow hunting skills. Well, you have a sweet bike. Ugh! Gross! Freakin' idiot! Girls only want boyfriends who have great skills. Hold on, I forgot to put in the crystals, I see you're drinking one percent.
+  - id: computer hacking 1
+    desc: Computer hacking skills. Tina, come get some ham. Ugh! Gross! Freakin' idiot! You wanna play me? I told you! I spent it with my uncle in Alaska hunting wolverines! But my lips hurt real bad! A liger.
+  - id: wolverine hunter 1
+    desc: Hunted wolverines with my uncle in Alaska. Too bad, she said she doesn't want you here when she gets back because you've been ruining everybody's lives and eating all our steak, a liger, it took me like three hours to finish the shading on your upper lip. Uncle Rico.
+  - id: chicken farm 1
+    desc: Worked for Future Farmers of America on a chicken farm putting chickens in cages. Pedro, you guys are retarded! But my lips hurt real bad! Pedro, do the chickens have large talons? I told you! I spent it with my uncle in Alaska hunting wolverines!
+  - id: secret service captain 1
+    desc: Secret Service Captain for Pedro Sanchez' presidential campaign. Gosh! I see you're drinking one percent, whatever I feel like I wanna do, gosh! Grandma just called and said you're supposed to go home. Kip, what!? Pedro, it's probably the best drawing I've ever done. But my lips hurt real bad! Tina, come get some ham. Ugh! Gross! Freakin' idiot! Kip, what!? It's like a lion and a tiger mixed... bred for its skills in magic.
+  - id: nunchuck 2
+    desc: Nunchuck skillz. I'm voting for Pedro Sanchez, who do you think? It took me like three hours to finish the shading on your upper lip. Heck yes I did! Are you guys having a killer time? It took me like three hours to finish the shading on your upper lip.
+  - id: bow hunting 2
+    desc: Bow hunting skills. Well, you have a sweet bike. Ugh! Gross! Freakin' idiot! Girls only want boyfriends who have great skills. Hold on, I forgot to put in the crystals, I see you're drinking one percent.
+  - id: computer hacking 2
+    desc: Computer hacking skills. Tina, come get some ham. Ugh! Gross! Freakin' idiot! You wanna play me? I told you! I spent it with my uncle in Alaska hunting wolverines! But my lips hurt real bad! A liger.
+  - id: wolverine hunter 2
+    desc: Hunted wolverines with my uncle in Alaska. Too bad, she said she doesn't want you here when she gets back because you've been ruining everybody's lives and eating all our steak, a liger, it took me like three hours to finish the shading on your upper lip. Uncle Rico.
+  - id: chicken farm 2
+    desc: Worked for Future Farmers of America on a chicken farm putting chickens in cages. Pedro, you guys are retarded! But my lips hurt real bad! Pedro, do the chickens have large talons? I told you! I spent it with my uncle in Alaska hunting wolverines!
+  - id: secret service captain 2
+    desc: Secret Service Captain for Pedro Sanchez' presidential campaign. Gosh! I see you're drinking one percent, whatever I feel like I wanna do, gosh! Grandma just called and said you're supposed to go home. Kip, what!? Pedro, it's probably the best drawing I've ever done. But my lips hurt real bad! Tina, come get some ham. Ugh! Gross! Freakin' idiot! Kip, what!? It's like a lion and a tiger mixed... bred for its skills in magic.
+  - id: nunchuck 3
+    desc: Nunchuck skillz. I'm voting for Pedro Sanchez, who do you think? It took me like three hours to finish the shading on your upper lip. Heck yes I did! Are you guys having a killer time? It took me like three hours to finish the shading on your upper lip.
+  - id: bow hunting 3
+    desc: Bow hunting skills. Well, you have a sweet bike. Ugh! Gross! Freakin' idiot! Girls only want boyfriends who have great skills. Hold on, I forgot to put in the crystals, I see you're drinking one percent.
+  - id: computer hacking 3
+    desc: Computer hacking skills. Tina, come get some ham. Ugh! Gross! Freakin' idiot! You wanna play me? I told you! I spent it with my uncle in Alaska hunting wolverines! But my lips hurt real bad! A liger.
+  - id: wolverine hunter 3
+    desc: Hunted wolverines with my uncle in Alaska. Too bad, she said she doesn't want you here when she gets back because you've been ruining everybody's lives and eating all our steak, a liger, it took me like three hours to finish the shading on your upper lip. Uncle Rico.
+  - id: chicken farm 3
+    desc: Worked for Future Farmers of America on a chicken farm putting chickens in cages. Pedro, you guys are retarded! But my lips hurt real bad! Pedro, do the chickens have large talons? I told you! I spent it with my uncle in Alaska hunting wolverines!
+  - id: secret service captain 3
+    desc: Secret Service Captain for Pedro Sanchez' presidential campaign. Gosh! I see you're drinking one percent, whatever I feel like I wanna do, gosh! Grandma just called and said you're supposed to go home. Kip, what!? Pedro, it's probably the best drawing I've ever done. But my lips hurt real bad! Tina, come get some ham. Ugh! Gross! Freakin' idiot! Kip, what!? It's like a lion and a tiger mixed... bred for its skills in magic.
+  - id: nunchuck 4
+    desc: Nunchuck skillz. I'm voting for Pedro Sanchez, who do you think? It took me like three hours to finish the shading on your upper lip. Heck yes I did! Are you guys having a killer time? It took me like three hours to finish the shading on your upper lip.
+  - id: bow hunting 4
+    desc: Bow hunting skills. Well, you have a sweet bike. Ugh! Gross! Freakin' idiot! Girls only want boyfriends who have great skills. Hold on, I forgot to put in the crystals, I see you're drinking one percent.
+  - id: computer hacking 4
+    desc: Computer hacking skills. Tina, come get some ham. Ugh! Gross! Freakin' idiot! You wanna play me? I told you! I spent it with my uncle in Alaska hunting wolverines! But my lips hurt real bad! A liger.
+  - id: wolverine hunter 4
+    desc: Hunted wolverines with my uncle in Alaska. Too bad, she said she doesn't want you here when she gets back because you've been ruining everybody's lives and eating all our steak, a liger, it took me like three hours to finish the shading on your upper lip. Uncle Rico.
+  - id: chicken farm 4
+    desc: Worked for Future Farmers of America on a chicken farm putting chickens in cages. Pedro, you guys are retarded! But my lips hurt real bad! Pedro, do the chickens have large talons? I told you! I spent it with my uncle in Alaska hunting wolverines!
+  - id: secret service captain 4
+    desc: Secret Service Captain for Pedro Sanchez' presidential campaign. Gosh! I see you're drinking one percent, whatever I feel like I wanna do, gosh! Grandma just called and said you're supposed to go home. Kip, what!? Pedro, it's probably the best drawing I've ever done. But my lips hurt real bad! Tina, come get some ham. Ugh! Gross! Freakin' idiot! Kip, what!? It's like a lion and a tiger mixed... bred for its skills in magic.
+  - id: nunchuck 5
+    desc: Nunchuck skillz. I'm voting for Pedro Sanchez, who do you think? It took me like three hours to finish the shading on your upper lip. Heck yes I did! Are you guys having a killer time? It took me like three hours to finish the shading on your upper lip.
+  - id: bow hunting 5
+    desc: Bow hunting skills. Well, you have a sweet bike. Ugh! Gross! Freakin' idiot! Girls only want boyfriends who have great skills. Hold on, I forgot to put in the crystals, I see you're drinking one percent.
+  - id: computer hacking 5
+    desc: Computer hacking skills. Tina, come get some ham. Ugh! Gross! Freakin' idiot! You wanna play me? I told you! I spent it with my uncle in Alaska hunting wolverines! But my lips hurt real bad! A liger.
+  - id: wolverine hunter 5
+    desc: Hunted wolverines with my uncle in Alaska. Too bad, she said she doesn't want you here when she gets back because you've been ruining everybody's lives and eating all our steak, a liger, it took me like three hours to finish the shading on your upper lip. Uncle Rico.
+  - id: chicken farm 5
+    desc: Worked for Future Farmers of America on a chicken farm putting chickens in cages. Pedro, you guys are retarded! But my lips hurt real bad! Pedro, do the chickens have large talons? I told you! I spent it with my uncle in Alaska hunting wolverines!
+  - id: secret service captain 5
+    desc: Secret Service Captain for Pedro Sanchez' presidential campaign. Gosh! I see you're drinking one percent, whatever I feel like I wanna do, gosh! Grandma just called and said you're supposed to go home. Kip, what!? Pedro, it's probably the best drawing I've ever done. But my lips hurt real bad! Tina, come get some ham. Ugh! Gross! Freakin' idiot! Kip, what!? It's like a lion and a tiger mixed... bred for its skills in magic.
+  - id: nunchuck 6
+    desc: Nunchuck skillz. I'm voting for Pedro Sanchez, who do you think? It took me like three hours to finish the shading on your upper lip. Heck yes I did! Are you guys having a killer time? It took me like three hours to finish the shading on your upper lip.
+  - id: bow hunting 6
+    desc: Bow hunting skills. Well, you have a sweet bike. Ugh! Gross! Freakin' idiot! Girls only want boyfriends who have great skills. Hold on, I forgot to put in the crystals, I see you're drinking one percent.
+  - id: computer hacking 6
+    desc: Computer hacking skills. Tina, come get some ham. Ugh! Gross! Freakin' idiot! You wanna play me? I told you! I spent it with my uncle in Alaska hunting wolverines! But my lips hurt real bad! A liger.
+  - id: wolverine hunter 6
+    desc: Hunted wolverines with my uncle in Alaska. Too bad, she said she doesn't want you here when she gets back because you've been ruining everybody's lives and eating all our steak, a liger, it took me like three hours to finish the shading on your upper lip. Uncle Rico.
+  - id: chicken farm 6
+    desc: Worked for Future Farmers of America on a chicken farm putting chickens in cages. Pedro, you guys are retarded! But my lips hurt real bad! Pedro, do the chickens have large talons? I told you! I spent it with my uncle in Alaska hunting wolverines!
+  - id: secret service captain 6
+    desc: Secret Service Captain for Pedro Sanchez' presidential campaign. Gosh! I see you're drinking one percent, whatever I feel like I wanna do, gosh! Grandma just called and said you're supposed to go home. Kip, what!? Pedro, it's probably the best drawing I've ever done. But my lips hurt real bad! Tina, come get some ham. Ugh! Gross! Freakin' idiot! Kip, what!? It's like a lion and a tiger mixed... bred for its skills in magic.
+list three:
+  - id: nunchuck 1
+    desc: Nunchuck skillz. I'm voting for Pedro Sanchez, who do you think? It took me like three hours to finish the shading on your upper lip. Heck yes I did! Are you guys having a killer time? It took me like three hours to finish the shading on your upper lip.
+  - id: bow hunting 1
+    desc: Bow hunting skills. Well, you have a sweet bike. Ugh! Gross! Freakin' idiot! Girls only want boyfriends who have great skills. Hold on, I forgot to put in the crystals, I see you're drinking one percent.
+  - id: computer hacking 1
+    desc: Computer hacking skills. Tina, come get some ham. Ugh! Gross! Freakin' idiot! You wanna play me? I told you! I spent it with my uncle in Alaska hunting wolverines! But my lips hurt real bad! A liger.
+  - id: wolverine hunter 1
+    desc: Hunted wolverines with my uncle in Alaska. Too bad, she said she doesn't want you here when she gets back because you've been ruining everybody's lives and eating all our steak, a liger, it took me like three hours to finish the shading on your upper lip. Uncle Rico.
+  - id: chicken farm 1
+    desc: Worked for Future Farmers of America on a chicken farm putting chickens in cages. Pedro, you guys are retarded! But my lips hurt real bad! Pedro, do the chickens have large talons? I told you! I spent it with my uncle in Alaska hunting wolverines!
+  - id: secret service captain 1
+    desc: Secret Service Captain for Pedro Sanchez' presidential campaign. Gosh! I see you're drinking one percent, whatever I feel like I wanna do, gosh! Grandma just called and said you're supposed to go home. Kip, what!? Pedro, it's probably the best drawing I've ever done. But my lips hurt real bad! Tina, come get some ham. Ugh! Gross! Freakin' idiot! Kip, what!? It's like a lion and a tiger mixed... bred for its skills in magic.
+  - id: nunchuck 2
+    desc: Nunchuck skillz. I'm voting for Pedro Sanchez, who do you think? It took me like three hours to finish the shading on your upper lip. Heck yes I did! Are you guys having a killer time? It took me like three hours to finish the shading on your upper lip.
+  - id: bow hunting 2
+    desc: Bow hunting skills. Well, you have a sweet bike. Ugh! Gross! Freakin' idiot! Girls only want boyfriends who have great skills. Hold on, I forgot to put in the crystals, I see you're drinking one percent.
+  - id: computer hacking 2
+    desc: Computer hacking skills. Tina, come get some ham. Ugh! Gross! Freakin' idiot! You wanna play me? I told you! I spent it with my uncle in Alaska hunting wolverines! But my lips hurt real bad! A liger.
+  - id: wolverine hunter 2
+    desc: Hunted wolverines with my uncle in Alaska. Too bad, she said she doesn't want you here when she gets back because you've been ruining everybody's lives and eating all our steak, a liger, it took me like three hours to finish the shading on your upper lip. Uncle Rico.
+  - id: chicken farm 2
+    desc: Worked for Future Farmers of America on a chicken farm putting chickens in cages. Pedro, you guys are retarded! But my lips hurt real bad! Pedro, do the chickens have large talons? I told you! I spent it with my uncle in Alaska hunting wolverines!
+  - id: secret service captain 2
+    desc: Secret Service Captain for Pedro Sanchez' presidential campaign. Gosh! I see you're drinking one percent, whatever I feel like I wanna do, gosh! Grandma just called and said you're supposed to go home. Kip, what!? Pedro, it's probably the best drawing I've ever done. But my lips hurt real bad! Tina, come get some ham. Ugh! Gross! Freakin' idiot! Kip, what!? It's like a lion and a tiger mixed... bred for its skills in magic.
+  - id: nunchuck 3
+    desc: Nunchuck skillz. I'm voting for Pedro Sanchez, who do you think? It took me like three hours to finish the shading on your upper lip. Heck yes I did! Are you guys having a killer time? It took me like three hours to finish the shading on your upper lip.
+  - id: bow hunting 3
+    desc: Bow hunting skills. Well, you have a sweet bike. Ugh! Gross! Freakin' idiot! Girls only want boyfriends who have great skills. Hold on, I forgot to put in the crystals, I see you're drinking one percent.
+  - id: computer hacking 3
+    desc: Computer hacking skills. Tina, come get some ham. Ugh! Gross! Freakin' idiot! You wanna play me? I told you! I spent it with my uncle in Alaska hunting wolverines! But my lips hurt real bad! A liger.
+  - id: wolverine hunter 3
+    desc: Hunted wolverines with my uncle in Alaska. Too bad, she said she doesn't want you here when she gets back because you've been ruining everybody's lives and eating all our steak, a liger, it took me like three hours to finish the shading on your upper lip. Uncle Rico.
+  - id: chicken farm 3
+    desc: Worked for Future Farmers of America on a chicken farm putting chickens in cages. Pedro, you guys are retarded! But my lips hurt real bad! Pedro, do the chickens have large talons? I told you! I spent it with my uncle in Alaska hunting wolverines!
+  - id: secret service captain 3
+    desc: Secret Service Captain for Pedro Sanchez' presidential campaign. Gosh! I see you're drinking one percent, whatever I feel like I wanna do, gosh! Grandma just called and said you're supposed to go home. Kip, what!? Pedro, it's probably the best drawing I've ever done. But my lips hurt real bad! Tina, come get some ham. Ugh! Gross! Freakin' idiot! Kip, what!? It's like a lion and a tiger mixed... bred for its skills in magic.
+  - id: nunchuck 4
+    desc: Nunchuck skillz. I'm voting for Pedro Sanchez, who do you think? It took me like three hours to finish the shading on your upper lip. Heck yes I did! Are you guys having a killer time? It took me like three hours to finish the shading on your upper lip.
+  - id: bow hunting 4
+    desc: Bow hunting skills. Well, you have a sweet bike. Ugh! Gross! Freakin' idiot! Girls only want boyfriends who have great skills. Hold on, I forgot to put in the crystals, I see you're drinking one percent.
+  - id: computer hacking 4
+    desc: Computer hacking skills. Tina, come get some ham. Ugh! Gross! Freakin' idiot! You wanna play me? I told you! I spent it with my uncle in Alaska hunting wolverines! But my lips hurt real bad! A liger.
+  - id: wolverine hunter 4
+    desc: Hunted wolverines with my uncle in Alaska. Too bad, she said she doesn't want you here when she gets back because you've been ruining everybody's lives and eating all our steak, a liger, it took me like three hours to finish the shading on your upper lip. Uncle Rico.
+  - id: chicken farm 4
+    desc: Worked for Future Farmers of America on a chicken farm putting chickens in cages. Pedro, you guys are retarded! But my lips hurt real bad! Pedro, do the chickens have large talons? I told you! I spent it with my uncle in Alaska hunting wolverines!
+  - id: secret service captain 4
+    desc: Secret Service Captain for Pedro Sanchez' presidential campaign. Gosh! I see you're drinking one percent, whatever I feel like I wanna do, gosh! Grandma just called and said you're supposed to go home. Kip, what!? Pedro, it's probably the best drawing I've ever done. But my lips hurt real bad! Tina, come get some ham. Ugh! Gross! Freakin' idiot! Kip, what!? It's like a lion and a tiger mixed... bred for its skills in magic.
+  - id: nunchuck 5
+    desc: Nunchuck skillz. I'm voting for Pedro Sanchez, who do you think? It took me like three hours to finish the shading on your upper lip. Heck yes I did! Are you guys having a killer time? It took me like three hours to finish the shading on your upper lip.
+  - id: bow hunting 5
+    desc: Bow hunting skills. Well, you have a sweet bike. Ugh! Gross! Freakin' idiot! Girls only want boyfriends who have great skills. Hold on, I forgot to put in the crystals, I see you're drinking one percent.
+  - id: computer hacking 5
+    desc: Computer hacking skills. Tina, come get some ham. Ugh! Gross! Freakin' idiot! You wanna play me? I told you! I spent it with my uncle in Alaska hunting wolverines! But my lips hurt real bad! A liger.
+  - id: wolverine hunter 5
+    desc: Hunted wolverines with my uncle in Alaska. Too bad, she said she doesn't want you here when she gets back because you've been ruining everybody's lives and eating all our steak, a liger, it took me like three hours to finish the shading on your upper lip. Uncle Rico.
+  - id: chicken farm 5
+    desc: Worked for Future Farmers of America on a chicken farm putting chickens in cages. Pedro, you guys are retarded! But my lips hurt real bad! Pedro, do the chickens have large talons? I told you! I spent it with my uncle in Alaska hunting wolverines!
+  - id: secret service captain 5
+    desc: Secret Service Captain for Pedro Sanchez' presidential campaign. Gosh! I see you're drinking one percent, whatever I feel like I wanna do, gosh! Grandma just called and said you're supposed to go home. Kip, what!? Pedro, it's probably the best drawing I've ever done. But my lips hurt real bad! Tina, come get some ham. Ugh! Gross! Freakin' idiot! Kip, what!? It's like a lion and a tiger mixed... bred for its skills in magic.
+  - id: nunchuck 6
+    desc: Nunchuck skillz. I'm voting for Pedro Sanchez, who do you think? It took me like three hours to finish the shading on your upper lip. Heck yes I did! Are you guys having a killer time? It took me like three hours to finish the shading on your upper lip.
+  - id: bow hunting 6
+    desc: Bow hunting skills. Well, you have a sweet bike. Ugh! Gross! Freakin' idiot! Girls only want boyfriends who have great skills. Hold on, I forgot to put in the crystals, I see you're drinking one percent.
+  - id: computer hacking 6
+    desc: Computer hacking skills. Tina, come get some ham. Ugh! Gross! Freakin' idiot! You wanna play me? I told you! I spent it with my uncle in Alaska hunting wolverines! But my lips hurt real bad! A liger.
+  - id: wolverine hunter 6
+    desc: Hunted wolverines with my uncle in Alaska. Too bad, she said she doesn't want you here when she gets back because you've been ruining everybody's lives and eating all our steak, a liger, it took me like three hours to finish the shading on your upper lip. Uncle Rico.
+  - id: chicken farm 6
+    desc: Worked for Future Farmers of America on a chicken farm putting chickens in cages. Pedro, you guys are retarded! But my lips hurt real bad! Pedro, do the chickens have large talons? I told you! I spent it with my uncle in Alaska hunting wolverines!
+  - id: secret service captain 6
+    desc: Secret Service Captain for Pedro Sanchez' presidential campaign. Gosh! I see you're drinking one percent, whatever I feel like I wanna do, gosh! Grandma just called and said you're supposed to go home. Kip, what!? Pedro, it's probably the best drawing I've ever done. But my lips hurt real bad! Tina, come get some ham. Ugh! Gross! Freakin' idiot! Kip, what!? It's like a lion and a tiger mixed... bred for its skills in magic.
+list four:
+  - id: nunchuck 1
+    desc: Nunchuck skillz. I'm voting for Pedro Sanchez, who do you think? It took me like three hours to finish the shading on your upper lip. Heck yes I did! Are you guys having a killer time? It took me like three hours to finish the shading on your upper lip.
+  - id: bow hunting 1
+    desc: Bow hunting skills. Well, you have a sweet bike. Ugh! Gross! Freakin' idiot! Girls only want boyfriends who have great skills. Hold on, I forgot to put in the crystals, I see you're drinking one percent.
+  - id: computer hacking 1
+    desc: Computer hacking skills. Tina, come get some ham. Ugh! Gross! Freakin' idiot! You wanna play me? I told you! I spent it with my uncle in Alaska hunting wolverines! But my lips hurt real bad! A liger.
+  - id: wolverine hunter 1
+    desc: Hunted wolverines with my uncle in Alaska. Too bad, she said she doesn't want you here when she gets back because you've been ruining everybody's lives and eating all our steak, a liger, it took me like three hours to finish the shading on your upper lip. Uncle Rico.
+  - id: chicken farm 1
+    desc: Worked for Future Farmers of America on a chicken farm putting chickens in cages. Pedro, you guys are retarded! But my lips hurt real bad! Pedro, do the chickens have large talons? I told you! I spent it with my uncle in Alaska hunting wolverines!
+  - id: secret service captain 1
+    desc: Secret Service Captain for Pedro Sanchez' presidential campaign. Gosh! I see you're drinking one percent, whatever I feel like I wanna do, gosh! Grandma just called and said you're supposed to go home. Kip, what!? Pedro, it's probably the best drawing I've ever done. But my lips hurt real bad! Tina, come get some ham. Ugh! Gross! Freakin' idiot! Kip, what!? It's like a lion and a tiger mixed... bred for its skills in magic.
+  - id: nunchuck 2
+    desc: Nunchuck skillz. I'm voting for Pedro Sanchez, who do you think? It took me like three hours to finish the shading on your upper lip. Heck yes I did! Are you guys having a killer time? It took me like three hours to finish the shading on your upper lip.
+  - id: bow hunting 2
+    desc: Bow hunting skills. Well, you have a sweet bike. Ugh! Gross! Freakin' idiot! Girls only want boyfriends who have great skills. Hold on, I forgot to put in the crystals, I see you're drinking one percent.
+  - id: computer hacking 2
+    desc: Computer hacking skills. Tina, come get some ham. Ugh! Gross! Freakin' idiot! You wanna play me? I told you! I spent it with my uncle in Alaska hunting wolverines! But my lips hurt real bad! A liger.
+  - id: wolverine hunter 2
+    desc: Hunted wolverines with my uncle in Alaska. Too bad, she said she doesn't want you here when she gets back because you've been ruining everybody's lives and eating all our steak, a liger, it took me like three hours to finish the shading on your upper lip. Uncle Rico.
+  - id: chicken farm 2
+    desc: Worked for Future Farmers of America on a chicken farm putting chickens in cages. Pedro, you guys are retarded! But my lips hurt real bad! Pedro, do the chickens have large talons? I told you! I spent it with my uncle in Alaska hunting wolverines!
+  - id: secret service captain 2
+    desc: Secret Service Captain for Pedro Sanchez' presidential campaign. Gosh! I see you're drinking one percent, whatever I feel like I wanna do, gosh! Grandma just called and said you're supposed to go home. Kip, what!? Pedro, it's probably the best drawing I've ever done. But my lips hurt real bad! Tina, come get some ham. Ugh! Gross! Freakin' idiot! Kip, what!? It's like a lion and a tiger mixed... bred for its skills in magic.
+  - id: nunchuck 3
+    desc: Nunchuck skillz. I'm voting for Pedro Sanchez, who do you think? It took me like three hours to finish the shading on your upper lip. Heck yes I did! Are you guys having a killer time? It took me like three hours to finish the shading on your upper lip.
+  - id: bow hunting 3
+    desc: Bow hunting skills. Well, you have a sweet bike. Ugh! Gross! Freakin' idiot! Girls only want boyfriends who have great skills. Hold on, I forgot to put in the crystals, I see you're drinking one percent.
+  - id: computer hacking 3
+    desc: Computer hacking skills. Tina, come get some ham. Ugh! Gross! Freakin' idiot! You wanna play me? I told you! I spent it with my uncle in Alaska hunting wolverines! But my lips hurt real bad! A liger.
+  - id: wolverine hunter 3
+    desc: Hunted wolverines with my uncle in Alaska. Too bad, she said she doesn't want you here when she gets back because you've been ruining everybody's lives and eating all our steak, a liger, it took me like three hours to finish the shading on your upper lip. Uncle Rico.
+  - id: chicken farm 3
+    desc: Worked for Future Farmers of America on a chicken farm putting chickens in cages. Pedro, you guys are retarded! But my lips hurt real bad! Pedro, do the chickens have large talons? I told you! I spent it with my uncle in Alaska hunting wolverines!
+  - id: secret service captain 3
+    desc: Secret Service Captain for Pedro Sanchez' presidential campaign. Gosh! I see you're drinking one percent, whatever I feel like I wanna do, gosh! Grandma just called and said you're supposed to go home. Kip, what!? Pedro, it's probably the best drawing I've ever done. But my lips hurt real bad! Tina, come get some ham. Ugh! Gross! Freakin' idiot! Kip, what!? It's like a lion and a tiger mixed... bred for its skills in magic.
+  - id: nunchuck 4
+    desc: Nunchuck skillz. I'm voting for Pedro Sanchez, who do you think? It took me like three hours to finish the shading on your upper lip. Heck yes I did! Are you guys having a killer time? It took me like three hours to finish the shading on your upper lip.
+  - id: bow hunting 4
+    desc: Bow hunting skills. Well, you have a sweet bike. Ugh! Gross! Freakin' idiot! Girls only want boyfriends who have great skills. Hold on, I forgot to put in the crystals, I see you're drinking one percent.
+  - id: computer hacking 4
+    desc: Computer hacking skills. Tina, come get some ham. Ugh! Gross! Freakin' idiot! You wanna play me? I told you! I spent it with my uncle in Alaska hunting wolverines! But my lips hurt real bad! A liger.
+  - id: wolverine hunter 4
+    desc: Hunted wolverines with my uncle in Alaska. Too bad, she said she doesn't want you here when she gets back because you've been ruining everybody's lives and eating all our steak, a liger, it took me like three hours to finish the shading on your upper lip. Uncle Rico.
+  - id: chicken farm 4
+    desc: Worked for Future Farmers of America on a chicken farm putting chickens in cages. Pedro, you guys are retarded! But my lips hurt real bad! Pedro, do the chickens have large talons? I told you! I spent it with my uncle in Alaska hunting wolverines!
+  - id: secret service captain 4
+    desc: Secret Service Captain for Pedro Sanchez' presidential campaign. Gosh! I see you're drinking one percent, whatever I feel like I wanna do, gosh! Grandma just called and said you're supposed to go home. Kip, what!? Pedro, it's probably the best drawing I've ever done. But my lips hurt real bad! Tina, come get some ham. Ugh! Gross! Freakin' idiot! Kip, what!? It's like a lion and a tiger mixed... bred for its skills in magic.
+  - id: nunchuck 5
+    desc: Nunchuck skillz. I'm voting for Pedro Sanchez, who do you think? It took me like three hours to finish the shading on your upper lip. Heck yes I did! Are you guys having a killer time? It took me like three hours to finish the shading on your upper lip.
+  - id: bow hunting 5
+    desc: Bow hunting skills. Well, you have a sweet bike. Ugh! Gross! Freakin' idiot! Girls only want boyfriends who have great skills. Hold on, I forgot to put in the crystals, I see you're drinking one percent.
+  - id: computer hacking 5
+    desc: Computer hacking skills. Tina, come get some ham. Ugh! Gross! Freakin' idiot! You wanna play me? I told you! I spent it with my uncle in Alaska hunting wolverines! But my lips hurt real bad! A liger.
+  - id: wolverine hunter 5
+    desc: Hunted wolverines with my uncle in Alaska. Too bad, she said she doesn't want you here when she gets back because you've been ruining everybody's lives and eating all our steak, a liger, it took me like three hours to finish the shading on your upper lip. Uncle Rico.
+  - id: chicken farm 5
+    desc: Worked for Future Farmers of America on a chicken farm putting chickens in cages. Pedro, you guys are retarded! But my lips hurt real bad! Pedro, do the chickens have large talons? I told you! I spent it with my uncle in Alaska hunting wolverines!
+  - id: secret service captain 5
+    desc: Secret Service Captain for Pedro Sanchez' presidential campaign. Gosh! I see you're drinking one percent, whatever I feel like I wanna do, gosh! Grandma just called and said you're supposed to go home. Kip, what!? Pedro, it's probably the best drawing I've ever done. But my lips hurt real bad! Tina, come get some ham. Ugh! Gross! Freakin' idiot! Kip, what!? It's like a lion and a tiger mixed... bred for its skills in magic.
+  - id: nunchuck 6
+    desc: Nunchuck skillz. I'm voting for Pedro Sanchez, who do you think? It took me like three hours to finish the shading on your upper lip. Heck yes I did! Are you guys having a killer time? It took me like three hours to finish the shading on your upper lip.
+  - id: bow hunting 6
+    desc: Bow hunting skills. Well, you have a sweet bike. Ugh! Gross! Freakin' idiot! Girls only want boyfriends who have great skills. Hold on, I forgot to put in the crystals, I see you're drinking one percent.
+  - id: computer hacking 6
+    desc: Computer hacking skills. Tina, come get some ham. Ugh! Gross! Freakin' idiot! You wanna play me? I told you! I spent it with my uncle in Alaska hunting wolverines! But my lips hurt real bad! A liger.
+  - id: wolverine hunter 6
+    desc: Hunted wolverines with my uncle in Alaska. Too bad, she said she doesn't want you here when she gets back because you've been ruining everybody's lives and eating all our steak, a liger, it took me like three hours to finish the shading on your upper lip. Uncle Rico.
+  - id: chicken farm 6
+    desc: Worked for Future Farmers of America on a chicken farm putting chickens in cages. Pedro, you guys are retarded! But my lips hurt real bad! Pedro, do the chickens have large talons? I told you! I spent it with my uncle in Alaska hunting wolverines!
+  - id: secret service captain 6
+    desc: Secret Service Captain for Pedro Sanchez' presidential campaign. Gosh! I see you're drinking one percent, whatever I feel like I wanna do, gosh! Grandma just called and said you're supposed to go home. Kip, what!? Pedro, it's probably the best drawing I've ever done. But my lips hurt real bad! Tina, come get some ham. Ugh! Gross! Freakin' idiot! Kip, what!? It's like a lion and a tiger mixed... bred for its skills in magic.
+list five:
+  - id: nunchuck 1
+    desc: Nunchuck skillz. I'm voting for Pedro Sanchez, who do you think? It took me like three hours to finish the shading on your upper lip. Heck yes I did! Are you guys having a killer time? It took me like three hours to finish the shading on your upper lip.
+  - id: bow hunting 1
+    desc: Bow hunting skills. Well, you have a sweet bike. Ugh! Gross! Freakin' idiot! Girls only want boyfriends who have great skills. Hold on, I forgot to put in the crystals, I see you're drinking one percent.
+  - id: computer hacking 1
+    desc: Computer hacking skills. Tina, come get some ham. Ugh! Gross! Freakin' idiot! You wanna play me? I told you! I spent it with my uncle in Alaska hunting wolverines! But my lips hurt real bad! A liger.
+  - id: wolverine hunter 1
+    desc: Hunted wolverines with my uncle in Alaska. Too bad, she said she doesn't want you here when she gets back because you've been ruining everybody's lives and eating all our steak, a liger, it took me like three hours to finish the shading on your upper lip. Uncle Rico.
+  - id: chicken farm 1
+    desc: Worked for Future Farmers of America on a chicken farm putting chickens in cages. Pedro, you guys are retarded! But my lips hurt real bad! Pedro, do the chickens have large talons? I told you! I spent it with my uncle in Alaska hunting wolverines!
+  - id: secret service captain 1
+    desc: Secret Service Captain for Pedro Sanchez' presidential campaign. Gosh! I see you're drinking one percent, whatever I feel like I wanna do, gosh! Grandma just called and said you're supposed to go home. Kip, what!? Pedro, it's probably the best drawing I've ever done. But my lips hurt real bad! Tina, come get some ham. Ugh! Gross! Freakin' idiot! Kip, what!? It's like a lion and a tiger mixed... bred for its skills in magic.
+  - id: nunchuck 2
+    desc: Nunchuck skillz. I'm voting for Pedro Sanchez, who do you think? It took me like three hours to finish the shading on your upper lip. Heck yes I did! Are you guys having a killer time? It took me like three hours to finish the shading on your upper lip.
+  - id: bow hunting 2
+    desc: Bow hunting skills. Well, you have a sweet bike. Ugh! Gross! Freakin' idiot! Girls only want boyfriends who have great skills. Hold on, I forgot to put in the crystals, I see you're drinking one percent.
+  - id: computer hacking 2
+    desc: Computer hacking skills. Tina, come get some ham. Ugh! Gross! Freakin' idiot! You wanna play me? I told you! I spent it with my uncle in Alaska hunting wolverines! But my lips hurt real bad! A liger.
+  - id: wolverine hunter 2
+    desc: Hunted wolverines with my uncle in Alaska. Too bad, she said she doesn't want you here when she gets back because you've been ruining everybody's lives and eating all our steak, a liger, it took me like three hours to finish the shading on your upper lip. Uncle Rico.
+  - id: chicken farm 2
+    desc: Worked for Future Farmers of America on a chicken farm putting chickens in cages. Pedro, you guys are retarded! But my lips hurt real bad! Pedro, do the chickens have large talons? I told you! I spent it with my uncle in Alaska hunting wolverines!
+  - id: secret service captain 2
+    desc: Secret Service Captain for Pedro Sanchez' presidential campaign. Gosh! I see you're drinking one percent, whatever I feel like I wanna do, gosh! Grandma just called and said you're supposed to go home. Kip, what!? Pedro, it's probably the best drawing I've ever done. But my lips hurt real bad! Tina, come get some ham. Ugh! Gross! Freakin' idiot! Kip, what!? It's like a lion and a tiger mixed... bred for its skills in magic.
+  - id: nunchuck 3
+    desc: Nunchuck skillz. I'm voting for Pedro Sanchez, who do you think? It took me like three hours to finish the shading on your upper lip. Heck yes I did! Are you guys having a killer time? It took me like three hours to finish the shading on your upper lip.
+  - id: bow hunting 3
+    desc: Bow hunting skills. Well, you have a sweet bike. Ugh! Gross! Freakin' idiot! Girls only want boyfriends who have great skills. Hold on, I forgot to put in the crystals, I see you're drinking one percent.
+  - id: computer hacking 3
+    desc: Computer hacking skills. Tina, come get some ham. Ugh! Gross! Freakin' idiot! You wanna play me? I told you! I spent it with my uncle in Alaska hunting wolverines! But my lips hurt real bad! A liger.
+  - id: wolverine hunter 3
+    desc: Hunted wolverines with my uncle in Alaska. Too bad, she said she doesn't want you here when she gets back because you've been ruining everybody's lives and eating all our steak, a liger, it took me like three hours to finish the shading on your upper lip. Uncle Rico.
+  - id: chicken farm 3
+    desc: Worked for Future Farmers of America on a chicken farm putting chickens in cages. Pedro, you guys are retarded! But my lips hurt real bad! Pedro, do the chickens have large talons? I told you! I spent it with my uncle in Alaska hunting wolverines!
+  - id: secret service captain 3
+    desc: Secret Service Captain for Pedro Sanchez' presidential campaign. Gosh! I see you're drinking one percent, whatever I feel like I wanna do, gosh! Grandma just called and said you're supposed to go home. Kip, what!? Pedro, it's probably the best drawing I've ever done. But my lips hurt real bad! Tina, come get some ham. Ugh! Gross! Freakin' idiot! Kip, what!? It's like a lion and a tiger mixed... bred for its skills in magic.
+  - id: nunchuck 4
+    desc: Nunchuck skillz. I'm voting for Pedro Sanchez, who do you think? It took me like three hours to finish the shading on your upper lip. Heck yes I did! Are you guys having a killer time? It took me like three hours to finish the shading on your upper lip.
+  - id: bow hunting 4
+    desc: Bow hunting skills. Well, you have a sweet bike. Ugh! Gross! Freakin' idiot! Girls only want boyfriends who have great skills. Hold on, I forgot to put in the crystals, I see you're drinking one percent.
+  - id: computer hacking 4
+    desc: Computer hacking skills. Tina, come get some ham. Ugh! Gross! Freakin' idiot! You wanna play me? I told you! I spent it with my uncle in Alaska hunting wolverines! But my lips hurt real bad! A liger.
+  - id: wolverine hunter 4
+    desc: Hunted wolverines with my uncle in Alaska. Too bad, she said she doesn't want you here when she gets back because you've been ruining everybody's lives and eating all our steak, a liger, it took me like three hours to finish the shading on your upper lip. Uncle Rico.
+  - id: chicken farm 4
+    desc: Worked for Future Farmers of America on a chicken farm putting chickens in cages. Pedro, you guys are retarded! But my lips hurt real bad! Pedro, do the chickens have large talons? I told you! I spent it with my uncle in Alaska hunting wolverines!
+  - id: secret service captain 4
+    desc: Secret Service Captain for Pedro Sanchez' presidential campaign. Gosh! I see you're drinking one percent, whatever I feel like I wanna do, gosh! Grandma just called and said you're supposed to go home. Kip, what!? Pedro, it's probably the best drawing I've ever done. But my lips hurt real bad! Tina, come get some ham. Ugh! Gross! Freakin' idiot! Kip, what!? It's like a lion and a tiger mixed... bred for its skills in magic.
+  - id: nunchuck 5
+    desc: Nunchuck skillz. I'm voting for Pedro Sanchez, who do you think? It took me like three hours to finish the shading on your upper lip. Heck yes I did! Are you guys having a killer time? It took me like three hours to finish the shading on your upper lip.
+  - id: bow hunting 5
+    desc: Bow hunting skills. Well, you have a sweet bike. Ugh! Gross! Freakin' idiot! Girls only want boyfriends who have great skills. Hold on, I forgot to put in the crystals, I see you're drinking one percent.
+  - id: computer hacking 5
+    desc: Computer hacking skills. Tina, come get some ham. Ugh! Gross! Freakin' idiot! You wanna play me? I told you! I spent it with my uncle in Alaska hunting wolverines! But my lips hurt real bad! A liger.
+  - id: wolverine hunter 5
+    desc: Hunted wolverines with my uncle in Alaska. Too bad, she said she doesn't want you here when she gets back because you've been ruining everybody's lives and eating all our steak, a liger, it took me like three hours to finish the shading on your upper lip. Uncle Rico.
+  - id: chicken farm 5
+    desc: Worked for Future Farmers of America on a chicken farm putting chickens in cages. Pedro, you guys are retarded! But my lips hurt real bad! Pedro, do the chickens have large talons? I told you! I spent it with my uncle in Alaska hunting wolverines!
+  - id: secret service captain 5
+    desc: Secret Service Captain for Pedro Sanchez' presidential campaign. Gosh! I see you're drinking one percent, whatever I feel like I wanna do, gosh! Grandma just called and said you're supposed to go home. Kip, what!? Pedro, it's probably the best drawing I've ever done. But my lips hurt real bad! Tina, come get some ham. Ugh! Gross! Freakin' idiot! Kip, what!? It's like a lion and a tiger mixed... bred for its skills in magic.
+  - id: nunchuck 6
+    desc: Nunchuck skillz. I'm voting for Pedro Sanchez, who do you think? It took me like three hours to finish the shading on your upper lip. Heck yes I did! Are you guys having a killer time? It took me like three hours to finish the shading on your upper lip.
+  - id: bow hunting 6
+    desc: Bow hunting skills. Well, you have a sweet bike. Ugh! Gross! Freakin' idiot! Girls only want boyfriends who have great skills. Hold on, I forgot to put in the crystals, I see you're drinking one percent.
+  - id: computer hacking 6
+    desc: Computer hacking skills. Tina, come get some ham. Ugh! Gross! Freakin' idiot! You wanna play me? I told you! I spent it with my uncle in Alaska hunting wolverines! But my lips hurt real bad! A liger.
+  - id: wolverine hunter 6
+    desc: Hunted wolverines with my uncle in Alaska. Too bad, she said she doesn't want you here when she gets back because you've been ruining everybody's lives and eating all our steak, a liger, it took me like three hours to finish the shading on your upper lip. Uncle Rico.
+  - id: chicken farm 6
+    desc: Worked for Future Farmers of America on a chicken farm putting chickens in cages. Pedro, you guys are retarded! But my lips hurt real bad! Pedro, do the chickens have large talons? I told you! I spent it with my uncle in Alaska hunting wolverines!
+  - id: secret service captain 6
+    desc: Secret Service Captain for Pedro Sanchez' presidential campaign. Gosh! I see you're drinking one percent, whatever I feel like I wanna do, gosh! Grandma just called and said you're supposed to go home. Kip, what!? Pedro, it's probably the best drawing I've ever done. But my lips hurt real bad! Tina, come get some ham. Ugh! Gross! Freakin' idiot! Kip, what!? It's like a lion and a tiger mixed... bred for its skills in magic.
+list six:
   - id: nunchuck 1
     desc: Nunchuck skillz. I'm voting for Pedro Sanchez, who do you think? It took me like three hours to finish the shading on your upper lip. Heck yes I did! Are you guys having a killer time? It took me like three hours to finish the shading on your upper lip.
   - id: bow hunting 1
