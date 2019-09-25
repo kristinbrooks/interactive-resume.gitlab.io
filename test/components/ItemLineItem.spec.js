@@ -4,8 +4,8 @@ import ItemLineItem from '~/components/ItemLineItem'
 describe('ItemLineItem', () => {
   test('works', () => {
     const wrapper = mount(ItemLineItem, {
-      propsData: { skill: { desc: 'skill-desc' } },
+      propsData: { item: { id: 'item-id', desc: 'item-desc' } },
     })
-    expect(wrapper.text()).toMatch('skill-desc')
+    expect(wrapper.text()).toMatch(/item-id.*item-desc/ms)
   })
 })

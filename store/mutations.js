@@ -6,6 +6,7 @@ export default {
   },
   [types.LOAD_DATA_SUCCESS](state, data) {
     state.skills = data.skills
+    state.jobs = data.jobs
     state.isLoading = false
   },
   [types.LOAD_DATA_FAILURE](state, data) {

@@ -4,10 +4,12 @@
       <h1>{{ error }}</h1>
     </div>
     <div>
-      <h1>Skills</h1>
-      <h2>Items</h2>
+      <h1>Interactive Resume</h1>
       <FuzzySearchBox />
-      <ItemList :skills="displayedSkills" />
+      <h2>Skills</h2>
+      <ItemList :items="displayedSkills" />
+      <h2>Jobs</h2>
+      <ItemList :items="displayedJobs" />
     </div>
   </div>
 </template>
@@ -27,7 +29,7 @@ export default {
   },
   computed: {
     ...mapState(['error', 'isLoading']),
-    ...mapGetters(['displayedSkills']),
+    ...mapGetters(['displayedJobs', 'displayedSkills']),
   },
   created() {
     this.fetchData({})

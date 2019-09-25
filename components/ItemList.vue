@@ -2,9 +2,9 @@
   <div>
     <ul class="item-list">
       <ItemLineItem
-        v-for="skill in skills"
-        :key="skill.id"
-        :skill="skill"
+        v-for="item in items"
+        :key="item.id"
+        :item="item"
       ></ItemLineItem>
     </ul>
   </div>
@@ -18,7 +18,7 @@ export default {
     ItemLineItem,
   },
   props: {
-    skills: {
+    items: {
       type: Array,
       required: true,
     },

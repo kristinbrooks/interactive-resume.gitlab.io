@@ -1,14 +1,14 @@
 <template>
   <li>
-    <span class="item-id">{{ skill.id }}</span>
-    : {{ skill.desc }}
+    <span class="item-id">{{ item.id }}</span>
+    : {{ item.desc }}
   </li>
 </template>
 
 <script>
 export default {
   props: {
-    skill: {
+    item: {
       type: Object,
       required: true,
     },
