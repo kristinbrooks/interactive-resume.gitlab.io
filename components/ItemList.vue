@@ -1,8 +1,9 @@
 <template>
   <div>
+    <h2>{{ listName }}</h2>
     <ul class="item-list">
       <ItemLineItem
-        v-for="item in items"
+        v-for="item in itemList"
         :key="item.id"
         :item="item"
       ></ItemLineItem>
@@ -18,8 +19,12 @@ export default {
     ItemLineItem,
   },
   props: {
-    items: {
+    itemList: {
       type: Array,
+      required: true,
+    },
+    listName: {
+      type: String,
       required: true,
     },
   },

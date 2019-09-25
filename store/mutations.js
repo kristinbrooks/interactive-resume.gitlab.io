@@ -1,3 +1,4 @@
+import * as R from 'ramda'
 import * as types from './mutation_types'
 
 export default {
@@ -6,8 +7,16 @@ export default {
   },
   [types.LOAD_DATA_SUCCESS](state, data) {
     state.headerName = data.header.name
-    state.skills = data.skills
-    state.jobs = data.jobs
+
+    const itemListKeys = R.reject((k) => k === 'header')(R.keysIn(data))
+    state.itemListKeys = itemListKeys
+    const newItemLists = {}
+    R.forEach((itemListKey) => (newItemLists[itemListKey] = data[itemListKey]))(
+      itemListKeys
+    )
+    // NOTE: state.itemLists CANNOT be updated directly, or vuex will not detect changes
+    // See: https://vuejs.org/v2/guide/reactivity.html#Change-Detection-Caveats
+    state.itemLists = newItemLists
     state.isLoading = false
   },
   [types.LOAD_DATA_FAILURE](state, data) {
@@ -18,7 +27,6 @@ export default {
     state.searchText = data
   },
   [types.SEARCH_SUCCESS](state, data) {
-    state.filteredSkills = data[0]
-    state.filteredJobs = data[1]
+    state.filteredItemLists = data
   },
 }

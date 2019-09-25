@@ -6,32 +6,28 @@
     <div>
       <Header />
       <FuzzySearchBox />
-      <h2>Skills</h2>
-      <ItemList :items="displayedSkills" />
-      <h2>Jobs</h2>
-      <ItemList :items="displayedJobs" />
+      <ItemLists />
     </div>
   </div>
 </template>
 
 <!--suppress JSUnusedGlobalSymbols -->
 <script>
-import { mapActions, mapGetters, mapState } from 'vuex'
+import { mapActions, mapState } from 'vuex'
 import FuzzySearchBox from '../components/FuzzySearchBox'
 import Header from '../components/Header'
-import ItemList from '../components/ItemList'
+import ItemLists from '../components/ItemLists'
 import store from '../store'
 
 export default {
   store,
   components: {
     Header,
-    ItemList,
+    ItemLists,
     FuzzySearchBox,
   },
   computed: {
-    ...mapState(['error', 'isLoading']),
-    ...mapGetters(['displayedJobs', 'displayedSkills']),
+    ...mapState(['error', 'isLoading', 'itemLists']),
   },
   created() {
     this.fetchData({})

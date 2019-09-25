@@ -1,10 +1,9 @@
 export default () => ({
   error: '',
-  filteredJobs: [],
-  filteredSkills: [],
+  filteredItemLists: {},
   headerName: '',
   isLoading: false,
-  jobs: [],
+  itemListKeys: [],
+  itemLists: {},
   searchText: '',
-  skills: [],
 })

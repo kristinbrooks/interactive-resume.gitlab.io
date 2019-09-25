@@ -1,3 +1,4 @@
+import * as R from 'ramda'
 import { getData } from '../api/getData'
 import parseData from '../util/parseData'
 import search from '../util/search'
@@ -33,12 +34,19 @@ export const searchSuccess = ({ commit }, data) =>
 
 export const searchItemLists = ({ state, dispatch, _ }) => {
   if (state.searchText !== '') {
-    const itemLists = [state.skills, state.jobs]
-    const filteredItemLists = search(
+    const itemArrays = R.map((itemListKey) => state.itemLists[itemListKey])(
+      state.itemListKeys
+    )
+    const filteredItemArrays = search(
       ['desc', 'id'],
-      itemLists,
+      itemArrays,
       state.searchText
     )
+    const filteredItemLists = {}
+    const forEachIndexed = R.addIndex(R.forEach)
+    forEachIndexed((itemListKey, idx) => {
+      filteredItemLists[itemListKey] = filteredItemArrays[idx]
+    })(state.itemListKeys)
     dispatch('searchSuccess', filteredItemLists)
   }
 }

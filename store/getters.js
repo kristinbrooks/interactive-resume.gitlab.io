@@ -1,8 +1,5 @@
 export default {
-  displayedSkills(state) {
-    return state.searchText ? state.filteredSkills : state.skills
-  },
-  displayedJobs(state) {
-    return state.searchText ? state.filteredJobs : state.jobs
+  displayedItemLists(state) {
+    return state.searchText ? state.filteredItemLists : state.itemLists
   },
 }
