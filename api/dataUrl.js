@@ -3,7 +3,7 @@ export function dataUrl() {
     case 'production':
       return 'https://interactive-resume-data-chad-woolley.gitlab.io/interactive-resume-data-chad-woolley.yml'
     case 'development':
-      return 'http://localhost:3000/interactive-resume-data-dev-and-test-fixture.yml'
+      return 'http://localhost:3000/interactive-resume-data-performance-testing-fixture.yml'
     case 'test':
       return 'mocked anyway'
     default:
