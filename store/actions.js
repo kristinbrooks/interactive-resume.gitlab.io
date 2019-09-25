@@ -32,10 +32,13 @@ export const searchSuccess = ({ commit }, data) =>
   commit(types.SEARCH_SUCCESS, data)
 
 export const searchItemLists = ({ state, dispatch, _ }) => {
-  let filteredItemLists = []
   if (state.searchText !== '') {
     const itemLists = [state.skills, state.jobs]
-    filteredItemLists = search(['desc', 'id'], itemLists, state.searchText)
+    const filteredItemLists = search(
+      ['desc', 'id'],
+      itemLists,
+      state.searchText
+    )
     dispatch('searchSuccess', filteredItemLists)
   }
 }

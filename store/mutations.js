@@ -5,6 +5,7 @@ export default {
     state.isLoading = true
   },
   [types.LOAD_DATA_SUCCESS](state, data) {
+    state.headerName = data.header.name
     state.skills = data.skills
     state.jobs = data.jobs
     state.isLoading = false

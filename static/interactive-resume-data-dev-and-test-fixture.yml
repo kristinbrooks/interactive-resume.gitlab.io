@@ -1,4 +1,6 @@
 ---
+header:
+  name: Napoleon Dynamite
 skills:
   - id: nunchuck
     desc: Nunchuck skillz

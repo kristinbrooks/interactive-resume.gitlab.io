@@ -4,7 +4,7 @@
       <h1>{{ error }}</h1>
     </div>
     <div>
-      <h1>Interactive Resume</h1>
+      <Header />
       <FuzzySearchBox />
       <h2>Skills</h2>
       <ItemList :items="displayedSkills" />
@@ -18,12 +18,14 @@
 <script>
 import { mapActions, mapGetters, mapState } from 'vuex'
 import FuzzySearchBox from '../components/FuzzySearchBox'
+import Header from '../components/Header'
 import ItemList from '../components/ItemList'
 import store from '../store'
 
 export default {
   store,
   components: {
+    Header,
     ItemList,
     FuzzySearchBox,
   },
