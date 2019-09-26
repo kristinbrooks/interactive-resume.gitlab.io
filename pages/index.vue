@@ -1,5 +1,5 @@
 <template>
-  <b-container fluid>
+  <b-container fluid class="top-container">
     <div v-if="error !== ''" class="error">
       <h1>{{ error }}</h1>
     </div>
@@ -39,6 +39,10 @@ export default {
 </script>
 
 <style>
+.top-container {
+  padding-left: 0;
+}
+
 .error {
   background-color: darkred;
   color: white;

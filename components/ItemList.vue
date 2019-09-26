@@ -33,6 +33,7 @@ export default {
 
 <style>
 .list-name {
+  padding-left: 5px;
   border-bottom: 1px solid;
   background-color: #cccccc;
 }

@@ -1,6 +1,7 @@
 <template>
   <div class="header-section">
     <h1>{{ headerName }}</h1>
+    <h3>{{ headerContact }}</h3>
   </div>
 </template>
 
@@ -11,6 +12,7 @@ export default {
   computed: {
     ...mapState({
       headerName: 'headerName',
+      headerContact: 'headerContact',
     }),
   },
 }
@@ -20,6 +22,7 @@ export default {
 .header-section {
   background-color: #a7a7a7;
   border-bottom: 2px solid;
+  text-align: center;
 }
 
 h1,

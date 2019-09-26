@@ -7,6 +7,7 @@ export default {
   },
   [types.LOAD_DATA_SUCCESS](state, data) {
     state.headerName = data.header.name
+    state.headerContact = data.header.contact
 
     const itemListKeys = R.reject((k) => k === 'header')(R.keysIn(data))
     state.itemListKeys = itemListKeys
