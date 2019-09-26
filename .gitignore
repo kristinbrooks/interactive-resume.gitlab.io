@@ -78,7 +78,6 @@ dist
 .serverless
 
 # IDE / Editor
-.idea
 .editorconfig
 
 # Service worker
@@ -98,7 +97,7 @@ sw.*
 .idea/dataSources.xml
 .idea/httpRequests
 # .idea/inspectionProfiles: maybe we will remove this later, for now be conservative and ignore to avoid flapping
-.idea/inspectionProfiles
+#.idea/inspectionProfiles
 .idea/runConfigurations
 .idea/scopes
 .idea/workspace.xml
