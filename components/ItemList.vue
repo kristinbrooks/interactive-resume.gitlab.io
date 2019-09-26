@@ -1,6 +1,6 @@
 <template>
   <div>
-    <h2>{{ listName }}</h2>
+    <h2 class="list-name">{{ listName }}</h2>
     <div class="item-list">
       <item-line-item
         v-for="item in itemList"
@@ -30,3 +30,10 @@ export default {
   },
 }
 </script>
+
+<style>
+.list-name {
+  border-bottom: 1px solid;
+  background-color: #cccccc;
+}
+</style>
