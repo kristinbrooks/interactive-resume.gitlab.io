@@ -14,10 +14,13 @@ const yamlData = readFileSync(
 describe('index', () => {
   test('happy path', async () => {
     mockAxios.onGet().reply(200, yamlData)
-
-    // display everything by default
     const wrapper = mount(index, {})
     await flushPromises()
+
+    // test header rendering
+    expect(wrapper.text()).toMatch('Napoleon')
+
+    // display everything by default
     expect(wrapper.text()).toMatch('Nunchuck')
 
     // test search filtering

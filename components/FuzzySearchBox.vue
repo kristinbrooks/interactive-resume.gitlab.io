@@ -1,19 +1,23 @@
 <template>
   <div>
     <label for="searchText" />
-    <input
+    <b-form-input
       id="searchText"
       placeholder="search..."
       :value="searchText"
-      @input="skillsSearch"
+      @input.native="skillsSearch"
     />
   </div>
 </template>
 
 <script>
 import { mapActions, mapState } from 'vuex'
+import { BFormInput } from 'bootstrap-vue'
 
 export default {
+  components: {
+    BFormInput,
+  },
   computed: {
     ...mapState({
       searchText: (state) => {

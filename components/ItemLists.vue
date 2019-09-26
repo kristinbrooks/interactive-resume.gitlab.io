@@ -1,11 +1,11 @@
 <template>
   <div>
-    <ItemList
+    <item-list
       v-for="(itemList, listName) in displayedItemLists"
       :key="listName"
       :item-list="itemList"
       :list-name="listName"
-    ></ItemList>
+    ></item-list>
   </div>
 </template>
 

@@ -2,11 +2,11 @@
   <div>
     <h2>{{ listName }}</h2>
     <ul class="item-list">
-      <ItemLineItem
+      <item-line-item
         v-for="item in itemList"
         :key="item.id"
         :item="item"
-      ></ItemLineItem>
+      ></item-line-item>
     </ul>
   </div>
 </template>

@@ -4,9 +4,9 @@
       <h1>{{ error }}</h1>
     </div>
     <div>
-      <Header />
-      <FuzzySearchBox />
-      <ItemLists />
+      <header-section />
+      <fuzzy-search-box />
+      <item-lists />
     </div>
   </div>
 </template>
@@ -15,14 +15,14 @@
 <script>
 import { mapActions, mapState } from 'vuex'
 import FuzzySearchBox from '../components/FuzzySearchBox'
-import Header from '../components/Header'
+import HeaderSection from '../components/HeaderSection'
 import ItemLists from '../components/ItemLists'
 import store from '../store'
 
 export default {
   store,
   components: {
-    Header,
+    HeaderSection,
     ItemLists,
     FuzzySearchBox,
   },
