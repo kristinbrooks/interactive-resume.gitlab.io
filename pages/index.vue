@@ -1,30 +1,30 @@
 <template>
-  <div class="container">
+  <b-container fluid>
     <div v-if="error !== ''" class="error">
       <h1>{{ error }}</h1>
     </div>
     <div>
+      <sticky-nav />
       <header-section />
-      <fuzzy-search-box />
       <item-lists />
     </div>
-  </div>
+  </b-container>
 </template>
 
 <!--suppress JSUnusedGlobalSymbols -->
 <script>
 import { mapActions, mapState } from 'vuex'
-import FuzzySearchBox from '../components/FuzzySearchBox'
 import HeaderSection from '../components/HeaderSection'
 import ItemLists from '../components/ItemLists'
 import store from '../store'
+import StickyNav from '../components/StickyNav'
 
 export default {
   store,
   components: {
+    StickyNav,
     HeaderSection,
     ItemLists,
-    FuzzySearchBox,
   },
   computed: {
     ...mapState(['error', 'isLoading', 'itemLists']),
@@ -42,12 +42,5 @@ export default {
 .error {
   background-color: darkred;
   color: white;
-}
-
-.container {
-  margin: 10px;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
 }
 </style>

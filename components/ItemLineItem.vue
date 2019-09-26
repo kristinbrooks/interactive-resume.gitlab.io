@@ -1,8 +1,8 @@
 <template>
-  <li>
-    <span class="item-id">{{ item.id }}</span>
-    : {{ item.desc }}
-  </li>
+  <b-row>
+    <b-col class="item-id" cols="2">{{ item.id }}</b-col>
+    <b-col>{{ item.desc }}</b-col>
+  </b-row>
 </template>
 
 <script>
