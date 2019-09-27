@@ -25,7 +25,7 @@ export default {
     ItemLists,
   },
   computed: {
-    ...mapState(['error', 'isLoading', 'itemLists']),
+    ...mapState(['error', 'isLoading']),
   },
   created() {
     this.fetchData({})

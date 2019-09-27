@@ -3,19 +3,21 @@
     <h2
       class="bg-secondary text-white border-top border-bottom border-dark px-1"
     >
-      {{ listName }}
+      {{ list.name }}
     </h2>
     <div class="pb-3">
       <item-line-item
-        v-for="item in itemList"
-        :key="item.id"
-        :item="item"
+        v-for="itemId in itemIds"
+        :key="itemId"
+        :item-id="itemId"
       ></item-line-item>
     </div>
   </div>
 </template>
 
 <script>
+import { mapState } from 'vuex'
+import * as R from 'ramda'
 import ItemLineItem from './ItemLineItem'
 
 export default {
@@ -23,13 +25,25 @@ export default {
     ItemLineItem,
   },
   props: {
-    itemList: {
-      type: Array,
+    listId: {
+      type: Number,
       required: true,
     },
-    listName: {
-      type: String,
-      required: true,
+  },
+  computed: {
+    ...mapState(['lists', 'items', 'filteredItemIds', 'searchText']),
+    list(state) {
+      return state.lists.byId[this.listId]
+    },
+    itemIds(state) {
+      if (state.searchText === '') {
+        return this.list.itemIds
+      } else {
+        return R.filter(
+          (id) => R.includes(id, state.filteredItemIds),
+          this.list.itemIds
+        )
+      }
     },
   },
 }

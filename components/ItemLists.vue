@@ -1,16 +1,16 @@
+<!--suppress ES6ModulesDependencies -->
 <template>
   <div>
     <item-list
-      v-for="(itemList, listName) in displayedItemLists"
-      :key="listName"
-      :item-list="itemList"
-      :list-name="listName"
+      v-for="listId in lists.allIds"
+      :key="listId"
+      :list-id="listId"
     ></item-list>
   </div>
 </template>
 
 <script>
-import { mapGetters } from 'vuex'
+import { mapState } from 'vuex'
 import ItemList from './ItemList'
 
 export default {
@@ -18,7 +18,7 @@ export default {
     ItemList,
   },
   computed: {
-    ...mapGetters(['displayedItemLists']),
+    ...mapState(['lists']),
   },
 }
 </script>

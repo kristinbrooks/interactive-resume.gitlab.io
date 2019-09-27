@@ -1,4 +1,45 @@
-# STORE
+# Notes on store structure
+
+```javascript
+const store = {
+  lists: {
+    byId: {
+      1: {
+        name: 'Skills',
+        itemIds: [1],
+      },
+      2: {
+        name: 'Jobs',
+        itemIds: [2],
+      },
+    },
+    allIds: [1,2]
+  },
+  items: {
+    byId: {
+      1: {
+        id: 1, // denormalize id into item for more efficient searching
+        name: 'skill 1',
+        markdownDesc: 'Skill **One**',
+        htmlDesc: 'Skill <strong>One</strong>',
+        searchableDesc: 'Skill One',
+      },
+      2: {
+        id: 2, // denormalize id into item for more efficient searching
+        name: 'job 2',
+        rawDesc: 'Job **One**',
+        markedDesc: 'Job <strong>One</strong>',
+        searchableDesc: 'Job One',
+      },
+    },
+    allIds: [1,2]
+  },
+  filteredItemIds: [2],
+}
+console.log(store)
+```
+
+# Vue Generated App Boilerplate
 
 **This directory is not required, you can delete it if you don't want to use it.**
 

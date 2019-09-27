@@ -1,0 +1,1 @@
+export default () => ({ byId: {}, allIds: [] })

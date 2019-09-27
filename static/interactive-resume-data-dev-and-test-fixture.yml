@@ -3,16 +3,16 @@ header:
   name: Napoleon Dynamite
   contact: 19082 Rural Road, Preston, Idaho - 1-555-123-4567 - wolverinehunter@hotmail.com
 skills:
-  - id: nunchuck
+  - name: nunchuck
     desc: Nunchuck skillz
-  - id: bow hunting
+  - name: bow hunting
     desc: Bow hunting skills
-  - id: computer hacking
+  - name: computer hacking
     desc: Computer hacking skills
 jobs:
-  - id: wolverine hunter
+  - name: wolverine hunter
     desc: Hunted wolverines with my uncle in Alaska.
-  - id: chicken farm
+  - name: chicken farm
     desc: Worked for Future Farmers of America on a chicken farm putting chickens in cages
-  - id: secret service captain
+  - name: secret service captain
     desc: Secret Service Captain for Pedro Sanchez' presidential campaign.

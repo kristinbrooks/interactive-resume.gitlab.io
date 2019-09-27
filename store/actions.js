@@ -34,19 +34,11 @@ export const searchSuccess = ({ commit }, data) =>
 
 export const searchItemLists = ({ state, dispatch, _ }) => {
   if (state.searchText !== '') {
-    const itemArrays = R.map((itemListKey) => state.itemLists[itemListKey])(
-      state.itemListKeys
-    )
-    const filteredItemArrays = search(
-      ['desc', 'id'],
-      itemArrays,
+    const filteredItemIds = search(
+      ['name', 'desc'],
+      R.map((itemId) => state.items.byId[itemId])(state.items.allIds),
       state.searchText
     )
-    const filteredItemLists = {}
-    const forEachIndexed = R.addIndex(R.forEach)
-    forEachIndexed((itemListKey, idx) => {
-      filteredItemLists[itemListKey] = filteredItemArrays[idx]
-    })(state.itemListKeys)
-    dispatch('searchSuccess', filteredItemLists)
+    dispatch('searchSuccess', filteredItemIds)
   }
 }
