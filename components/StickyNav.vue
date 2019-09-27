@@ -1,5 +1,5 @@
 <template>
-  <b-navbar sticky class="nav-section">
+  <b-navbar sticky class="bg-dark">
     <b-navbar-nav>
       <fuzzy-search-box />
     </b-navbar-nav>
@@ -15,9 +15,3 @@ export default {
   },
 }
 </script>
-
-<style>
-.nav-section {
-  background-color: #707070;
-}
-</style>

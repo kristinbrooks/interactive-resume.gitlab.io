@@ -1,6 +1,8 @@
 <template>
   <div>
-    <h2 class="list-name border-top border-bottom border-dark px-1">
+    <h2
+      class="bg-secondary text-white border-top border-bottom border-dark px-1"
+    >
       {{ listName }}
     </h2>
     <div class="pb-3">
@@ -32,9 +34,3 @@ export default {
   },
 }
 </script>
-
-<style>
-.list-name {
-  background-color: #cccccc;
-}
-</style>
