@@ -1,7 +1,7 @@
 {
-  "name": "vue-sandbox",
+  "name": "interactive-resume",
   "version": "1.0.0",
-  "description": "vue js sandbox",
+  "description": "interactive resume",
   "author": "Chad Woolley",
   "private": true,
   "scripts": {

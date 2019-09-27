@@ -5,6 +5,9 @@ export default {
    */
   head: {
     title: process.env.npm_package_name || '',
+    bodyAttrs: {
+      class: 'container-fluid',
+    },
     meta: [
       { charset: 'utf-8' },
       {

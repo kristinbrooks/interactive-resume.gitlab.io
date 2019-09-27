@@ -18,12 +18,13 @@ export default {
 
 <style>
 .item-row {
+  padding-left: 5px;
+  padding-right: 5px;
   padding-bottom: 3px;
   line-height: 1.4em;
 }
 
 .item-id {
-  margin-left: 5px;
   font-weight: bold;
 }
 </style>

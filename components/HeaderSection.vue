@@ -24,11 +24,4 @@ export default {
   border-bottom: 2px solid;
   text-align: center;
 }
-
-h1,
-h2,
-h3 {
-  margin: 0;
-  padding: 0;
-}
 </style>
