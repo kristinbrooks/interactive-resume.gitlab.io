@@ -1,8 +1,8 @@
 <template>
   <div>
-    <div v-if="error !== ''" class="error">
-      <h1>{{ error }}</h1>
-    </div>
+    <b-alert v-if="error !== ''" show variant="danger">
+      {{ error }}
+    </b-alert>
     <sticky-nav />
     <header-section />
     <item-lists />
@@ -35,10 +35,3 @@ export default {
   },
 }
 </script>
-
-<style>
-.error {
-  background-color: darkred;
-  color: white;
-}
-</style>
