@@ -3,11 +3,9 @@
     <div v-if="error !== ''" class="error">
       <h1>{{ error }}</h1>
     </div>
-    <div>
-      <sticky-nav />
-      <header-section />
-      <item-lists />
-    </div>
+    <sticky-nav />
+    <header-section />
+    <item-lists />
   </div>
 </template>
 

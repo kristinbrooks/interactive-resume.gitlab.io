@@ -1,0 +1,8 @@
+/* prevent horizontal scrolling.  See https://stackoverflow.com/a/35078427/25192 */
+body {
+  overflow-x: hidden !important;
+}
+.container {
+  max-width: 100% !important;
+  overflow-x: hidden !important;
+}

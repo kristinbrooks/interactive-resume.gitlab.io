@@ -1,5 +1,5 @@
 <template>
-  <div class="header-section">
+  <div class="header-section text-center">
     <h1>{{ headerName }}</h1>
     <h3>{{ headerContact }}</h3>
   </div>
@@ -22,6 +22,5 @@ export default {
 .header-section {
   background-color: #a7a7a7;
   border-bottom: 2px solid;
-  text-align: center;
 }
 </style>

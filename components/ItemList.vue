@@ -1,7 +1,9 @@
 <template>
   <div>
-    <h2 class="list-name">{{ listName }}</h2>
-    <div class="item-list">
+    <h2 class="list-name border-top border-bottom border-dark px-1">
+      {{ listName }}
+    </h2>
+    <div class="pb-3">
       <item-line-item
         v-for="item in itemList"
         :key="item.id"
@@ -33,8 +35,6 @@ export default {
 
 <style>
 .list-name {
-  padding-left: 5px;
-  border-bottom: 1px solid;
   background-color: #cccccc;
 }
 </style>
