@@ -35,7 +35,7 @@ export const searchSuccess = ({ commit }, data) =>
 export const searchItemLists = ({ state, dispatch, _ }) => {
   if (state.searchText !== '') {
     const filteredItemIds = search(
-      ['name', 'desc'],
+      ['name', 'searchableDesc'],
       R.map((itemId) => state.items.byId[itemId])(state.items.allIds),
       state.searchText
     )

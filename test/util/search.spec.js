@@ -5,11 +5,11 @@ describe('search', () => {
   let items
 
   beforeEach(() => {
-    keys = ['name', 'desc']
+    keys = ['key1', 'key2']
     items = [
-      { id: 1, name: 'aa', desc: 'one cc' },
-      { id: 2, name: 'ab', desc: 'two' },
-      { id: 3, name: 'cc', desc: 'three' },
+      { id: 1, key1: 'aa', key2: 'one cc' },
+      { id: 2, key1: 'ab', key2: 'two' },
+      { id: 3, key1: 'cc', key2: 'three' },
     ]
   })
 
@@ -23,7 +23,7 @@ describe('search', () => {
     expect(result).toEqual([1, 2])
   })
 
-  test('id and desc match works', () => {
+  test('multiple key match works', () => {
     const result = search(keys, items, 'cc')
     expect(result).toEqual([1, 3])
   })
