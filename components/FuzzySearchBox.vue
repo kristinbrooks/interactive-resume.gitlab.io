@@ -8,6 +8,13 @@
         :value="searchText"
         @input.native="skillsSearch"
       />
+      <div
+        v-if="isLoading"
+        class="spinner-border text-light mx-1"
+        role="status"
+      >
+        <span class="sr-only">Searching...</span>
+      </div>
     </b-nav-form>
   </div>
 </template>
@@ -17,11 +24,7 @@ import { mapActions, mapState } from 'vuex'
 
 export default {
   computed: {
-    ...mapState({
-      searchText: (state) => {
-        return state.searchText
-      },
-    }),
+    ...mapState(['searchText', 'isLoading']),
   },
   methods: {
     ...mapActions(['updateSearchText', 'searchItemLists']),
