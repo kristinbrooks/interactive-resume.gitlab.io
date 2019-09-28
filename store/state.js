@@ -9,5 +9,5 @@ export default () => ({
   searchText: '',
   filteredItemIds: [],
   error: '',
-  isLoading: false,
+  isLoading: true,
 })

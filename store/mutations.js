@@ -16,9 +16,23 @@ export default {
   },
   [types.UPDATE_SEARCH_TEXT](state, data) {
     state.searchText = data
+    console.log('IN UPDATE_SEARCH_TEXT MUTATION')
+    console.log(state.isLoading)
+    state.isLoading = true
+    console.log(state.isLoading)
+  },
+  [types.SEARCH_START](state) {
+    console.log('IN SEARCH_START MUTATION')
+    console.log(state.isLoading)
+    state.isLoading = true
+    console.log(state.isLoading)
   },
   [types.SEARCH_SUCCESS](state, data) {
     state.filteredItemIds = data
+    console.log('IN SEARCH_SUCCESS MUTATION')
+    console.log(state.isLoading)
+    state.isLoading = false
+    console.log(state.isLoading)
   },
 }
 

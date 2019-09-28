@@ -8,6 +8,13 @@
         :value="searchText"
         @input.native="skillsSearch"
       />
+      <div
+        v-if="isLoading"
+        class="spinner-border text-light mx-1"
+        role="status"
+      >
+        <span class="sr-only">Searching...</span>
+      </div>
     </b-nav-form>
   </div>
 </template>
@@ -21,13 +28,18 @@ export default {
       searchText: (state) => {
         return state.searchText
       },
+      isLoading: (state) => {
+        console.log('IN FUZZYSEARCHBOX COMPONENT isLoading, state.isLoading=')
+        console.log(state.isLoading)
+        return state.isLoading
+      },
     }),
   },
   methods: {
-    ...mapActions(['updateSearchText', 'searchItemLists']),
+    ...mapActions(['updateSearchText', 'performSearch']),
     skillsSearch(e) {
       this.updateSearchText(e.target.value)
-      this.searchItemLists(this.searchText)
+      this.performSearch(this.searchText)
     },
   },
 }
