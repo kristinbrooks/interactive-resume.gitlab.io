@@ -1,14 +1,16 @@
 <template>
-  <b-row>
+  <div class="layout">
     <nuxt />
-  </b-row>
+  </div>
 </template>
 
 <style>
-h1,
-h2,
-h3 {
-  margin: 0;
-  padding: 0;
+/*
+TODO: is it possible to get this effect with just bootstrap styles?
+b-row doesn't layout right when there's no content (search for something nonexistent)
+*/
+.layout {
+  margin-left: -15px;
+  margin-right: -15px;
 }
 </style>
