@@ -45,12 +45,14 @@ function loadDataSuccess(state, data) {
     // iterate over the items in this list
     R.forEach((item) => {
       itemId = itemId + 1
+      const htmlDesc = marked(item.desc)
+      const searchableDesc = stripHtml(htmlDesc)
       items.byId[itemId] = {
         id: itemId, // denormalize id into item for more efficient searching
         name: item.name,
         markdownDesc: item.desc, // raw unformatted markdown
-        htmlDesc: marked(item.desc), // TODO: run through marked
-        searchableDesc: item.desc, // TODO: remove html tags
+        htmlDesc, // formatted markdown
+        searchableDesc, // stripped of any markdown or html tags
       }
       itemIdsForThisList.push(itemId)
       items.allIds.push(itemId)
@@ -69,4 +71,10 @@ function loadDataSuccess(state, data) {
   state.items = items
   state.lists = lists
   state.isLoading = false
+}
+
+function stripHtml(html) {
+  const element = document.createElement('div')
+  element.innerHTML = html
+  return element.textContent || ''
 }

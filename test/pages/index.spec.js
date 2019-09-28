@@ -40,6 +40,10 @@ describe('index', () => {
     expect(wrapper.text()).toMatch('Bow hunting')
     expect(wrapper.text()).not.toMatch('Nunchuck')
 
+    // test that searching excludes markdown and html tags
+    searchTextInput.setValue('skillz')
+    expect(wrapper.html()).toMatch('sk<strong>illz</strong>')
+
     // test display everything again if filter is cleared
     searchTextInput.setValue('')
     expect(wrapper.text()).toMatch('Nunchuck')
