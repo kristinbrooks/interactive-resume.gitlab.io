@@ -1,4 +1,5 @@
 import * as R from 'ramda'
+import marked from 'marked'
 import * as types from './mutation_types'
 import defaultNormalizedStructure from './defaultNormalizedStateStructure'
 
@@ -48,7 +49,7 @@ function loadDataSuccess(state, data) {
         id: itemId, // denormalize id into item for more efficient searching
         name: item.name,
         markdownDesc: item.desc, // raw unformatted markdown
-        htmlDesc: item.desc, // TODO: run through marked
+        htmlDesc: marked(item.desc), // TODO: run through marked
         searchableDesc: item.desc, // TODO: remove html tags
       }
       itemIdsForThisList.push(itemId)

@@ -17,6 +17,14 @@ module.exports = {
   plugins: [
     'prettier',
   ],
+  overrides: [
+    {
+      files: ['**/ItemLineItem.vue'],
+      rules: {
+        "vue/no-v-html": "off",
+      }
+    }
+  ],
   // add your custom rules here
   rules: {},
 }

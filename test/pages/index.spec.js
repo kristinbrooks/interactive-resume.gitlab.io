@@ -29,6 +29,11 @@ describe('index', () => {
     // display everything by default
     expect(wrapper.text()).toMatch('Nunchuck')
 
+    // test markdown
+    expect(wrapper.html()).toMatch(
+      '<strong>Nunchuck</strong> sk<strong>illz</strong>'
+    )
+
     // test search filtering
     const searchTextInput = wrapper.find('#searchText')
     searchTextInput.setValue('bow')
