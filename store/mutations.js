@@ -76,5 +76,5 @@ function loadDataSuccess(state, data) {
 function stripHtml(html) {
   const element = document.createElement('div')
   element.innerHTML = html
-  return element.textContent || ''
+  return element.textContent
 }
