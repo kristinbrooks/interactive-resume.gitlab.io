@@ -39,6 +39,18 @@ const store = {
 console.log(store)
 ```
 
+# Notes onAction Naming
+
+## For Multi-Step Flows
+* For multi-step-flows, actions, mutations and mutation types are named with
+  one or more of the following: `*_START`, `*_SUCCESS`, `*_FAILURE`
+* Action functions to group actions/mutations are named: `*Flow`
+* For example, see `LOAD_DATA_*` and `loadDataFlow`
+
+## For Single Step Flows
+
+* No suffix (e.g `_START`) is needed.
+
 # Vue Generated App Boilerplate
 
 **This directory is not required, you can delete it if you don't want to use it.**

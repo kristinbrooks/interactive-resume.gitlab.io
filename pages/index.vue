@@ -28,10 +28,10 @@ export default {
     ...mapState(['error', 'isLoading']),
   },
   created() {
-    this.fetchData({})
+    this.loadDataFlow({})
   },
   methods: {
-    ...mapActions(['fetchData']),
+    ...mapActions(['loadDataFlow']),
   },
 }
 </script>

@@ -4,7 +4,7 @@ import * as types from './mutation_types'
 import defaultNormalizedStructure from './defaultNormalizedStateStructure'
 
 export default {
-  [types.LOAD_DATA](state) {
+  [types.LOAD_DATA_START](state) {
     state.isLoading = true
   },
   [types.LOAD_DATA_SUCCESS](state, data) {
@@ -17,7 +17,7 @@ export default {
   [types.UPDATE_SEARCH_TEXT](state, data) {
     state.searchText = data
   },
-  [types.SEARCH_SUCCESS](state, data) {
+  [types.FILTER_ITEMS_SUCCESS](state, data) {
     state.filteredItemIds = data
   },
 }

@@ -27,10 +27,10 @@ export default {
     ...mapState(['searchText', 'isLoading']),
   },
   methods: {
-    ...mapActions(['updateSearchText', 'searchItemLists']),
+    ...mapActions(['updateSearchText', 'filterItemsFlow']),
     skillsSearch(e) {
       this.updateSearchText(e.target.value)
-      this.searchItemLists(this.searchText)
+      this.filterItemsFlow(this.searchText)
     },
   },
 }
