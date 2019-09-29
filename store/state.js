@@ -1,9 +1,10 @@
 import defaultNormalizedStructure from './defaultNormalizedStateStructure'
 
 export default () => ({
+  aboutTitle: '',
+  htmlAboutContent: '',
   headerName: '',
   headerContact: '',
-  // new structure below
   lists: defaultNormalizedStructure(),
   items: defaultNormalizedStructure(),
   searchText: '',

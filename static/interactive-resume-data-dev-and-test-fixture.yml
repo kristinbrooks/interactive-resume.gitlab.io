@@ -1,4 +1,7 @@
 ---
+about:
+  title: About My Resume
+  content: This is probably the best resume I've ever done. It took me three hours to finish the markdown in the "*about*" section.
 header:
   name: Napoleon Dynamite
   contact: 19082 Rural Road, Preston, Idaho - 1-555-123-4567 - wolverinehunter@hotmail.com

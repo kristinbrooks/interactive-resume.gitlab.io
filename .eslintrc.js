@@ -19,11 +19,14 @@ module.exports = {
   ],
   overrides: [
     {
-      files: ['**/ItemLineItem.vue'],
+      files: [
+        '**/AboutModal.vue',
+        '**/ItemLineItem.vue',
+      ],
       rules: {
-        "vue/no-v-html": "off",
-      }
-    }
+        'vue/no-v-html': 'off',
+      },
+    },
   ],
   // add your custom rules here
   rules: {},

@@ -23,14 +23,21 @@ export default {
 }
 
 function loadDataSuccess(state, data) {
+  // PROCESS NON-LIST DATA
+  state.aboutTitle = data.about.title
+  state.htmlAboutContent = marked(data.about.content)
+  console.log(data.about.content)
+  console.log(state.htmlAboutContent)
+
   state.headerName = data.header.name
   state.headerContact = data.header.contact
 
+  // PROCESS LISTS DATA
   // https://github.com/ramda/ramda/issues/2091
   const forEachObjIndexed = R.addIndex(R.forEachObjIndexed)
 
   // exclude non-list entries in data
-  const onlyListData = R.pickBy((_, k) => k !== 'header')(data)
+  const onlyListData = R.pickBy((_, k) => k !== 'about' && k !== 'header', data)
 
   // declare temp objects to build up state
   const lists = defaultNormalizedStructure()
