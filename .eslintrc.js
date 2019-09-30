@@ -21,7 +21,7 @@ module.exports = {
     {
       files: [
         '**/AboutModal.vue',
-        '**/ItemLineItem.vue',
+        '**/ItemListLineItem.vue',
       ],
       rules: {
         'vue/no-v-html': 'off',

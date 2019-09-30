@@ -18,7 +18,7 @@
 <script>
 import { mapState } from 'vuex'
 import * as R from 'ramda'
-import ItemLineItem from './ItemLineItem'
+import ItemLineItem from './ItemListLineItem'
 
 export default {
   components: {
