@@ -7,7 +7,8 @@ about:
     * (#BreakingTheFourthWall: Firefox has garbage-collection-related performance issues with this
       resume, especially when searching.  This is possibly related to
       [this bug](https://bugzilla.mozilla.org/show_bug.cgi?id=1103593).
-      Chrome and Safari seem OK.)
+      Chrome and Safari seem OK.
+      [Debouncing](https://gitlab.com/interactive-resume/interactive-resume.gitlab.io/issues/35) would help.)
 header:
   name: Napoleon Dynamite
   contact: 19082 Rural Road, Preston, Idaho - 1-555-123-4567 - wolverinehunter@hotmail.com
