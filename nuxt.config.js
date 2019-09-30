@@ -41,6 +41,19 @@ export default {
     // Doc: https://github.com/nuxt-community/eslint-module
     '@nuxtjs/eslint-module',
   ],
+  eslint: {
+    // Duplicated from .eslintrc.js, because nuxt eslint-module doesn't pick
+    // up the overrides from there, for some reason.  See
+    // https://github.com/nuxt-community/eslint-module
+    overrides: [
+      {
+        files: ['**/AboutModal.vue', '**/ItemListLineItem.vue'],
+        rules: {
+          'vue/no-v-html': 'off',
+        },
+      },
+    ],
+  },
   /*
    ** Nuxt.js modules
    */
