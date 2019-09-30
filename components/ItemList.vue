@@ -1,10 +1,6 @@
 <template>
   <div>
-    <h2
-      class="bg-secondary text-white border-top border-bottom border-dark px-1"
-    >
-      {{ list.name }}
-    </h2>
+    <item-list-header :list="list" />
     <div class="pb-3">
       <item-line-item
         v-for="itemId in itemIds"
@@ -19,9 +15,11 @@
 import { mapState } from 'vuex'
 import * as R from 'ramda'
 import ItemLineItem from './ItemListLineItem'
+import ItemListHeader from './ItemListHeader'
 
 export default {
   components: {
+    ItemListHeader,
     ItemLineItem,
   },
   props: {

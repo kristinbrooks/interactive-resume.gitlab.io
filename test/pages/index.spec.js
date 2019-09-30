@@ -26,6 +26,9 @@ describe('index', () => {
     // test header rendering
     expect(wrapper.text()).toMatch('Napoleon')
 
+    // test list name
+    expect(wrapper.text()).toMatch('jobs')
+
     // test item name
     expect(wrapper.text()).toMatch("friggin' crossbow")
 
