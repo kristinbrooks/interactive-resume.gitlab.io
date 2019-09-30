@@ -26,8 +26,6 @@ function loadDataSuccess(state, data) {
   // PROCESS NON-LIST DATA
   state.aboutTitle = data.about.title
   state.htmlAboutContent = marked(data.about.content)
-  console.log(data.about.content)
-  console.log(state.htmlAboutContent)
 
   state.headerName = data.header.name
   state.headerContact = data.header.contact
@@ -52,11 +50,19 @@ function loadDataSuccess(state, data) {
     // iterate over the items in this list
     R.forEach((item) => {
       itemId = itemId + 1
+      const [startMillis, start, endMillis, end] = parseDates(
+        item.start,
+        item.end
+      )
       const htmlDesc = marked(item.desc)
       const searchableDesc = stripHtml(htmlDesc)
       items.byId[itemId] = {
         id: itemId, // denormalize id into item for more efficient searching
         name: item.name,
+        start,
+        startMillis,
+        end,
+        endMillis,
         markdownDesc: item.desc, // raw unformatted markdown
         htmlDesc, // formatted markdown
         searchableDesc, // stripped of any markdown or html tags
@@ -78,6 +84,31 @@ function loadDataSuccess(state, data) {
   state.items = items
   state.lists = lists
   state.isLoading = false
+}
+
+function parseDates(startDate, endDate) {
+  if (!startDate && !endDate) {
+    return [0, '', 0, 'current']
+  }
+  const [startMillis, start] = parseDate(startDate, 'start')
+  const [endMillis, end] = parseDate(endDate, 'end')
+  return [startMillis, start, endMillis, end]
+}
+
+function parseDate(dateFromData, type) {
+  // NOTE: "marked" markdown parser automatically parses dates, so we get a Date object
+  //       This is parsed in UTC, which means that bare dates such as `2001-01-01`
+  if (!dateFromData) {
+    const formatted = type === 'start' ? 'until' : 'current'
+    return [0, formatted]
+  }
+  const date = R.clone(dateFromData) // keep this function pure; don't modify args
+  const millis = date.getTime()
+  let formatted = `${date.getMonth() + 1}.${date.getFullYear()}`
+  if (type === 'start') {
+    formatted = `${formatted}&nbsp;-`
+  }
+  return [millis, formatted]
 }
 
 function stripHtml(html) {

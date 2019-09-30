@@ -26,8 +26,18 @@ describe('index', () => {
     // test header rendering
     expect(wrapper.text()).toMatch('Napoleon')
 
-    // display everything by default
-    expect(wrapper.text()).toMatch('Nunchuck')
+    // test item name
+    expect(wrapper.text()).toMatch("friggin' crossbow")
+
+    // test item description
+    expect(wrapper.text()).toMatch('hunting skills')
+
+    // test date formatting
+    expect(wrapper.html()).toMatch('7.2001&nbsp;-') // nonbreaking space
+    expect(wrapper.text()).toMatch(/7.2001\s-\s8.2001/) // start and end
+    expect(wrapper.text()).toMatch(/12.2002\s-\scurrent/) // start, no end
+    expect(wrapper.text()).toMatch(/until\s11.2004/) // end, no start
+    expect(wrapper.text()).toMatch(/hunter\s+current\s+Hunted/) // no start or end
 
     // test markdown
     expect(wrapper.html()).toMatch(
