@@ -1,6 +1,15 @@
 <template>
   <div>
-    <item-list-header :list="list" />
+    <item-list-header :list="list">
+      <template v-slot:sort>
+        <b-form-select
+          v-model="sortBy"
+          class="d-inline"
+          cols="2"
+          :options="sortByOptions"
+        ></b-form-select>
+      </template>
+    </item-list-header>
     <div class="pb-3">
       <item-line-item
         v-for="itemId in itemIds"
@@ -27,6 +36,16 @@ export default {
       type: Number,
       required: true,
     },
+  },
+  data() {
+    return {
+      sortBy: 'alphabetical',
+      sortByOptions: [
+        { value: 'alphabetical', text: 'Alphabetical' },
+        { value: 'start', text: 'Start Date' },
+        { value: 'end', text: 'End Date' },
+      ],
+    }
   },
   computed: {
     ...mapState(['lists', 'items', 'filteredItemIds', 'searchText']),
