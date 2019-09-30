@@ -5,7 +5,7 @@
       <div v-html="item.start" />
       <div>{{ item.end }}</div>
     </b-col>
-    <b-col v-html="item.htmlDesc" />
+    <b-col class="text-justify" v-html="item.htmlDesc" />
   </b-row>
 </template>
 
