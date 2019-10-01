@@ -4,10 +4,19 @@
       <span>
         {{ item.name }}
       </span>
-      <b-badge :id="`level-tooltip-target-${item.id}`" pill variant="secondary">
+      <b-badge
+        v-if="item.level"
+        :id="`level-tooltip-target-${item.id}`"
+        pill
+        variant="secondary"
+      >
         {{ item.level }}
       </b-badge>
-      <b-tooltip :target="`level-tooltip-target-${item.id}`" triggers="hover">
+      <b-tooltip
+        v-if="item.level"
+        :target="`level-tooltip-target-${item.id}`"
+        triggers="hover"
+      >
         {{ levelText }}
       </b-tooltip>
     </b-col>
