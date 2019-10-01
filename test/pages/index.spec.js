@@ -80,27 +80,51 @@ describe('index', () => {
       // by default order
       expect(wrapper.text()).toMatch(/nunchuck.*bow.*computer/gms)
 
-      // alphabetically
-      skillsSortSelect.setValue('alphabetical')
+      // fall back to default order on invalid sort
+      skillsSortSelect.setValue('invalid')
+      expect(wrapper.text()).toMatch(/nunchuck.*bow.*computer/gms)
+
+      // alphabetically asc
+      skillsSortSelect.setValue('alphabetical_asc')
       expect(wrapper.text()).toMatch(/bow.*computer.*nunchuck/gms)
 
-      // start date
-      skillsSortSelect.setValue('start')
+      // alphabetically desc
+      skillsSortSelect.setValue('alphabetical_desc')
+      expect(wrapper.text()).toMatch(/nunchuck.*computer.*bow/gms)
+
+      // start date asc
+      skillsSortSelect.setValue('start_asc')
       expect(wrapper.text()).toMatch(
         /computer.*until.*12.2002.*bow.*1.2000.*nunchuck.*7.2001/gms
       )
 
-      // start date
-      skillsSortSelect.setValue('end')
+      // start date desc
+      skillsSortSelect.setValue('start_desc')
       expect(wrapper.text()).toMatch(
-        /bow.*current.*nunchuck.*8.2001.*computer.*12.2002/gms
+        /nunchuck.*7.2001.*bow.*1.2000.*computer.*until.*12.2002/gms
+      )
+
+      // end date asc
+      skillsSortSelect.setValue('end_asc')
+      expect(wrapper.text()).toMatch(
+        /nunchuck.*8.2001.*computer.*12.2002.*bow.*current/gms
+      )
+
+      // end date desc
+      skillsSortSelect.setValue('end_desc')
+      expect(wrapper.text()).toMatch(
+        /bow.*current.*computer.*12.2002.*nunchuck.*8.2001/gms
       )
 
       // fallback to name sort if dates are missing
-      jobsSortSelect.setValue('start')
+      jobsSortSelect.setValue('start_asc')
       expect(wrapper.text()).toMatch(/secret.*wolverine/gms)
-      jobsSortSelect.setValue('end')
+      jobsSortSelect.setValue('start_desc')
+      expect(wrapper.text()).toMatch(/wolverine.*secret/gms)
+      jobsSortSelect.setValue('end_asc')
       expect(wrapper.text()).toMatch(/secret.*wolverine/gms)
+      jobsSortSelect.setValue('end_desc')
+      expect(wrapper.text()).toMatch(/wolverine.*secret/gms)
     })
   })
 
