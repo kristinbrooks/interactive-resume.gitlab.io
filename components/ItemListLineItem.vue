@@ -35,6 +35,7 @@ export default {
       return state.items.byId[this.itemId]
     },
     levelText() {
+      // TODO: these should be constants and/or configurable via data
       let text
       switch (this.item.level) {
         case 'played':

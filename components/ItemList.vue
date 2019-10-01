@@ -59,17 +59,17 @@ export default {
       return state.lists.byId[this.listId]
     },
     itemIds(state) {
-      let itemIds
+      let filteredItemIds
       if (state.searchText === '') {
-        itemIds = this.list.itemIds
+        filteredItemIds = this.list.itemIds
       } else {
-        itemIds = R.filter(
+        filteredItemIds = R.filter(
           (id) => R.includes(id, state.filteredItemIds),
           this.list.itemIds
         )
       }
 
-      return sortedItemIds(this.sortBy, state.items, itemIds)
+      return sortedItemIds(this.sortBy, state.items, filteredItemIds)
     },
   },
 }
