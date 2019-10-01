@@ -1,8 +1,10 @@
 <template>
-  <b-navbar sticky class="bg-dark py-0">
+  <b-navbar sticky type="dark" variant="dark" class="py-0">
+    <fuzzy-search-box />
     <b-navbar-nav>
-      <fuzzy-search-box />
+      <b-nav-text class="pl-2">Select Skills:</b-nav-text>
     </b-navbar-nav>
+    <skill-level-checkboxes />
     <b-navbar-nav class="ml-auto">
       <about-modal />
     </b-navbar-nav>
@@ -12,9 +14,11 @@
 <script>
 import FuzzySearchBox from '../components/FuzzySearchBox'
 import AboutModal from './AboutModal'
+import SkillLevelCheckboxes from './SkillLevelCheckboxes'
 
 export default {
   components: {
+    SkillLevelCheckboxes,
     AboutModal,
     FuzzySearchBox,
   },

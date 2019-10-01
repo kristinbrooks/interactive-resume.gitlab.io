@@ -1,5 +1,5 @@
 <template>
-  <div>
+  <b-navbar-nav>
     <b-nav-form>
       <b-form-input
         id="search-text"
@@ -9,7 +9,7 @@
         @input.native="skillsSearch"
       />
     </b-nav-form>
-  </div>
+  </b-navbar-nav>
 </template>
 
 <script>
