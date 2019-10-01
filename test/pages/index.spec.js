@@ -18,6 +18,10 @@ const yamlData = readFileSync(
 )
 
 describe('index', () => {
+  beforeAll(() => {
+    process.env = Object.assign(process.env, { BOOTSTRAP_VUE_NO_WARN: 'true' })
+  })
+
   describe('happy path', () => {
     let wrapper
 
@@ -47,7 +51,7 @@ describe('index', () => {
       expect(wrapper.text()).toMatch(/7.2001\s-\s8.2001/) // start and end
       expect(wrapper.text()).toMatch(/1.2000\s-\scurrent/) // start, no end
       expect(wrapper.text()).toMatch(/until\s11.2004/) // end, no start
-      expect(wrapper.text()).toMatch(/hunter\s+current\s+Hunted/) // no start or end
+      expect(wrapper.text()).toMatch(/hunter\s+toolbox\s+current\s+Hunted/) // no start or end
     })
 
     test('markdown', () => {

@@ -14,20 +14,26 @@ header:
   contact: 19082 Rural Road, Preston, Idaho - 1-555-123-4567 - wolverinehunter@hotmail.com
 skills:
   - name: nunchuck
+    level: played
     start: 2001-07-02
     end: 2001-08-02
     desc: '**Nunchuck** sk**illz**'
   - name: bow hunting with a friggin' crossbow
+    level: once
     start: 2000-01-01 12:00:00
     desc: Bow hunting skills
   - name: computer hacking
+    level: often
     end: 2002-12-02
     desc: Computer hacking skills
 jobs:
   - name: wolverine hunter
+    level: toolbox
     desc: Hunted wolverines with my uncle in Alaska.
   - name: chicken farm
+    level: invalid level
     end: 2004-11-15 12:00:00
     desc: Worked for Future Farmers of America on a chicken farm putting chickens in cages
   - name: secret service captain
+    level: teach
     desc: Secret Service Captain for Pedro Sanchez' presidential campaign.

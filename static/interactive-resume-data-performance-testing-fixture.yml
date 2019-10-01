@@ -14,21 +14,27 @@ header:
   contact: 19082 Rural Road, Preston, Idaho - 1-555-123-4567 - wolverinehunter@hotmail.com
 list one:
   - name: nunchuck 1.1
+    level: played
     start: 2001-07-02
     end: 2001-08-02
     desc: "**Nunchuck** sk**illz**. I'm voting for **Pedro Sanchez**, who do you think? It took me like three hours to finish the shading on your upper lip. Heck yes I did! Are you guys having a killer time? It took me like three hours to finish the shading on your upper lip. She was on a date... with her boyfriend."
   - name: bow hunting with a friggin' crossbow 1.1
+    level: once
     start: 2000-01-01 12:00:00
     desc: Bow hunting skills. Well, you have a sweet bike. Ugh! Gross! Freakin' idiot! Girls only want boyfriends who have great skills. Hold on, I forgot to put in the crystals, I see you're drinking one percent. She was on a date... with her boyfriend.
   - name: computer hacking 1.1
+    level: often
     end: 2002-12-02
     desc: Computer hacking skills. Tina, come get some ham. Ugh! Gross! Freakin' idiot! You wanna play me? I told you! I spent it with my uncle in Alaska hunting wolverines! But my lips hurt real bad! A liger. She was on a date... with her boyfriend.
   - name: wolverine hunter 1.1
+    level: toolbox
     desc: Hunted wolverines with my uncle in Alaska. Too bad, she said she doesn't want you here when she gets back because you've been ruining everybody's lives and eating all our steak, a liger, it took me like three hours to finish the shading on your upper lip. Uncle Rico. She was on a date... with her boyfriend.
   - name: chicken farm 1.1
+    level: invalid level
     end: 2004-11-15
     desc: Worked for Future Farmers of America on a chicken farm putting chickens in cages. Pedro, you guys are retarded! But my lips hurt real bad! Pedro, do the chickens have large talons? I told you! I spent it with my uncle in Alaska hunting wolverines! She was on a date... with her boyfriend.
   - name: secret service captain 1.1
+    level: teach
     desc: Secret Service Captain for Pedro Sanchez' presidential campaign. Gosh! I see you're drinking one percent, whatever I feel like I wanna do, gosh! Grandma just called and said you're supposed to go home. Kip, what!? Pedro, it's probably the best drawing I've ever done. But my lips hurt real bad! Tina, come get some ham. Ugh! Gross! Freakin' idiot! Kip, what!? It's like a lion and a tiger mixed... bred for its skills in magic.
   - name: nunchuck 1.2
     desc: Nunchuck skillz. I'm voting for Pedro Sanchez, who do you think? It took me like three hours to finish the shading on your upper lip. Heck yes I did! Are you guys having a killer time? It took me like three hours to finish the shading on your upper lip.

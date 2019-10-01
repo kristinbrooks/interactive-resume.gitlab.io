@@ -5,10 +5,12 @@ const store = {
   lists: {
     byId: {
       1: {
+        id: 1, // denormalize id into list (for sort dropdown id)
         name: 'Skills',
         itemIds: [1],
       },
       2: {
+        id: 2, // denormalize id into list (for sort dropdown id)
         name: 'Jobs',
         itemIds: [2],
       },
@@ -19,6 +21,9 @@ const store = {
     byId: {
       1: {
         id: 1, // denormalize id into item for more efficient searching
+        level: played
+        start: '2001-07-02',
+        end: '2001-08-02',
         name: 'skill 1',
         markdownDesc: 'Skill **One**',
         htmlDesc: 'Skill <strong>One</strong>',

@@ -39,6 +39,7 @@ export default function transformDataToState(data, state) {
       items.byId[itemId] = {
         id: itemId,
         name: item.name,
+        level: item.level,
         start,
         startMillis,
         end,
