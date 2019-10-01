@@ -10,10 +10,7 @@ import { mapState } from 'vuex'
 
 export default {
   computed: {
-    ...mapState({
-      headerName: 'headerName',
-      headerContact: 'headerContact',
-    }),
+    ...mapState(['headerName', 'headerContact']),
   },
 }
 </script>

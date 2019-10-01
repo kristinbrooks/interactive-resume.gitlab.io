@@ -15,10 +15,7 @@ import { mapState } from 'vuex'
 
 export default {
   computed: {
-    ...mapState({
-      aboutTitle: 'aboutTitle',
-      htmlAboutContent: 'htmlAboutContent',
-    }),
+    ...mapState(['aboutTitle', 'htmlAboutContent']),
   },
 }
 </script>
