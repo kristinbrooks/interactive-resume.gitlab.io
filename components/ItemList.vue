@@ -23,6 +23,7 @@
 <script>
 import { mapState } from 'vuex'
 import * as R from 'ramda'
+import sortedItemIds from '../util/sortedItemIds'
 import ItemLineItem from './ItemListLineItem'
 import ItemListHeader from './ItemListHeader'
 
@@ -64,44 +65,7 @@ export default {
         )
       }
 
-      if (this.sortBy === 'default') {
-        return itemIds
-      }
-
-      // TODO: extract sorting logic to util function
-      const byId = state.items.byId
-      const nameSort = (itemIdA, itemIdB) =>
-        byId[itemIdA].name.localeCompare(byId[itemIdB].name)
-      const startSort = (itemIdA, itemIdB) => {
-        const diff = byId[itemIdA].startMillis - byId[itemIdB].startMillis
-        if (diff === 0) {
-          return nameSort(itemIdA, itemIdB)
-        }
-        return diff
-      }
-      const endSort = (itemIdA, itemIdB) => {
-        const diff = byId[itemIdA].endMillis - byId[itemIdB].endMillis
-        if (diff === 0) {
-          return nameSort(itemIdA, itemIdB)
-        }
-        return diff
-      }
-      let sortAlgorithm
-      switch (this.sortBy) {
-        case 'alphabetical':
-          sortAlgorithm = nameSort
-          break
-        case 'start':
-          sortAlgorithm = startSort
-          break
-        case 'end':
-          sortAlgorithm = endSort
-          break
-        default:
-          break
-      }
-      const sortedItemIds = R.sort(sortAlgorithm, itemIds)
-      return sortedItemIds
+      return sortedItemIds(this.sortBy, state.items, itemIds)
     },
   },
 }

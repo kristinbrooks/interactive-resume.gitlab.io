@@ -18,63 +18,77 @@ const yamlData = readFileSync(
 )
 
 describe('index', () => {
-  test('happy path', async () => {
-    mockAxios.onGet().reply(200, yamlData)
-    const wrapper = mount(index, { localVue })
-    await flushPromises()
+  describe('happy path', () => {
+    let wrapper
 
-    // test header rendering
-    expect(wrapper.text()).toMatch('Napoleon')
+    beforeEach(async () => {
+      mockAxios.onGet().reply(200, yamlData)
+      wrapper = mount(index, { localVue })
+      await flushPromises()
+    })
 
-    // test list name
-    expect(wrapper.text()).toMatch('jobs')
+    test('data loading and rendering', () => {
+      // test header rendering
+      expect(wrapper.text()).toMatch('Napoleon')
 
-    // test item name
-    expect(wrapper.text()).toMatch("friggin' crossbow")
+      // test list name
+      expect(wrapper.text()).toMatch('jobs')
 
-    // test item description
-    expect(wrapper.text()).toMatch('hunting skills')
+      // test item name
+      expect(wrapper.text()).toMatch("friggin' crossbow")
 
-    // test date formatting
-    expect(wrapper.html()).toMatch('7.2001&nbsp;-') // nonbreaking space
-    expect(wrapper.text()).toMatch(/7.2001\s-\s8.2001/) // start and end
-    expect(wrapper.text()).toMatch(/12.2002\s-\scurrent/) // start, no end
-    expect(wrapper.text()).toMatch(/until\s11.2004/) // end, no start
-    expect(wrapper.text()).toMatch(/hunter\s+current\s+Hunted/) // no start or end
+      // test item description
+      expect(wrapper.text()).toMatch('hunting skills')
+    })
 
-    // test markdown
-    expect(wrapper.html()).toMatch(
-      '<strong>Nunchuck</strong> sk<strong>illz</strong>'
-    )
+    test('date formatting', () => {
+      // test date formatting
+      expect(wrapper.html()).toMatch('7.2001&nbsp;-') // nonbreaking space
+      expect(wrapper.text()).toMatch(/7.2001\s-\s8.2001/) // start and end
+      expect(wrapper.text()).toMatch(/12.2002\s-\scurrent/) // start, no end
+      expect(wrapper.text()).toMatch(/until\s11.2004/) // end, no start
+      expect(wrapper.text()).toMatch(/hunter\s+current\s+Hunted/) // no start or end
+    })
 
-    // test search filtering
-    const searchTextInput = wrapper.find('#searchText')
-    searchTextInput.setValue('bow')
-    expect(wrapper.text()).toMatch('Bow hunting')
-    expect(wrapper.text()).not.toMatch('Nunchuck')
+    test('markdown', () => {
+      // test markdown
+      expect(wrapper.html()).toMatch(
+        '<strong>Nunchuck</strong> sk<strong>illz</strong>'
+      )
+    })
 
-    // test that searching excludes markdown and html tags
-    searchTextInput.setValue('skillz')
-    expect(wrapper.html()).toMatch('sk<strong>illz</strong>')
+    test('searching', () => {
+      // test search filtering
+      const searchTextInput = wrapper.find('#searchText')
+      searchTextInput.setValue('bow')
+      expect(wrapper.text()).toMatch('Bow hunting')
+      expect(wrapper.text()).not.toMatch('Nunchuck')
 
-    // test display everything again if filter is cleared
-    searchTextInput.setValue('')
-    expect(wrapper.text()).toMatch('Nunchuck')
+      // test that searching excludes markdown and html tags
+      searchTextInput.setValue('skillz')
+      expect(wrapper.html()).toMatch('sk<strong>illz</strong>')
+
+      // test display everything again if filter is cleared
+      searchTextInput.setValue('')
+      expect(wrapper.text()).toMatch('Nunchuck')
+    })
   })
 
-  test('error path with response', async () => {
-    mockAxios.onGet().reply(500, { error: 'errortext' })
+  describe('error path', () => {
+    test('with response', async () => {
+      mockAxios.onGet().reply(500, { error: 'errortext' })
 
-    const wrapper = mount(index, { localVue })
-    await flushPromises()
-    expect(wrapper.text()).toMatch(/error.*errortext/)
-  })
+      const wrapper = mount(index, { localVue })
+      await flushPromises()
+      expect(wrapper.text()).toMatch(/error.*errortext/)
+    })
 
-  test('error path without response', async () => {
-    mockAxios.onGet().reply(200, null)
+    test('without response', async () => {
+      mockAxios.onGet().reply(200, null)
 
-    const wrapper = mount(index, { localVue })
-    await flushPromises()
-    expect(wrapper.text()).toMatch(/TypeError.*null/)
+      const wrapper = mount(index, { localVue })
+      await flushPromises()
+      expect(wrapper.text()).toMatch(/TypeError.*null/)
+    })
   })
 })
