@@ -3,6 +3,7 @@
     <item-list-header :list="list">
       <template v-slot:sort>
         <b-form-select
+          :id="`sort-select-${list.id}`"
           v-model="sortBy"
           class="d-inline"
           cols="2"

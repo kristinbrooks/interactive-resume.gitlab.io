@@ -57,7 +57,7 @@ function loadDataSuccess(state, data) {
       const htmlDesc = marked(item.desc)
       const searchableDesc = stripHtml(htmlDesc)
       items.byId[itemId] = {
-        id: itemId, // denormalize id into item for more efficient searching
+        id: itemId,
         name: item.name,
         start,
         startMillis,
@@ -72,7 +72,11 @@ function loadDataSuccess(state, data) {
     })(list)
 
     // store this list into lists
-    lists.byId[listId] = { name: listName, itemIds: itemIdsForThisList }
+    lists.byId[listId] = {
+      id: listId,
+      name: listName,
+      itemIds: itemIdsForThisList,
+    }
     lists.allIds.push(listId)
   })(onlyListData)
 

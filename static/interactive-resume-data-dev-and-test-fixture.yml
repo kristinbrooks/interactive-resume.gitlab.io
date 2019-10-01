@@ -21,7 +21,7 @@ skills:
     start: 2000-01-01 12:00:00
     desc: Bow hunting skills
   - name: computer hacking
-    start: 2002-12-02
+    end: 2002-12-02
     desc: Computer hacking skills
 jobs:
   - name: wolverine hunter

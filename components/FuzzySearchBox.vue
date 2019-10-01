@@ -2,7 +2,7 @@
   <div>
     <b-nav-form>
       <b-form-input
-        id="searchText"
+        id="search-text"
         size="sm"
         placeholder="search..."
         :value="searchText"

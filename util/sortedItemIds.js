@@ -33,8 +33,6 @@ export default function sortedItemIds(sortBy, allItems, itemIdsToSort) {
     case 'end':
       sortAlgorithm = endSort
       break
-    default:
-      break
   }
   const sortedItemIds = R.sort(sortAlgorithm, itemIdsToSort)
   return sortedItemIds

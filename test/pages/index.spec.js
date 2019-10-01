@@ -45,7 +45,7 @@ describe('index', () => {
       // test date formatting
       expect(wrapper.html()).toMatch('7.2001&nbsp;-') // nonbreaking space
       expect(wrapper.text()).toMatch(/7.2001\s-\s8.2001/) // start and end
-      expect(wrapper.text()).toMatch(/12.2002\s-\scurrent/) // start, no end
+      expect(wrapper.text()).toMatch(/1.2000\s-\scurrent/) // start, no end
       expect(wrapper.text()).toMatch(/until\s11.2004/) // end, no start
       expect(wrapper.text()).toMatch(/hunter\s+current\s+Hunted/) // no start or end
     })
@@ -59,7 +59,7 @@ describe('index', () => {
 
     test('searching', () => {
       // test search filtering
-      const searchTextInput = wrapper.find('#searchText')
+      const searchTextInput = wrapper.find('#search-text')
       searchTextInput.setValue('bow')
       expect(wrapper.text()).toMatch('Bow hunting')
       expect(wrapper.text()).not.toMatch('Nunchuck')
@@ -71,6 +71,36 @@ describe('index', () => {
       // test display everything again if filter is cleared
       searchTextInput.setValue('')
       expect(wrapper.text()).toMatch('Nunchuck')
+    })
+
+    test('sorting', () => {
+      const skillsSortSelect = wrapper.find('#sort-select-1')
+      const jobsSortSelect = wrapper.find('#sort-select-2')
+
+      // by default order
+      expect(wrapper.text()).toMatch(/nunchuck.*bow.*computer/gms)
+
+      // alphabetically
+      skillsSortSelect.setValue('alphabetical')
+      expect(wrapper.text()).toMatch(/bow.*computer.*nunchuck/gms)
+
+      // start date
+      skillsSortSelect.setValue('start')
+      expect(wrapper.text()).toMatch(
+        /computer.*until.*12.2002.*bow.*1.2000.*nunchuck.*7.2001/gms
+      )
+
+      // start date
+      skillsSortSelect.setValue('end')
+      expect(wrapper.text()).toMatch(
+        /bow.*current.*nunchuck.*8.2001.*computer.*12.2002/gms
+      )
+
+      // fallback to name sort if dates are missing
+      jobsSortSelect.setValue('start')
+      expect(wrapper.text()).toMatch(/secret.*wolverine/gms)
+      jobsSortSelect.setValue('end')
+      expect(wrapper.text()).toMatch(/secret.*wolverine/gms)
     })
   })
 
