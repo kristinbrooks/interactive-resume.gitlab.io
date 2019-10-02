@@ -47,7 +47,11 @@ export default {
     // https://github.com/nuxt-community/eslint-module
     overrides: [
       {
-        files: ['**/AboutModal.vue', '**/ItemListLineItem.vue'],
+        files: [
+          '**/AboutModal.vue',
+          '**/ItemListLineItem.vue',
+          '**/SkillLevelCheckboxes.vue',
+        ],
         rules: {
           'vue/no-v-html': 'off',
         },

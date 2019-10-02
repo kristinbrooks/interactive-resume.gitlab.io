@@ -49,7 +49,7 @@ export default {
       if (!text) {
         text = 'unknown level'
       }
-      return `Experience Level "${this.item.level}": ${text}`
+      return `Skill Level "${this.item.level}": ${text}`
     },
   },
 }

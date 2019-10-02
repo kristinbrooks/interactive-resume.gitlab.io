@@ -22,6 +22,7 @@ module.exports = {
       files: [
         '**/AboutModal.vue',
         '**/ItemListLineItem.vue',
+        '**/SkillLevelCheckboxes.vue',
       ],
       rules: {
         'vue/no-v-html': 'off',

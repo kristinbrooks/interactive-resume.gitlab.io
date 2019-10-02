@@ -1,9 +1,6 @@
 <template>
   <b-navbar class="py-0" sticky type="dark" variant="dark">
     <fuzzy-search-box />
-    <b-navbar-nav>
-      <b-nav-text class="pl-2 text-white">Select Skills:</b-nav-text>
-    </b-navbar-nav>
     <skill-level-checkboxes />
     <b-navbar-nav class="ml-auto">
       <about-modal />
