@@ -1,5 +1,5 @@
 <template>
-  <b-row class="bg-light px-1 pb-1">
+  <b-row class="bg-light mx-0">
     <b-col class="font-weight-bold" cols="3" md="2">
       <span>
         {{ item.name }}
@@ -22,7 +22,7 @@
         <div v-html="levelText" />
       </b-popover>
     </b-col>
-    <b-col cols="2" md="1">
+    <b-col cols="2">
       <div v-html="item.start" />
       <div>{{ item.end }}</div>
     </b-col>

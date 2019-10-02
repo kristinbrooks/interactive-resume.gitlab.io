@@ -4,7 +4,7 @@
     align-h="between"
   >
     <b-navbar-nav>
-      <h2 class="d-inline pr-1">{{ list.name }}</h2>
+      <h2 class="d-inline pl-1">{{ list.name }}</h2>
     </b-navbar-nav>
     <b-navbar-nav class="ml-auto">
       <h2 class="pr-1">sort:</h2>
