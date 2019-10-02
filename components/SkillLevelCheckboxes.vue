@@ -1,20 +1,18 @@
 <template>
   <b-navbar-nav>
     <b-navbar-nav>
-      <b-nav-text class="pl-2 text-white">Skills Levels:</b-nav-text>
-    </b-navbar-nav>
-    <b-navbar-nav class="align-items-center pl-1">
-      <b-badge id="level-info" pill variant="secondary">
-        ?
-      </b-badge>
-      <b-popover
-        target="level-info"
-        triggers="hover"
-        placement="bottom"
-        title="Skill Levels:"
-      >
-        <div v-html="levelInfoContent" />
-      </b-popover>
+      <b-nav-text class="pl-2 text-white">
+        Skills Levels:
+        <b-badge id="level-info" pill variant="secondary">?</b-badge>
+        <b-popover
+          target="level-info"
+          triggers="hover"
+          placement="bottom"
+          title="Skill Levels:"
+        >
+          <div v-html="levelInfoContent" />
+        </b-popover>
+      </b-nav-text>
     </b-navbar-nav>
     <b-navbar-nav>
       <b-nav-form class="pl-2">
