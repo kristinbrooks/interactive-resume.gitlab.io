@@ -12,13 +12,15 @@
       >
         {{ item.level }}
       </b-badge>
-      <b-tooltip
+      <b-popover
         v-if="item.level"
         :target="`level-tooltip-target-${item.id}`"
         triggers="hover"
+        placement="right"
+        :title="`Skill Level '${item.level}'`"
       >
-        {{ levelText }}
-      </b-tooltip>
+        <div v-html="levelText" />
+      </b-popover>
     </b-col>
     <b-col cols="2" md="1">
       <div v-html="item.start" />
@@ -49,7 +51,7 @@ export default {
       if (!text) {
         text = 'unknown level'
       }
-      return `Skill Level "${this.item.level}": ${text}`
+      return text
     },
   },
 }
