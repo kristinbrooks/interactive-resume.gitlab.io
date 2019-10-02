@@ -7,7 +7,7 @@
     <header-section />
     <b-jumbotron v-if="isLoading">
       <div class="d-flex justify-content-center text-dark">
-        <b-spinner large label="Loading..." role="status"></b-spinner>
+        <b-spinner label="Loading..." large role="status"></b-spinner>
       </div>
     </b-jumbotron>
     <item-lists />

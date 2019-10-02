@@ -3,9 +3,9 @@
     <b-nav-form>
       <b-form-input
         id="search-text"
-        size="sm"
-        placeholder="search..."
         :value="searchText"
+        placeholder="search..."
+        size="sm"
         @input.native="skillsSearch"
       />
     </b-nav-form>

@@ -8,10 +8,10 @@
     </b-col>
     <b-col cols="6" md="4">
       <b-row align-h="center">
-        <b-col class="text-right pr-1" cols="5" align-v="middle" align-h="end">
+        <b-col class="text-right pr-1" align-h="end" align-v="middle" cols="5">
           <h2>sort:</h2>
         </b-col>
-        <b-col class="pl-0" cols="5" align-h="beginning">
+        <b-col class="pl-0" align-h="beginning" cols="5">
           <slot name="sort" />
         </b-col>
       </b-row>

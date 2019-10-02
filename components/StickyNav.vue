@@ -1,5 +1,5 @@
 <template>
-  <b-navbar sticky type="dark" variant="dark" class="py-0">
+  <b-navbar class="py-0" sticky type="dark" variant="dark">
     <fuzzy-search-box />
     <b-navbar-nav>
       <b-nav-text class="pl-2">Select Skills:</b-nav-text>

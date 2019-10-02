@@ -5,8 +5,8 @@
         <b-form-checkbox-group
           id="skillLevelCheckboxes"
           v-model="selectedSkillLevels"
-          name="skillLevelCheckboxes"
           class="text-white"
+          name="skillLevelCheckboxes"
         >
           <b-form-checkbox id="played" value="played">played</b-form-checkbox>
           <b-form-checkbox id="once" value="once">once</b-form-checkbox>

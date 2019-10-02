@@ -5,9 +5,9 @@
         <b-form-select
           :id="`sort-select-${list.id}`"
           v-model="sortBy"
+          :options="sortByOptions"
           class="d-inline"
           cols="2"
-          :options="sortByOptions"
         ></b-form-select>
       </template>
     </item-list-header>
