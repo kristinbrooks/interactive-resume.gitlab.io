@@ -1,5 +1,5 @@
+import { allSkillLevelKeys } from '../util/skillLevels'
 import defaultNormalizedStructure from './defaultNormalizedStateStructure'
-import { allSkillLevelKeys } from './skillLevels'
 
 export default () => ({
   aboutTitle: '',

@@ -6,18 +6,9 @@
           id="skillLevelCheckboxes"
           v-model="selectedSkillLevels"
           class="text-white"
+          :options="options"
           name="skillLevelCheckboxes"
         >
-          <b-form-checkbox id="played" value="played">played</b-form-checkbox>
-          <b-form-checkbox id="once" value="once">once</b-form-checkbox>
-          <b-form-checkbox id="often" value="often">often</b-form-checkbox>
-          <b-form-checkbox id="toolbox" value="toolbox">
-            toolbox
-          </b-form-checkbox>
-          <b-form-checkbox id="teach" value="teach">teach</b-form-checkbox>
-          <b-form-checkbox id="unspecified" value="unspecified">
-            unspecified
-          </b-form-checkbox>
         </b-form-checkbox-group>
       </b-form-group>
     </b-nav-form>
@@ -25,7 +16,14 @@
 </template>
 
 <script>
+import { skillLevelOptions } from '../util/skillLevels'
+
 export default {
+  data() {
+    return {
+      options: skillLevelOptions(),
+    }
+  },
   computed: {
     selectedSkillLevels: {
       get() {

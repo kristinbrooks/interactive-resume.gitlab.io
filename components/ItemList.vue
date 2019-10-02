@@ -25,7 +25,7 @@
 import { mapState } from 'vuex'
 import * as R from 'ramda'
 import sortedItemIds from '../util/sortedItemIds'
-import { isValidSkillLevel } from '../store/skillLevels'
+import { isValidSkillLevel } from '../util/skillLevels'
 import ItemLineItem from './ItemListLineItem'
 import ItemListHeader from './ItemListHeader'
 

@@ -79,7 +79,7 @@ describe('index', () => {
 
     test('skill level filtering', () => {
       // test search filtering
-      const playedCheckbox = wrapper.find('#played')
+      const playedCheckbox = wrapper.find('input[type=checkbox][value=played]')
       expect(wrapper.text()).toMatch('nunchuck')
       playedCheckbox.setChecked(false)
       expect(wrapper.text()).not.toMatch('nunchuck')

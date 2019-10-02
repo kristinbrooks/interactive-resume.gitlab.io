@@ -30,7 +30,7 @@
 
 <script>
 import { mapState } from 'vuex'
-import { allSkillLevels } from '../store/skillLevels'
+import { allSkillLevels } from '../util/skillLevels'
 
 export default {
   props: {
