@@ -45,12 +45,12 @@ export default {
       sortBy: 'default',
       sortByOptions: [
         { value: 'default', text: 'Default' },
-        { value: 'alphabetical_asc', text: 'Alpha Asc' },
-        { value: 'alphabetical_desc', text: 'Alpha Desc' },
-        { value: 'start_asc', text: 'Start Asc' },
-        { value: 'start_desc', text: 'Start Desc' },
-        { value: 'end_asc', text: 'End Asc' },
-        { value: 'end_desc', text: 'End Desc' },
+        { value: 'alphabetical_asc', text: 'Name Asc' },
+        { value: 'alphabetical_desc', text: 'Name Desc' },
+        { value: 'start_asc', text: 'Start Date Asc' },
+        { value: 'start_desc', text: 'Start Date Desc' },
+        { value: 'end_asc', text: 'End Date Asc' },
+        { value: 'end_desc', text: 'End Date Desc' },
       ],
     }
   },
