@@ -26,6 +26,8 @@ skills:
     level: often
     end: 2002-12-02
     desc: Computer hacking skills
+  - name: drawing
+    desc: Drawing ligers, portraits, campaign posters
 jobs:
   - name: wolverine hunter
     level: toolbox

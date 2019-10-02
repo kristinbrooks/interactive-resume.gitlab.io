@@ -77,6 +77,15 @@ describe('index', () => {
       expect(wrapper.text()).toMatch('Nunchuck')
     })
 
+    test('skill level filtering', () => {
+      // test search filtering
+      const playedCheckbox = wrapper.find('#played')
+      expect(wrapper.text()).toMatch('nunchuck')
+      playedCheckbox.setChecked(false)
+      expect(wrapper.text()).not.toMatch('nunchuck')
+      expect(wrapper.text()).toMatch(/crossbow\s+once/)
+    })
+
     test('sorting', () => {
       const skillsSortSelect = wrapper.find('#sort-select-1')
       const jobsSortSelect = wrapper.find('#sort-select-2')

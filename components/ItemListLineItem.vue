@@ -30,6 +30,7 @@
 
 <script>
 import { mapState } from 'vuex'
+import { allSkillLevels } from '../store/skillLevels'
 
 export default {
   props: {
@@ -44,26 +45,9 @@ export default {
       return state.items.byId[this.itemId]
     },
     levelText() {
-      // TODO: these should be constants and/or configurable via data
-      let text
-      switch (this.item.level) {
-        case 'played':
-          text = 'I have played around with it for fun'
-          break
-        case 'once':
-          text = 'I have used it on a single job or project'
-          break
-        case 'often':
-          text = 'I have used it on multiple jobs or projects'
-          break
-        case 'toolbox':
-          text = "It's part of my toolbox; I use it daily"
-          break
-        case 'teach':
-          text = 'I know it in depth, I could teach a workshop or class on it'
-          break
-        default:
-          text = 'unknown level'
+      let text = allSkillLevels[this.item.level]
+      if (!text) {
+        text = 'unknown level'
       }
       return `Experience Level "${this.item.level}": ${text}`
     },

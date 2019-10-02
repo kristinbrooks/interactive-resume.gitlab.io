@@ -15,6 +15,9 @@ export default {
   [types.UPDATE_SEARCH_TEXT](state, data) {
     state.searchText = data
   },
+  [types.UPDATE_SELECTED_SKILL_LEVELS](state, data) {
+    state.selectedSkillLevels = data
+  },
   [types.FILTER_ITEMS_SUCCESS](state, data) {
     state.filteredItemIds = data
   },

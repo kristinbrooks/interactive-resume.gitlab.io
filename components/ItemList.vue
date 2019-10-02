@@ -25,6 +25,7 @@
 import { mapState } from 'vuex'
 import * as R from 'ramda'
 import sortedItemIds from '../util/sortedItemIds'
+import { isValidSkillLevel } from '../store/skillLevels'
 import ItemLineItem from './ItemListLineItem'
 import ItemListHeader from './ItemListHeader'
 
@@ -54,22 +55,41 @@ export default {
     }
   },
   computed: {
-    ...mapState(['lists', 'items', 'filteredItemIds', 'searchText']),
+    ...mapState([
+      'lists',
+      'items',
+      'filteredItemIds',
+      'searchText',
+      'selectedSkillLevels',
+    ]),
     list(state) {
       return state.lists.byId[this.listId]
     },
     itemIds(state) {
-      let filteredItemIds
+      let searchFilteredItemIds
       if (state.searchText === '') {
-        filteredItemIds = this.list.itemIds
+        searchFilteredItemIds = this.list.itemIds
       } else {
-        filteredItemIds = R.filter(
+        searchFilteredItemIds = R.filter(
           (id) => R.includes(id, state.filteredItemIds),
           this.list.itemIds
         )
       }
 
-      return sortedItemIds(this.sortBy, state.items, filteredItemIds)
+      const searchAndLevelFilteredItemIds = R.filter((id) => {
+        const itemLevel = state.items.byId[id].level || 'unspecified'
+        if (!isValidSkillLevel(itemLevel)) {
+          // if there's an invalid skill level, always show it
+          return true
+        }
+        return R.includes(itemLevel, state.selectedSkillLevels)
+      }, searchFilteredItemIds)
+
+      return sortedItemIds(
+        this.sortBy,
+        state.items,
+        searchAndLevelFilteredItemIds
+      )
     },
   },
 }
