@@ -1,15 +1,13 @@
 <template>
-  <b-navbar-nav>
-    <b-nav-form>
-      <b-form-input
-        id="search-text"
-        :value="searchText"
-        placeholder="search..."
-        size="sm"
-        @input.native="skillsSearch"
-      />
-    </b-nav-form>
-  </b-navbar-nav>
+  <b-nav-form>
+    <b-form-input
+      id="search-text"
+      :value="searchText"
+      placeholder="search..."
+      size="sm"
+      @input.native="skillsSearch"
+    />
+  </b-nav-form>
 </template>
 
 <script>

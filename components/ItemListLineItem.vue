@@ -4,12 +4,7 @@
       <span>
         {{ item.name }}
       </span>
-      <b-badge
-        v-if="item.level"
-        :id="`level-tooltip-target-${item.id}`"
-        pill
-        variant="secondary"
-      >
+      <b-badge v-if="item.level" :id="`level-tooltip-target-${item.id}`" pill>
         {{ item.level }}
       </b-badge>
       <b-popover

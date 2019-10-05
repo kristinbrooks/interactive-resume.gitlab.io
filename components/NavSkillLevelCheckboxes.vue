@@ -1,33 +1,28 @@
 <template>
-  <b-navbar-nav>
-    <b-navbar-nav>
-      <b-nav-text class="pl-2 text-white">
-        Skills Levels:
-        <b-badge id="level-info" pill variant="secondary">?</b-badge>
+  <b-navbar-nav type="dark" variant="dark">
+    <b-nav-item-dropdown text="Skill Levels">
+      <b-dropdown-form>
+        <b-form-group class="mb-0">
+          <b-form-checkbox-group
+            id="navSkillLevelCheckboxes"
+            v-model="selectedSkillLevels"
+            :options="options"
+            name="navSkillLevelCheckboxes"
+            stacked
+          >
+          </b-form-checkbox-group>
+        </b-form-group>
+        <b-badge id="level-info" pill>About skill levels</b-badge>
         <b-popover
           target="level-info"
           triggers="hover"
-          placement="bottom"
+          placement="top"
           title="Skill Levels:"
         >
           <div v-html="levelInfoContent" />
         </b-popover>
-      </b-nav-text>
-    </b-navbar-nav>
-    <b-navbar-nav>
-      <b-nav-form class="pl-2">
-        <b-form-group>
-          <b-form-checkbox-group
-            id="skillLevelCheckboxes"
-            v-model="selectedSkillLevels"
-            class="text-white"
-            :options="options"
-            name="skillLevelCheckboxes"
-          >
-          </b-form-checkbox-group>
-        </b-form-group>
-      </b-nav-form>
-    </b-navbar-nav>
+      </b-dropdown-form>
+    </b-nav-item-dropdown>
   </b-navbar-nav>
 </template>
 

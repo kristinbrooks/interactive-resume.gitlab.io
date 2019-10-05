@@ -20,9 +20,9 @@ module.exports = {
   overrides: [
     {
       files: [
-        '**/AboutModal.vue',
+        '**/NavAboutModal.vue',
         '**/ItemListLineItem.vue',
-        '**/SkillLevelCheckboxes.vue',
+        '**/NavSkillLevelCheckboxes.vue',
       ],
       rules: {
         'vue/no-v-html': 'off',

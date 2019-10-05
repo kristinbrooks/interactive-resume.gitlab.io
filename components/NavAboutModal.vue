@@ -1,5 +1,5 @@
 <template>
-  <b-nav-item>
+  <b-nav-form right class="ml-auto">
     <b-button v-b-modal.about-modal class="py-0">About</b-button>
     <b-modal id="about-modal">
       <template v-slot:modal-title>
@@ -7,7 +7,7 @@
       </template>
       <div v-html="htmlAboutContent" />
     </b-modal>
-  </b-nav-item>
+  </b-nav-form>
 </template>
 
 <script>
