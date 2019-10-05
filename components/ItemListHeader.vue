@@ -1,16 +1,19 @@
 <template>
-  <b-navbar
-    class="bg-secondary text-white border-top border-bottom border-dark px-1"
-    align-h="between"
-  >
-    <b-navbar-nav>
-      <h2 class="d-inline pl-1">{{ list.name }}</h2>
-    </b-navbar-nav>
-    <b-navbar-nav class="ml-auto">
-      <h2 class="pr-1">sort:</h2>
-      <slot name="sort" />
-    </b-navbar-nav>
-  </b-navbar>
+  <div>
+    <a :id="`list-${list.id}`" class="nav-offset-anchor" />
+    <b-navbar
+      variant="secondary"
+      class="border-top border-bottom border-dark px-1 py-0"
+    >
+      <b-nav-text class="h3 my-0 py-0 text-white">{{ list.name }}</b-nav-text>
+      <b-navbar-nav class="ml-auto" right>
+        <b-nav-text class="h3 ml-auto my-0 py-0 pr-1 text-white" right>
+          sort:
+        </b-nav-text>
+        <slot name="sort" />
+      </b-navbar-nav>
+    </b-navbar>
+  </div>
 </template>
 
 <script>
@@ -23,3 +26,12 @@ export default {
   },
 }
 </script>
+
+<style>
+a.nav-offset-anchor {
+  display: block;
+  position: relative;
+  top: -40px;
+  visibility: hidden;
+}
+</style>

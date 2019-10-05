@@ -2,13 +2,15 @@
   <div>
     <item-list-header :list="list">
       <template v-slot:sort>
-        <b-form-select
-          :id="`sort-select-${list.id}`"
-          v-model="sortBy"
-          :options="sortByOptions"
-          class="d-inline"
-          cols="2"
-        ></b-form-select>
+        <b-nav-form>
+          <b-form-select
+            :id="`sort-select-${list.id}`"
+            v-model="sortBy"
+            :options="sortByOptions"
+            cols="2"
+            size="sm"
+          ></b-form-select>
+        </b-nav-form>
       </template>
     </item-list-header>
     <div class="pb-3">
