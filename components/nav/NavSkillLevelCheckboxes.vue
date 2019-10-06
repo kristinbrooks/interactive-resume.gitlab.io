@@ -5,7 +5,7 @@
         <b-form-group class="mb-0">
           <b-form-checkbox-group
             id="navSkillLevelCheckboxes"
-            v-model="selectedSkillLevels"
+            v-model="selectedSkillLevelsAccessors"
             :options="options"
             name="navSkillLevelCheckboxes"
             stacked
@@ -28,6 +28,7 @@
 
 <script>
 import * as R from 'ramda'
+import { mapMutations, mapState } from 'vuex'
 import { allSkillLevels, skillLevelOptions } from '../../util/skillLevels'
 
 export default {
@@ -37,12 +38,14 @@ export default {
     }
   },
   computed: {
-    selectedSkillLevels: {
+    ...mapState(['selectedSkillLevels']),
+    selectedSkillLevelsAccessors: {
+      // TODO: is there a more succinct/idiomatic way to bind checkboxes to state?
       get() {
-        return this.$store.state.selectedSkillLevels
+        return this.selectedSkillLevels
       },
       set(values) {
-        this.$store.commit('UPDATE_SELECTED_SKILL_LEVELS', values)
+        this.updateSelectedSkillLevels(values)
       },
     },
     levelInfoContent: () => {
@@ -57,6 +60,11 @@ export default {
         R.toPairs
       )(allSkillLevels)
     },
+  },
+  methods: {
+    ...mapMutations({
+      updateSelectedSkillLevels: 'UPDATE_SELECTED_SKILL_LEVELS',
+    }),
   },
 }
 </script>
