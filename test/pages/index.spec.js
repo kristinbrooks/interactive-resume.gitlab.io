@@ -93,13 +93,13 @@ describe('index', () => {
       // by default order
       expect(wrapper.text()).toMatch(/nunchuck.*bow.*computer/gms)
 
-      // fall back to default order on invalid sort
-      skillsSortSelect.setValue('invalid')
-      expect(wrapper.text()).toMatch(/nunchuck.*bow.*computer/gms)
-
       // alphabetically asc
       skillsSortSelect.setValue('alphabetical_asc')
       expect(wrapper.text()).toMatch(/bow.*computer.*nunchuck/gms)
+
+      // fall back to default order on invalid sort
+      skillsSortSelect.setValue('invalid')
+      expect(wrapper.text()).toMatch(/nunchuck.*bow.*computer/gms)
 
       // alphabetically desc
       skillsSortSelect.setValue('alphabetical_desc')
@@ -138,6 +138,10 @@ describe('index', () => {
       expect(wrapper.text()).toMatch(/secret.*wolverine/gms)
       jobsSortSelect.setValue('end_desc')
       expect(wrapper.text()).toMatch(/wolverine.*secret/gms)
+
+      // can set back to default
+      skillsSortSelect.setValue('default')
+      expect(wrapper.text()).toMatch(/nunchuck.*bow.*computer/gms)
     })
 
     test('reset', () => {

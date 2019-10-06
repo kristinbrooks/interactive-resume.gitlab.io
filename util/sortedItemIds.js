@@ -86,8 +86,8 @@ export default function sortedItemIds(sortBy, allItems, itemIdsToSort) {
     case 'end_desc':
       sortAlgorithm = endSortDesc
       break
-    default:
-      return itemIdsToSort
+    // NOTE: there is no default case - because of vue caching, it would never
+    // be executed and thus is not needed - tests and code coverage proves this.
   }
 
   const sortedItemIds = R.sort(sortAlgorithm, itemIdsToSort)

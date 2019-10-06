@@ -36,6 +36,9 @@ export const resetToDefaultsFlow = ({ commit }, _) => {
 export const updateSearchText = ({ commit }, data) =>
   commit(types.UPDATE_SEARCH_TEXT, data)
 
+export const updateListSortBy = ({ commit }, data) =>
+  commit(types.UPDATE_LIST_SORT_BY, data)
+
 export const filterItemsSuccess = ({ commit }, data) =>
   commit(types.FILTER_ITEMS_SUCCESS, data)
 

@@ -5,10 +5,11 @@
         <b-nav-form>
           <b-form-select
             :id="`sort-select-${list.id}`"
-            v-model="sortBy"
+            :value="list.sortBy"
             :options="sortByOptions"
             cols="2"
             size="sm"
+            @change.native="sortBy"
           ></b-form-select>
         </b-nav-form>
       </template>
@@ -24,7 +25,7 @@
 </template>
 
 <script>
-import { mapState } from 'vuex'
+import { mapActions, mapState } from 'vuex'
 import * as R from 'ramda'
 import sortedItemIds from '../util/sortedItemIds'
 import { isValidSkillLevel } from '../util/skillLevels'
@@ -44,7 +45,6 @@ export default {
   },
   data() {
     return {
-      sortBy: 'default',
       sortByOptions: [
         { value: 'default', text: 'Default' },
         { value: 'alphabetical_asc', text: 'Name Asc' },
@@ -88,10 +88,17 @@ export default {
       }, searchFilteredItemIds)
 
       return sortedItemIds(
-        this.sortBy,
+        this.list.sortBy,
         state.items,
         searchAndLevelFilteredItemIds
       )
+    },
+  },
+  methods: {
+    ...mapActions(['updateListSortBy']),
+    sortBy(e) {
+      const data = { listId: this.list.id, sortBy: e.target.value }
+      this.updateListSortBy(data)
     },
   },
 }

@@ -57,6 +57,7 @@ export default function transformDataToState(data, state) {
       id: listId,
       name: listName,
       itemIds: itemIdsForThisList,
+      sortBy: 'default',
     }
     lists.allIds.push(listId)
   })(onlyListData)

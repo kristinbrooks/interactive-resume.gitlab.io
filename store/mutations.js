@@ -15,6 +15,10 @@ export default {
   [types.UPDATE_SEARCH_TEXT](state, data) {
     state.searchText = data
   },
+  [types.UPDATE_LIST_SORT_BY](state, data) {
+    const list = state.lists.byId[data.listId]
+    list.sortBy = data.sortBy
+  },
   [types.UPDATE_SELECTED_SKILL_LEVELS](state, data) {
     state.selectedSkillLevels = data
   },

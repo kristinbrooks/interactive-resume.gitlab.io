@@ -1,4 +1,4 @@
-# Notes on store structure
+# Notes on denormalized store structure
 
 ```javascript
 const store = {
@@ -8,11 +8,13 @@ const store = {
         id: 1, // denormalize id into list (for sort dropdown id)
         name: 'Skills',
         itemIds: [1],
+        sortBy: 'default',
       },
       2: {
         id: 2, // denormalize id into list (for sort dropdown id)
         name: 'Jobs',
         itemIds: [2],
+        sortBy: 'alphabetical_asc',
       },
     },
     allIds: [1,2]
@@ -40,6 +42,7 @@ const store = {
     allIds: [1,2]
   },
   filteredItemIds: [2],
+  /* ...other scalar top-level state fields... */
 }
 console.log(store)
 ```
