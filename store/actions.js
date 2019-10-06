@@ -28,9 +28,10 @@ export const loadDataFlow = ({ dispatch }) => {
     })
 }
 
-export const resetToDefaultsFlow = ({ commit }, _) => {
+export const resetToDefaultsFlow = ({ commit, getters }, _) => {
   commit(types.UPDATE_SELECTED_SKILL_LEVELS, allSkillLevelKeys)
   commit(types.UPDATE_SEARCH_TEXT, '')
+  commit(types.RESET_LISTS_SORT_BY, { getters })
 }
 
 export const updateSearchText = ({ commit }, data) =>

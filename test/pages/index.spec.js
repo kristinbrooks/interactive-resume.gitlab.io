@@ -164,6 +164,15 @@ describe('index', () => {
       // test reset for skill checkbox
       resetLink.trigger('click')
       expect(wrapper.text()).toMatch('Nunchuck')
+
+      // sort a list
+      const skillsSortSelect = wrapper.find('#sort-select-1')
+      skillsSortSelect.setValue('alphabetical_asc')
+      expect(wrapper.text()).toMatch(/bow.*computer.*nunchuck/gms)
+
+      // test reset for list sorting
+      resetLink.trigger('click')
+      expect(wrapper.text()).toMatch(/nunchuck.*bow.*computer/gms)
     })
   })
 
