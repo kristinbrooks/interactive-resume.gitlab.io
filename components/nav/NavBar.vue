@@ -7,6 +7,7 @@
       <nav-contents-menu />
       <nav-skill-level-checkboxes />
       <b-navbar-nav right class="ml-auto">
+        <nav-reset />
         <nav-about-modal />
       </b-navbar-nav>
     </b-collapse>
@@ -18,9 +19,11 @@ import NavFuzzySearchBox from './NavFuzzySearchBox'
 import NavAboutModal from './NavAboutModal'
 import NavContentsMenu from './NavContentsMenu'
 import NavSkillLevelCheckboxes from './NavSkillLevelCheckboxes'
+import NavReset from './NavReset'
 
 export default {
   components: {
+    NavReset,
     NavSkillLevelCheckboxes,
     NavAboutModal,
     NavContentsMenu,

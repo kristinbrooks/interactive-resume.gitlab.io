@@ -2,6 +2,7 @@ import * as R from 'ramda'
 import { getData } from '../api/getData'
 import parseData from '../util/parseData'
 import search from '../util/search'
+import { allSkillLevelKeys } from '../util/skillLevels'
 import * as types from './mutation_types'
 
 export const loadDataStart = ({ commit }) => commit(types.LOAD_DATA_START)
@@ -25,6 +26,11 @@ export const loadDataFlow = ({ dispatch }) => {
         `${error} ${JSON.stringify(errorResponseData)}`
       )
     })
+}
+
+export const resetToDefaultsFlow = ({ commit }, _) => {
+  commit(types.UPDATE_SELECTED_SKILL_LEVELS, allSkillLevelKeys)
+  commit(types.UPDATE_SEARCH_TEXT, '')
 }
 
 export const updateSearchText = ({ commit }, data) =>

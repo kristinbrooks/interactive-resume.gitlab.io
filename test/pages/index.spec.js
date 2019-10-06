@@ -139,6 +139,28 @@ describe('index', () => {
       jobsSortSelect.setValue('end_desc')
       expect(wrapper.text()).toMatch(/wolverine.*secret/gms)
     })
+
+    test('reset', () => {
+      const resetLink = wrapper.find('#reset-to-defaults > a')
+
+      // enter search text
+      const searchTextInput = wrapper.find('#search-text')
+      searchTextInput.setValue('bow')
+      expect(wrapper.text()).not.toMatch('Nunchuck')
+
+      // test reset for search text
+      resetLink.trigger('click')
+      expect(wrapper.text()).toMatch('Nunchuck')
+
+      // uncheck skill checkbox
+      const playedCheckbox = wrapper.find('input[type=checkbox][value=played]')
+      playedCheckbox.setChecked(false)
+      expect(wrapper.text()).not.toMatch('nunchuck')
+
+      // test reset for skill checkbox
+      resetLink.trigger('click')
+      expect(wrapper.text()).toMatch('Nunchuck')
+    })
   })
 
   describe('error path', () => {
