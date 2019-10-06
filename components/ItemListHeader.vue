@@ -5,6 +5,15 @@
       variant="secondary"
       class="border-top border-bottom border-dark px-1 py-0"
     >
+      <b-nav-text class="my-0 py-0">
+        <b-button
+          v-b-toggle="`collapse-list-${list.id}`"
+          class="py-0 my-0 emoji"
+        >
+          <span class="when-opened">▼</span>
+          <span class="when-closed">▶</span>
+        </b-button>
+      </b-nav-text>
       <b-nav-text class="h3 my-0 py-0 text-white">{{ list.name }}</b-nav-text>
       <b-navbar-nav class="ml-auto" right>
         <b-nav-text class="h3 ml-auto my-0 py-0 pr-1 text-white" right>
@@ -33,5 +42,10 @@ a.nav-offset-anchor {
   position: relative;
   top: -40px;
   visibility: hidden;
+}
+
+.collapsed > .when-opened,
+:not(.collapsed) > .when-closed {
+  display: none;
 }
 </style>

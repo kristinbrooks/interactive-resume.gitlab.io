@@ -20,6 +20,10 @@
             levels. See the "About skill levels" tooltip for more info.
           </li>
           <li>
+            Each section can be collapsed or expanded with the arrows on the
+            left side.
+          </li>
+          <li>
             Each section is sorted by the original default order, but the "sort"
             dropdown in each section header allows the section to be
             individually sorted by name, start date, or end date

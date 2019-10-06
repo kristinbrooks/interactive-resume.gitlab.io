@@ -14,13 +14,15 @@
         </b-nav-form>
       </template>
     </item-list-header>
-    <div class="pb-3">
-      <item-line-item
-        v-for="itemId in itemIds"
-        :key="itemId"
-        :item-id="itemId"
-      ></item-line-item>
-    </div>
+    <b-collapse :id="`collapse-list-${list.id}`" visible>
+      <div class="pb-3">
+        <item-line-item
+          v-for="itemId in itemIds"
+          :key="itemId"
+          :item-id="itemId"
+        ></item-line-item>
+      </div>
+    </b-collapse>
   </div>
 </template>
 
