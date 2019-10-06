@@ -20,7 +20,7 @@ import { mapActions, mapState } from 'vuex'
 import HeaderSection from '../components/HeaderSection'
 import ItemLists from '../components/ItemLists'
 import store from '../store'
-import StickyNav from '../components/NavBar'
+import StickyNav from '../components/nav/NavBar'
 
 export default {
   store,

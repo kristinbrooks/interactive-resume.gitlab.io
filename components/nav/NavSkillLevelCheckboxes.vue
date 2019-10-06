@@ -28,7 +28,7 @@
 
 <script>
 import * as R from 'ramda'
-import { allSkillLevels, skillLevelOptions } from '../util/skillLevels'
+import { allSkillLevels, skillLevelOptions } from '../../util/skillLevels'
 
 export default {
   data() {
