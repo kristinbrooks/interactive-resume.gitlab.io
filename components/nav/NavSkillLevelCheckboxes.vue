@@ -1,7 +1,18 @@
 <template>
   <b-navbar-nav type="dark" variant="dark">
-    <b-nav-item-dropdown text="Skill Levels">
+    <b-nav-item-dropdown id="navSkillLevel" ref="dropdown" text="Skill Levels">
       <b-dropdown-form>
+        <div class="float-right px-1">
+          <button
+            id="navSkillLevelCheckboxesClose"
+            type="button"
+            class="close"
+            aria-label="Close"
+            @click="close"
+          >
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
         <b-form-group class="mb-0">
           <b-form-checkbox-group
             id="navSkillLevelCheckboxes"
@@ -65,6 +76,9 @@ export default {
     ...mapMutations({
       updateSelectedSkillLevels: 'UPDATE_SELECTED_SKILL_LEVELS',
     }),
+    close() {
+      this.$refs.dropdown.hide(true)
+    },
   },
 }
 </script>

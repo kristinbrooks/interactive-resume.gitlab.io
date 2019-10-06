@@ -84,6 +84,14 @@ describe('index', () => {
       playedCheckbox.setChecked(false)
       expect(wrapper.text()).not.toMatch('nunchuck')
       expect(wrapper.text()).toMatch(/crossbow\s+once/)
+
+      // test close button
+      const closeButton = wrapper.find('#navSkillLevelCheckboxesClose')
+      closeButton.trigger('click')
+      // TODO: the above gets code coverage, but how to assert display: none?
+      // Vue test utils provides .exists and .isVisible, but neither of those
+      // are intended (or can be used) to test display: none which is what
+      // the bootstrap-vue dropdown uses...
     })
 
     test('sorting', () => {
