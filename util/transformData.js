@@ -58,6 +58,7 @@ export default function transformDataToState(data, state) {
       name: listName,
       itemIds: itemIdsForThisList,
       sortBy: 'default',
+      showCollapse: true,
     }
     lists.allIds.push(listId)
   })(onlyListData)

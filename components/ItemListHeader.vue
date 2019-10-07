@@ -7,8 +7,12 @@
     >
       <b-nav-text class="my-0 py-0">
         <b-button
+          :id="`list-toggle-${list.id}`"
           v-b-toggle="`collapse-list-${list.id}`"
-          class="py-0 my-0 emoji"
+          :class="`py-0 my-0 emoji ${list.showCollapse ? 'collapsed' : ''}`"
+          :aria-expanded="list.showCollapse ? 'true' : 'false'"
+          :aria-controls="`collapse-list-${list.id}`"
+          @click="toggleCollapse"
         >
           <span class="when-opened">▼</span>
           <span class="when-closed">▶</span>
@@ -26,11 +30,23 @@
 </template>
 
 <script>
+import { mapActions } from 'vuex'
+
 export default {
   props: {
     list: {
       type: Object,
       required: true,
+    },
+  },
+  methods: {
+    ...mapActions(['updateListShowCollapse']),
+    toggleCollapse(e) {
+      const data = {
+        listId: this.list.id,
+        showCollapse: !this.list.showCollapse,
+      }
+      this.updateListShowCollapse(data)
     },
   },
 }

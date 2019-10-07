@@ -1,5 +1,5 @@
 <template>
-  <b-nav-item id="reset-to-defaults" @click="resetToDefaultsFlow">
+  <b-nav-item id="reset-to-defaults" @click="reset">
     Reset
   </b-nav-item>
 </template>
@@ -10,6 +10,9 @@ import { mapActions } from 'vuex'
 export default {
   methods: {
     ...mapActions(['resetToDefaultsFlow']),
+    reset() {
+      this.resetToDefaultsFlow({ root: this.$root })
+    },
   },
 }
 </script>

@@ -28,10 +28,11 @@ export const loadDataFlow = ({ dispatch }) => {
     })
 }
 
-export const resetToDefaultsFlow = ({ commit, getters }, _) => {
+export const resetToDefaultsFlow = ({ commit, getters }, data) => {
   commit(types.UPDATE_SELECTED_SKILL_LEVELS, allSkillLevelKeys)
   commit(types.UPDATE_SEARCH_TEXT, '')
   commit(types.RESET_LISTS_SORT_BY, { getters })
+  commit(types.RESET_LISTS_SHOW_COLLAPSE, { getters, data })
 }
 
 export const updateSearchText = ({ commit }, data) =>
@@ -39,6 +40,9 @@ export const updateSearchText = ({ commit }, data) =>
 
 export const updateListSortBy = ({ commit }, data) =>
   commit(types.UPDATE_LIST_SORT_BY, data)
+
+export const updateListShowCollapse = ({ commit }, data) =>
+  commit(types.UPDATE_LIST_SHOW_COLLAPSE, data)
 
 export const filterItemsSuccess = ({ commit }, data) =>
   commit(types.FILTER_ITEMS_SUCCESS, data)

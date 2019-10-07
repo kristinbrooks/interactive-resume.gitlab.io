@@ -9,12 +9,14 @@ const store = {
         name: 'Skills',
         itemIds: [1],
         sortBy: 'default',
+        showCollapse: true,
       },
       2: {
         id: 2, // denormalize id into list (for sort dropdown id)
         name: 'Jobs',
         itemIds: [2],
         sortBy: 'alphabetical_asc',
+        showCollapse: true,
       },
     },
     allIds: [1,2]
@@ -23,7 +25,7 @@ const store = {
     byId: {
       1: {
         id: 1, // denormalize id into item for more efficient searching
-        level: played
+        level: played,
         start: '2001-07-02',
         end: '2001-08-02',
         name: 'skill 1',

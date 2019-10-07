@@ -181,6 +181,13 @@ describe('index', () => {
       // test reset for list sorting
       resetLink.trigger('click')
       expect(wrapper.text()).toMatch(/nunchuck.*bow.*computer/gms)
+
+      // collapse a list
+      const listToggle = wrapper.find('#list-toggle-1')
+      listToggle.trigger('click')
+
+      // test reset for list collapse
+      resetLink.trigger('click')
     })
   })
 
