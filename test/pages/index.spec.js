@@ -153,6 +153,7 @@ describe('index', () => {
     })
 
     test('reset', () => {
+      window.scrollTo = () => {} // mock out scrollTo; it's not supported
       const resetLink = wrapper.find('#reset-to-defaults > a')
 
       // enter search text

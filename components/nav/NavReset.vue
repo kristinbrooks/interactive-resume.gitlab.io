@@ -14,6 +14,8 @@ export default {
     ...mapActions(['resetToDefaultsFlow']),
     reset() {
       this.resetToDefaultsFlow({ root: this.$root })
+      window.scrollTo(0, 0)
+      location.hash = ''
     },
   },
 }
