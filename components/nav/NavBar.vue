@@ -6,9 +6,9 @@
       <nav-fuzzy-search-box />
       <nav-contents-menu />
       <nav-skill-level-checkboxes />
+      <nav-reset />
       <b-navbar-nav right class="ml-auto">
         <nav-instructions-modal />
-        <nav-reset />
         <nav-about-modal />
       </b-navbar-nav>
     </b-collapse>

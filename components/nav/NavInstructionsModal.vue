@@ -29,8 +29,8 @@
             individually sorted by name, start date, or end date
           </li>
           <li>
-            The "Reset" link will reset all searching, filtering, and sorting
-            back to the defaults.
+            The "Reset" link will reset all searching, filtering, sorting, and
+            collapsing back to the defaults.
           </li>
         </ul>
       </div>

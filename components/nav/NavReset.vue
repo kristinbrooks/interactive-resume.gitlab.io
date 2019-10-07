@@ -1,7 +1,9 @@
 <template>
-  <b-nav-item id="reset-to-defaults" @click="reset">
-    Reset
-  </b-nav-item>
+  <b-navbar-nav type="dark" variant="dark">
+    <b-nav-item id="reset-to-defaults" @click="reset">
+      Reset
+    </b-nav-item>
+  </b-navbar-nav>
 </template>
 
 <script>
