@@ -1,6 +1,6 @@
 <template>
   <b-navbar-nav>
-    <b-nav-item-dropdown text="Contents" right>
+    <b-nav-item-dropdown text="Contents">
       <b-dropdown-item
         v-for="list in lists"
         :key="list.id"
