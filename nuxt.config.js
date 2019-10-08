@@ -4,7 +4,9 @@ export default {
    ** Headers of the page
    */
   head: {
-    title: process.env.npm_package_name || '',
+    // title: process.env.npm_package_name || '',
+    // TODO: Make page title dynamic from data, not hardcoded
+    title: 'Chad Woolley - Resume',
     bodyAttrs: {
       class: 'container-fluid',
     },
