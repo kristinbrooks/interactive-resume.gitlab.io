@@ -13,7 +13,7 @@
             <span aria-hidden="true">&times;</span>
           </button>
         </div>
-        <b-form-group class="mb-0">
+        <b-form-group class="mb-0 pl-1">
           <b-form-checkbox-group
             id="navSkillLevelCheckboxes"
             v-model="selectedSkillLevelsAccessors"
@@ -23,7 +23,7 @@
           >
           </b-form-checkbox-group>
         </b-form-group>
-        <b-badge id="level-info" pill>About skill levels</b-badge>
+        <b-badge id="level-info" pill class="ml-1">About skill levels</b-badge>
         <b-popover
           target="level-info"
           triggers="hover"
