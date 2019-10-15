@@ -89,6 +89,9 @@ sw.*
 # Vim swap files
 *.swp
 
+# Ignore symlink of actual data file used in local testing and exploration
+static/interactive-resume-data-chad-woolley.yml
+
 ### BEGIN WebStorm ###
 .idea/.generators
 #.idea/codeStyles
