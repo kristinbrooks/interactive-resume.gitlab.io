@@ -19,4 +19,5 @@ module.exports = {
     '<rootDir>/util/**/*',
   ],
   coverageReporters: ['json', 'lcov', 'text', 'clover', 'text-summary'],
+  setupFiles: ['<rootDir>/jestSetupFile.js'],
 }

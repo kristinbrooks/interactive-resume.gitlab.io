@@ -32,6 +32,15 @@ export default {
   computed: {
     ...mapState(['error', 'isLoading']),
   },
+  watch: {
+    isLoading: function isLoading(_, __) {
+      this.$nextTick(() => {
+        const anchorId = window.location.hash.substr(1)
+        const anchor = document.getElementById(anchorId)
+        anchor && anchor.scrollIntoView()
+      })
+    },
+  },
   created() {
     this.loadDataFlow({})
   },

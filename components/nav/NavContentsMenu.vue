@@ -3,6 +3,7 @@
     <b-nav-item-dropdown text="Contents">
       <b-dropdown-item
         v-for="list in lists"
+        :id="`contents-select-${list.id}`"
         :key="list.id"
         :href="`#list-${list.id}`"
       >
